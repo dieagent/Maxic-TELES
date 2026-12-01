@@ -1922,5 +1922,136 @@
     "cases": [],
     "pricing": false,
     "relatedTitle": "By niche"
+  },
+  {
+    "slug": "privacy-policy",
+    "kind": "landing",
+    "kicker": "Legal",
+    "h1": "Privacy policy",
+    "intro": "How TELES ADS handles information when you visit this website or get in touch. Short version: this site sets no cookies, runs no trackers and stores nothing — the only data we ever hold is what you choose to send us yourself on Telegram or by email.",
+    "metaLine": "Last updated: December 2026",
+    "stats": [],
+    "body": [
+      {
+        "type": "h2",
+        "id": "who-we-are",
+        "n": 1,
+        "text": "Who we are"
+      },
+      {
+        "type": "p",
+        "text": "TELES ADS is an independent Telegram advertising and growth studio with representation in India and the UAE, working with clients worldwide. For any privacy question or request described on this page, contact us at work@telesads.com or on Telegram at @TeIeAd."
+      },
+      {
+        "type": "h2",
+        "id": "what-this-site-collects",
+        "n": 2,
+        "text": "What this website collects"
+      },
+      {
+        "type": "p",
+        "text": "Almost nothing, by design. This website has no accounts, no login, no comment sections and no analytics. It does not set cookies, does not use advertising or tracking pixels, does not fingerprint visitors and does not sell or share anything, because it does not collect anything to sell."
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "No cookies or local storage for tracking.",
+          "No Google Analytics, Meta pixel or similar trackers.",
+          "No third-party scripts — everything is served from this site.",
+          "No databases. There is nothing here to leak."
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "the-brief-form",
+        "n": 3,
+        "text": "The campaign brief form"
+      },
+      {
+        "type": "p",
+        "text": "The brief form on the contact page (name, niche, destination, budget, timing, notes) is handled entirely in your browser. Nothing is transmitted to this website's server. When you submit it, the site simply copies the text to your clipboard and opens a Telegram chat — or your email app — so you can send it to us yourself."
+      },
+      {
+        "type": "p",
+        "text": "In other words: the details stay on your device until you personally press send. If you close the page without sending, we never see them. The form never pretends a brief was delivered when it was not."
+      },
+      {
+        "type": "h2",
+        "id": "when-you-contact-us",
+        "n": 4,
+        "text": "When you contact us"
+      },
+      {
+        "type": "p",
+        "text": "If you message us on Telegram or email us, we receive what you choose to share — typically your name, contact handle, project details and budget. We use it only to reply, prepare proposals and run the working relationship. We do not add you to marketing lists, and we do not keep enquiry details longer than needed."
+      },
+      {
+        "type": "label",
+        "text": "Where that data lives"
+      },
+      {
+        "type": "p",
+        "text": "Conversations on Telegram are stored by Telegram under Telegram's own privacy policy; emails are stored by your and our email providers. This website itself keeps no copies. Please don't send passwords, wallet keys or other secrets — we never need them."
+      },
+      {
+        "type": "h2",
+        "id": "third-parties",
+        "n": 5,
+        "text": "Third-party services"
+      },
+      {
+        "type": "p",
+        "text": "This site links to Telegram profiles and channels (t.me). Those destinations are governed by Telegram's terms and privacy policy, not this one. When you run campaigns with us, advertising platforms and channel owners involved in your campaign process data under their own rules — we will always tell you which platforms a campaign uses before it starts."
+      },
+      {
+        "type": "h2",
+        "id": "your-rights",
+        "n": 6,
+        "text": "Your choices and rights"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Ask us what contact details we hold about you — we will tell you honestly.",
+          "Ask us to correct or delete your contact details — we will do it promptly.",
+          "Ask us not to contact you again — we will stop.",
+          "Email work@telesads.com or message @TeIeAd to exercise any of these."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Depending on where you live, you may have additional statutory privacy rights (for example under GDPR or Indian data-protection rules). Nothing in this policy limits those rights."
+      },
+      {
+        "type": "h2",
+        "id": "changes",
+        "n": 7,
+        "text": "Changes to this policy"
+      },
+      {
+        "type": "p",
+        "text": "If the site ever adds analytics, cookies or data storage, we will update this page and the change will be visible here before that goes live. The date at the top always reflects the current version."
+      }
+    ],
+    "faqs": [],
+    "related": [
+      {
+        "href": "/contact",
+        "kicker": "Contact",
+        "title": "Send a brief"
+      },
+      {
+        "href": "/about",
+        "kicker": "About us",
+        "title": "Small team, big Telegram energy"
+      }
+    ],
+    "relatedTitle": "Related",
+    "title": "Privacy Policy — TELES ADS",
+    "description": "How TELES ADS handles information: no cookies, no trackers, no data storage. The only data we hold is what you send us yourself on Telegram or by email.",
+    "date": null,
+    "short": "Privacy"
   }
 ]
