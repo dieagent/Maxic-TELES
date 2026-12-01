@@ -23,6 +23,10 @@ export default function CaseStudy({ data }: { data: Case }) {
         <div className="cs-body">
           <h2 className="cs-h">The context</h2><p className="cs-p">{data.context}</p>
           <h2 className="cs-h">What we did</h2><p className="cs-p">{data.solution}</p>
+          {data.story && (<>
+            <h2 className="cs-h">How the campaign ran</h2>
+            {data.story.map((para, i) => <p className="cs-p" key={i}>{para}</p>)}
+          </>)}
           <ul className="cs-tags">{data.tags.map((t) => <li key={t}>{t}</li>)}</ul>
         </div>
       </section>

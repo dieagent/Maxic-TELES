@@ -123,6 +123,12 @@
         "kicker": "Crypto & Web3",
         "title": "Crypto Advertising Agency | Web3 Ads",
         "description": "Crypto and Web3 advertising agency. Telegram campaigns, community growth and creative for tokens, exchanges, DeFi products and NFT projects."
+      },
+      {
+        "href": "/blog/telegram-ads-vs-channel-placements",
+        "kicker": "Insights",
+        "title": "Telegram Ads vs channel placements",
+        "description": "The two routes to Telegram audiences compared: cost, control, speed and when each wins."
       }
     ],
     "title": "Telegram Advertising Agency | TELES ADS",
@@ -508,6 +514,12 @@
         "kicker": "Pocket Option",
         "title": "Pocket Option Ads & Advertising Agency",
         "description": "Pocket Option advertising for signal channels, educators and affiliates where lawful. Telegram campaign management, compliant creative and honest reporting."
+      },
+      {
+        "href": "/blog/advertising-trading-channels-without-breaking-compliance",
+        "kicker": "Insights",
+        "title": "Advertising trading channels without breaking compliance",
+        "description": "How to promote trading offers without policy rejections or fake promises."
       }
     ],
     "title": "Trading Ads Agency | Trading Advertising | TELES ADS",
@@ -634,6 +646,12 @@
         "kicker": "Telegram Advertising",
         "title": "Telegram Advertising Agency",
         "description": "TELES ADS is a Telegram advertising agency running paid Telegram Ads, channel placements and campaign management for trading, crypto and online businesses."
+      },
+      {
+        "href": "/blog/telegram-vs-facebook-ads-for-trading",
+        "kicker": "Comparison",
+        "title": "Telegram vs Facebook ads for trading",
+        "description": "Where trading ads actually work: intent, policy reality and how to split budget."
       }
     ],
     "title": "Forex Ads Agency | Forex Advertising | TELES ADS",
@@ -1275,6 +1293,12 @@
         "kicker": "Trading Ads",
         "title": "Trading Ads Agency | Trading Advertising",
         "description": "Trading advertising agency for signal channels, educators and trading communities. Compliant creative, targeted Telegram campaigns and honest reporting."
+      },
+      {
+        "href": "/blog/telegram-ads-vs-channel-placements",
+        "kicker": "Insights",
+        "title": "Telegram Ads vs channel placements",
+        "description": "The two routes to Telegram audiences compared: cost, control, speed and when each wins."
       }
     ],
     "title": "Telegram Advertising Cost & Pricing Explained | TELES ADS",
@@ -1404,6 +1428,14 @@
       {
         "q": "How long should a first campaign run?",
         "a": "Long enough to gather meaningful data per placement — typically a short test across several channels before concentrating budget on whichever delivered the best cost per join."
+      },
+      {
+        "q": "Does Telegram have ads?",
+        "a": "Yes — two routes. The official Telegram Ads platform runs sponsored messages inside large channels, paid in Toncoin with strict category rules. Channel placements are bought directly from channel owners instead. We run both; the mechanics differ and so does the paperwork."
+      },
+      {
+        "q": "How long does the Telegram Ads review take?",
+        "a": "There is no official SLA. In practice a clean ad on a compliant destination usually clears within hours to a couple of business days; regulated niches like forex, crypto and binary can sit longer. Our Telegram Ads review page covers what reviewers check and what to fix before resubmitting."
       }
     ],
     "related": [
@@ -1430,6 +1462,12 @@
         "kicker": "Bots & Automation",
         "title": "Telegram Bot Development & Automation",
         "description": "Custom Telegram bot development and marketing automation — lead capture, onboarding flows, support bots and campaign automation built around your funnel."
+      },
+      {
+        "href": "/telegram-ads-review",
+        "kicker": "Telegram Ads fixes",
+        "title": "Telegram Ads stuck in review?",
+        "description": "What reviewers check, why ads decline, and the fixes to apply before you resubmit."
       }
     ],
     "title": "How to Advertise on Telegram: A Practical Guide | TELES ADS",
@@ -2053,5 +2091,154 @@
     "description": "How TELES ADS handles information: no cookies, no trackers, no data storage. The only data we hold is what you send us yourself on Telegram or by email.",
     "date": null,
     "short": "Privacy"
+  },
+  {
+    "slug": "telegram-ads-review",
+    "kind": "landing",
+    "kicker": "Telegram Ads fixes",
+    "h1": "Telegram Ads stuck in review? Read this first",
+    "intro": "The honest guide to the official Telegram Ads review stage: what reviewers look for, why ads sit in review, the decline reasons we see most, and the fixes to make before you resubmit. Written by a team that runs these campaigns weekly.",
+    "metaLine": "",
+    "stats": [
+      {
+        "value": "TON",
+        "label": "Official platform"
+      },
+      {
+        "value": "Weekly",
+        "label": "Review handling"
+      },
+      {
+        "value": "0",
+        "label": "Guarantees made"
+      }
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "id": "what-review-means",
+        "n": 1,
+        "text": "What “in review” actually means"
+      },
+      {
+        "type": "p",
+        "text": "When you submit an ad on the official Telegram Ads platform, it does not go live immediately. It enters a moderation queue where the platform checks your creative, your destination and your category against its advertising rules. An automated pass handles the obvious problems; humans handle the rest. A long review is not a rejection — it usually just means a person is still looking."
+      },
+      {
+        "type": "h2",
+        "id": "how-long-review-takes",
+        "n": 2,
+        "text": "How long the Telegram Ads review takes"
+      },
+      {
+        "type": "p",
+        "text": "There is no official service-level promise, so any exact number someone quotes you is invented. What we see running campaigns regularly: clean ads on compliant destinations often clear quickly — hours to a couple of business days. Regulated niches such as forex, crypto and binary get extra scrutiny and can sit longer."
+      },
+      {
+        "type": "p",
+        "text": "The practical move is planning. Submit with buffer before your launch date, and never build a campaign that only works if review clears same-day."
+      },
+      {
+        "type": "h2",
+        "id": "why-ads-get-declined",
+        "n": 3,
+        "text": "Why Telegram ads get declined"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Earnings promises: “guaranteed profit”, “no risk”, fixed-return claims — the fastest route to a rejection, and banned on our own copy too.",
+          "Destination mismatch: the landing page promises something the ad doesn't, or the page is broken, empty or unreachable.",
+          "Restricted categories without eligibility: real-money trading and betting carry platform-specific requirements that change; binary offers face the tightest limits.",
+          "Low-quality creative: unreadable screenshots, misleading interface look-alikes, clickbait that impersonates system messages.",
+          "Targeting and keyword problems: contexts the platform disallows for your category."
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "fix-before-resubmit",
+        "n": 4,
+        "text": "What to fix before you resubmit"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          "Read the actual decline reason — it names the policy, not the fix.",
+          "Align the promise: the ad, the creative and the landing page must all say the same thing.",
+          "Strip claims you can't prove: no fixed returns, no guarantees, no fake scarcity.",
+          "Fix the destination: working page, honest content, a real way to contact you, a privacy policy.",
+          "Resubmit once, with changes. Repeated identical resubmits waste time and can make the queue treat you worse."
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "how-we-handle-reviews",
+        "n": 5,
+        "text": "How we handle reviews for clients"
+      },
+      {
+        "type": "p",
+        "text": "Every campaign we run goes out with compliance-first creative and a destination that can survive scrutiny, because that is the only lever you truly control. When something gets held or declined, we read the reason, change the actual problem and resubmit once."
+      },
+      {
+        "type": "label",
+        "text": "What we won't promise"
+      },
+      {
+        "type": "p",
+        "text": "Nobody outside the platform can guarantee approval or a review time. Anyone who does is selling you something else. What we can promise: your campaign never depends on a lucky review."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does Telegram have ads?",
+        "a": "Yes — two routes. The official Telegram Ads platform shows sponsored messages in large channels and is paid in Toncoin with strict category rules. Separately, channel placements are bought directly from channel owners. We run both and publish the comparison in our cost guide."
+      },
+      {
+        "q": "Why is my Telegram ad still in review?",
+        "a": "Most often: a regulated niche, a destination the reviewers had to look at closely, or simply queue volume. If it has been several business days, check that the destination loads, the creative makes no earnings claims, and the category matches your ad. Then resubmit once with changes."
+      },
+      {
+        "q": "Why did my Telegram ads get declined?",
+        "a": "The most common reasons are earnings promises, landing pages that don't match the ad, restricted categories without eligibility, and low-quality or misleading creative. The decline message names the policy — fix that specific thing before resubmitting."
+      },
+      {
+        "q": "Can you get my ads approved faster?",
+        "a": "No, and be suspicious of anyone who says they can. Approval speed is controlled by the platform. What we control is how clean your submission is the first time, which is what actually shortens the process."
+      }
+    ],
+    "related": [
+      {
+        "href": "/telegram-advertising",
+        "kicker": "Service",
+        "title": "Telegram Advertising Agency",
+        "description": "How we plan, buy and manage Telegram ad campaigns end to end."
+      },
+      {
+        "href": "/how-to-advertise-on-telegram",
+        "kicker": "Guide",
+        "title": "How to advertise on Telegram",
+        "description": "The six-step practical guide, from destination to cost per join."
+      },
+      {
+        "href": "/telegram-ads-cost",
+        "kicker": "Pricing",
+        "title": "What Telegram advertising costs",
+        "description": "The five factors that move your cost, with honest starting prices."
+      },
+      {
+        "href": "/blog/telegram-vs-facebook-ads-for-trading",
+        "kicker": "Comparison",
+        "title": "Telegram vs Facebook ads for trading",
+        "description": "Where trading ads actually work: intent, policy reality and budget split."
+      }
+    ],
+    "relatedTitle": "Next steps",
+    "title": "Telegram Ads Review: Times, Declines & Fixes | TELES ADS",
+    "description": "Why Telegram Ads sit in review, what reviewers check, the decline reasons we see most, and the fixes to apply before you resubmit your campaign.",
+    "date": null,
+    "short": "Ads review"
   }
 ]

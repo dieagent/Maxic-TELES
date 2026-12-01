@@ -38,6 +38,19 @@ export default function ContactBody() {
         <p className="brief-status" role="status" aria-live="polite"></p>
       </form>
     </section>
+
+    <section className="sp-body" id="after">
+      <aside className="sp-toc"></aside>
+      <div className="sp-content">
+        <h2 className="sp-h2" id="after-you-send"><span className="sp-n">01</span>What happens after you send it</h2>
+        <ol className="sp-list">
+          <li>We read the brief and reply with questions or a plan — usually the same day on Telegram.</li>
+          <li>You get a written quote with exact scope and total budget, including whether ad spend is included, before anything is committed.</li>
+          <li>Once approved, the campaign runs with reports on the package rhythm — and every run ends with before/after numbers you can check.</li>
+        </ol>
+        <p className="sp-p">No follow-up spam, no stored data, no pressure. If we're not the right fit for your niche, we'll say so and point you somewhere honest.</p>
+      </div>
+    </section>
   </main>
   );
 }

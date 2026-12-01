@@ -39,6 +39,16 @@ export default function WorkBody() {
       </div>
       <div className="projects">{site.clients.map((c) => <ProjectCard key={c.slug} slug={c.slug} />)}      </div>
     </section>
+
+    <section className="cs-info work-how" id="how">
+      <div className="cs-side"><p className="kicker">The method</p><p className="cs-when">No padding, no guarantees</p></div>
+      <div className="cs-body">
+        <h2 className="cs-h">Behind the before and after</h2>
+        <p className="cs-p">Every campaign here runs the same honest loop: a destination worth visiting, ads written to filter rather than flatter, placements and platform campaigns aimed at the niche, and a report that shows what the spend actually bought. Package scope is fixed, so the math at the end is simple — spend divided by real, verified joins.</p>
+        <p className="cs-p">The screenshots are unedited and each case study opens the books: packages used, days run, cost per added member. If that's the kind of advertising you want for your channel, the pricing guide explains the mechanics, or send a brief and we'll come back with a plan.</p>
+        <p className="cs-p">Past campaigns don't guarantee future ones — niche, offer and budget move every result. What we promise is process: clean creative, vetted placements and numbers you can check.</p>
+      </div>
+    </section>
   </main>
   );
 }
