@@ -1,0 +1,48 @@
+import React from "react";
+import site from "@/data/site.json";
+import { clientBySlug, ProjectCardInner } from "./ui";
+
+type Case = (typeof site.cases)[number];
+
+/** Case-study page body: hero, context, results, before/after gallery, more work. */
+export default function CaseStudy({ data }: { data: Case }) {
+  const c = clientBySlug(data.slug);
+  const more = site.cases.filter((x) => x.slug !== data.slug).slice(0, 3);
+  return (
+    <main id="main" className="page-case" style={{ ["--c" as string]: c.color, ["--bg" as string]: c.bg }}>
+      <section className="cs-hero" id="top">
+        <img className="cs-hero-img" src={`/assets/cases/hero-${c.slug}.jpg`} alt={`${c.name} channel before and after`} width={1800} height={1000} />
+        <a className="cs-back nav-pill" href="/work">← Back to our work</a>
+        <h1 className="cs-title">{c.name}</h1>
+      </section>
+
+      <section className="cs-info">
+        <div className="cs-side"><p className="kicker">{data.category}</p><p className="cs-when">{data.when}</p></div>
+        <div className="cs-body">
+          <h2 className="cs-h">The context</h2><p className="cs-p">{data.context}</p>
+          <h2 className="cs-h">What we did</h2><p className="cs-p">{data.solution}</p>
+          <ul className="cs-tags">{data.tags.map((t) => <li key={t}>{t}</li>)}</ul>
+        </div>
+      </section>
+
+      <section className="cs-results">
+        <p className="kicker">The results</p>
+        <div className="cs-stats">{data.stats.map((s) => <div className="cs-stat" key={s.label}><b>{s.value}</b><span>{s.label}</span></div>)}</div>
+        {data.value && <p className="cs-value">{data.value}</p>}
+        {data.quote && <blockquote className="cs-quote"><p>“{data.quote.text}”</p><cite>{data.quote.by}</cite></blockquote>}
+        <p className="cs-note">Member counts are rounded as displayed in the channel, so growth figures are approximate and include organic joins and leaves. Past results don’t guarantee future ones.</p>
+      </section>
+
+      <section className="cs-gallery">
+        <figure className="cs-shot"><span className="cs-shot-tag">{data.shotLabels[0]}</span><img src={`/assets/clients/${c.slug}-before.jpg`} alt={`${c.name} channel before the campaign`} loading="lazy" /></figure>
+        <figure className="cs-shot"><span className="cs-shot-tag cs-shot-tag--c">{data.shotLabels[1]}</span><img src={`/assets/clients/${c.slug}-after.jpg`} alt={`${c.name} channel after the campaign`} loading="lazy" /></figure>
+        <figure className="cs-wide"><img src={`/assets/cases/hover-${c.slug}.jpg`} alt={`${c.name} results summary`} loading="lazy" /></figure>
+      </section>
+
+      <section className="work cs-more">
+        <div className="sec-head"><p className="kicker">Featured work</p><h2 className="sec-title dual" data-split="">More<br />work</h2></div>
+        <div className="projects">{more.map((m) => <ProjectCardInner key={m.slug} slug={m.slug} />)}</div>
+      </section>
+    </main>
+  );
+}

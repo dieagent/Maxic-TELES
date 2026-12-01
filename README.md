@@ -1,0 +1,80 @@
+# TELES ADS website (Next.js)
+
+The TELES ADS site as a Next.js 15 app (App Router, TypeScript, React 19). Every page is pre-rendered to static HTML at build time, so it's fast and fully crawlable by search engines and AI assistants.
+
+## Run it
+
+```bash
+npm install
+npm run dev      # http://localhost:3000
+npm run build    # production build (what Vercel runs)
+npm start        # serve the production build
+```
+
+Node 18.18 or newer.
+
+## Deploy on Vercel
+
+1. Push this folder to a GitHub repository (for example `telesV1`), with this folder as the repository root.
+2. In Vercel, click **Add New → Project**, import the repository and click **Deploy**. Vercel detects Next.js; no settings or environment variables are needed.
+3. Under **Settings → Domains**, add `telesads.com` and `www.telesads.com`, then set the DNS records Vercel shows at your domain registrar.
+4. Once it's live, submit `https://telesads.com/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
+
+## Project structure
+
+```
+src/
+  app/                    routes (one folder per URL)
+    layout.tsx            fonts, loader, logo sprite, skip link
+    page.tsx              /
+    about/ work/ contact/ blog/       /about, /work, /contact, /blog
+    blog/[slug]/          /blog/<article>
+    [slug]/               landing pages (/forex-ads …), /services, /sectors, case studies (/work-quotex …)
+    not-found.tsx         404
+    sitemap.ts robots.ts  /sitemap.xml and /robots.txt, generated from the data
+  components/
+    Shell.tsx             nav + page + footer + contact overlay + motion
+    Nav, Footer, Loader, ContactOverlay, LogoSprite
+    SeoPage.tsx           template for landing pages, services, sectors and articles
+    CaseStudy.tsx         template for case studies
+    ui.tsx                ProjectCard, Plans, Faq, Related, Cta, Talk button, JsonLd …
+    Motion.tsx            starts the animation layer in the browser
+  content/                page bodies for home, about, work and contact
+  data/
+    site.json             clients, case studies, packages, home FAQ
+    pages.json            landing pages, services, sectors (text, FAQs, related links)
+    posts.json            blog articles
+  lib/seo.ts              metadata (canonical, Open Graph, Twitter) and JSON-LD builders
+  motion/site.js          GSAP + ScrollTrigger + SplitText + DrawSVG + Lenis animations
+public/
+  assets/                 images, logo, share image, favicon
+  llms.txt, llms-full.txt summaries for AI assistants
+```
+
+## Editing content
+
+- **Landing page or service text, FAQs:** `src/data/pages.json`
+- **Blog articles:** `src/data/posts.json`. To add one, copy an entry, change `slug`, `h1`, `title`, `description`, `date` and `body`. The route, sitemap and JSON-LD update automatically.
+- **Packages and prices:** `src/data/site.json` → `packages`. This updates the home page, the pricing guide and the structured data.
+- **Clients and case studies:** `src/data/site.json` → `clients` and `cases`. Images go in `public/assets/clients/` and `public/assets/cases/`.
+- **Team (About page):** `src/content/AboutBody.tsx`, in the `.team-grid` block. Photos are in `public/assets/about/` (placeholders for now).
+- **AI summary:** edit `public/llms.txt` and `public/llms-full.txt` whenever prices, results or contacts change.
+
+## SEO
+
+- Clean URLs, the same as the old site (`/telegram-advertising`, `/forex-ads`, `/blog/…`).
+- Every page has a canonical URL, a description, and Open Graph and Twitter cards.
+- **Structured data (JSON-LD) on every page:**
+  - Organization and WebSite everywhere.
+  - ProfessionalService with priced offers on the home page.
+  - Service and FAQPage on the landing pages.
+  - BlogPosting on articles, Article on case studies.
+  - Breadcrumbs throughout.
+- **`robots.txt`:** welcomes search engines and AI crawlers (GPTBot, ClaudeBot, PerplexityBot, Google-Extended and others).
+- **Redirects** in `next.config.mjs`: `/agent` → `/`, and old `.html` addresses go to their clean URLs.
+
+## Animations
+
+`src/motion/site.js` holds all the motion, started per page by `<Motion page="…" />`. Internal links are normal page loads, so each page starts fresh and the loader is skipped when moving between pages. Hidden start states are set in JavaScript, so content stays visible without JavaScript or with reduced motion turned on.
+
+Fonts: Bricolage Grotesque and Inter Tight, self-hosted through `next/font`. No paid licences are needed.

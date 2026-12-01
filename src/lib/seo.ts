@@ -1,0 +1,84 @@
+import type { Metadata } from "next";
+import site from "@/data/site.json";
+
+export const DOMAIN = "https://telesads.com";
+export const ORG_ID = `${DOMAIN}/#organization`;
+const UPDATED = "2026-12-01";
+
+type Json = Record<string, unknown>;
+
+/* ------------------------------------------------------------------ metadata */
+export function buildMetadata(opts: { path: string; title: string; description: string; image?: string; type?: "website" | "article"; noindex?: boolean }): Metadata {
+  const url = DOMAIN + opts.path;
+  const image = DOMAIN + (opts.image ?? "/assets/og-image.jpg");
+  return {
+    title: { absolute: opts.title },
+    description: opts.description,
+    alternates: { canonical: url },
+    robots: opts.noindex ? { index: false, follow: true } : { index: true, follow: true, "max-image-preview": "large" },
+    openGraph: { siteName: "TELES ADS", type: opts.type ?? "website", title: opts.title, description: opts.description, url, images: [{ url: image, width: 1200, height: 630 }] },
+    twitter: { card: "summary_large_image", title: opts.title, description: opts.description, images: [image] },
+  };
+}
+
+/* ------------------------------------------------------------------ JSON-LD */
+export const organization: Json = {
+  "@type": "Organization",
+  "@id": ORG_ID,
+  name: "TELES ADS",
+  url: `${DOMAIN}/`,
+  logo: { "@type": "ImageObject", url: `${DOMAIN}/assets/logo-512.png`, width: 512, height: 512 },
+  image: `${DOMAIN}/assets/og-image.jpg`,
+  email: "work@telesads.com",
+  description:
+    "TELES ADS is a Telegram-first advertising and digital growth agency. It runs Telegram Ads and channel promotion, Meta, Instagram and Google campaigns, creative, Telegram bots and automation for forex, binary, crypto, signal, creator, SaaS and online-business communities. Representation in India and the UAE, clients worldwide.",
+  foundingDate: "2024-08",
+  areaServed: ["India", "United Arab Emirates", "Worldwide"],
+  knowsAbout: ["Telegram Ads", "Telegram channel promotion", "Forex advertising", "Crypto advertising", "Binary trading advertising", "Meta Ads", "Google Ads", "Telegram bot development", "Marketing automation"],
+  sameAs: ["https://t.me/TelesAds"],
+  contactPoint: [{ "@type": "ContactPoint", contactType: "sales", email: "work@telesads.com", url: "https://t.me/TeIeAd", availableLanguage: ["English", "Hindi"] }],
+};
+
+export const website: Json = { "@type": "WebSite", "@id": `${DOMAIN}/#website`, url: `${DOMAIN}/`, name: "TELES ADS", publisher: { "@id": ORG_ID }, inLanguage: "en" };
+
+export const offers: Json = {
+  "@type": "OfferCatalog",
+  name: "TELES ADS packages",
+  itemListElement: site.packages.map((p) => ({
+    "@type": "Offer",
+    name: `${p.name} package`,
+    price: String(p.price),
+    priceCurrency: "USD",
+    description: `${p.summary} Duration: ${p.per === "month" ? "1 month" : p.per}. Reach figures are targets, not guarantees.`,
+    url: `${DOMAIN}/telegram-ads-cost`,
+  })),
+};
+
+export function webpage(path: string, name: string, description: string, kind = "WebPage"): Json {
+  return { "@type": kind, "@id": `${DOMAIN}${path}#webpage`, url: DOMAIN + path, name, description, isPartOf: { "@id": `${DOMAIN}/#website` }, about: { "@id": ORG_ID }, inLanguage: "en" };
+}
+
+export function breadcrumb(items: [string, string][]): Json {
+  return { "@type": "BreadcrumbList", itemListElement: items.map(([name, path], i) => ({ "@type": "ListItem", position: i + 1, name, item: DOMAIN + path })) };
+}
+
+export function faqPage(faqs: { q: string; a: string }[]): Json {
+  return { "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) };
+}
+
+export function service(path: string, name: string, serviceType: string, description: string, withOffers = false): Json {
+  const s: Json = { "@type": "Service", "@id": `${DOMAIN}${path}#service`, name, serviceType, description, url: DOMAIN + path, provider: { "@id": ORG_ID }, areaServed: organization.areaServed };
+  if (withOffers) s.offers = (offers as { itemListElement: Json[] }).itemListElement;
+  return s;
+}
+
+export function article(path: string, headline: string, description: string, image: string, published: string, type = "Article", extra: Json = {}): Json {
+  return {
+    "@type": type, "@id": `${DOMAIN}${path}#article`, headline, description, url: DOMAIN + path, image: DOMAIN + image,
+    datePublished: published, dateModified: UPDATED, author: { "@id": ORG_ID }, publisher: { "@id": ORG_ID }, inLanguage: "en", mainEntityOfPage: DOMAIN + path, ...extra,
+  };
+}
+
+export function graph(...nodes: Json[]): Json {
+  return { "@context": "https://schema.org", "@graph": [organization, website, ...nodes] };
+}

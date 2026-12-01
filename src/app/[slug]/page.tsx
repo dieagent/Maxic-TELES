@@ -1,0 +1,64 @@
+import { notFound } from "next/navigation";
+import Shell from "@/components/Shell";
+import SeoPage, { type ContentPage } from "@/components/SeoPage";
+import CaseStudy from "@/components/CaseStudy";
+import { JsonLd, clientBySlug } from "@/components/ui";
+import { buildMetadata, graph, webpage, breadcrumb, service, faqPage, article, ORG_ID } from "@/lib/seo";
+import pages from "@/data/pages.json";
+import site from "@/data/site.json";
+
+/* One route for every top-level content page:
+   landing pages (/forex-ads …), /services, /sectors and case studies (/work-quotex …). */
+type Params = { params: Promise<{ slug: string }> };
+const content = pages as ContentPage[];
+const findPage = (slug: string) => content.find((p) => p.slug === slug);
+const findCase = (slug: string) => (slug.startsWith("work-") ? site.cases.find((c) => `work-${c.slug}` === slug) : undefined);
+
+export const dynamicParams = false;
+export function generateStaticParams() {
+  return [...content.map((p) => ({ slug: p.slug })), ...site.cases.map((c) => ({ slug: `work-${c.slug}` }))];
+}
+
+export async function generateMetadata({ params }: Params) {
+  const { slug } = await params;
+  const cs = findCase(slug);
+  if (cs) return buildMetadata({ path: `/${slug}`, title: cs.title, description: cs.description, type: "article", image: `/assets/cases/hero-${cs.slug}.jpg` });
+  const p = findPage(slug);
+  return p ? buildMetadata({ path: `/${slug}`, title: p.title, description: p.description }) : {};
+}
+
+export default async function Page({ params }: Params) {
+  const { slug } = await params;
+  const path = `/${slug}`;
+  const cs = findCase(slug);
+  if (cs) {
+    const name = clientBySlug(cs.slug).name;
+    return (
+      <Shell page="case">
+        <JsonLd data={graph(webpage(path, cs.title, cs.description), article(path, `${name}: Telegram growth case study`, cs.description, `/assets/cases/hero-${cs.slug}.jpg`, "2026-10-15", "Article", { about: name }),
+          breadcrumb([["Home", "/"], ["Work", "/work"], [name, path]]))} />
+        <CaseStudy data={cs} />
+      </Shell>
+    );
+  }
+  const p = findPage(slug);
+  if (!p) notFound();
+  const isHub = slug === "services" || slug === "sectors";
+  const nodes = [
+    webpage(path, p.title, p.description, slug === "sectors" ? "CollectionPage" : "WebPage"),
+    ...(isHub ? [] : [service(path, p.h1, p.short ?? p.kicker, p.description, slug === "telegram-ads-cost")]),
+    breadcrumb([["Home", "/"], [p.short ?? p.kicker, path]]),
+    ...(p.faqs.length ? [faqPage(p.faqs)] : []),
+    ...(slug === "services" ? [{
+      "@type": "ItemList", name: "TELES ADS services",
+      itemListElement: ["Telegram Advertising", "Meta & Instagram Advertising", "Google Advertising", "Creative Services", "Telegram Growth Consulting", "Telegram Bot Development", "Automation & AI"]
+        .map((name, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Service", name, provider: { "@id": ORG_ID } } })),
+    }] : []),
+  ];
+  return (
+    <Shell page="seo" current={slug === "services" ? "/services" : undefined}>
+      <JsonLd data={graph(...nodes)} />
+      <SeoPage page={p} />
+    </Shell>
+  );
+}

@@ -1,0 +1,82 @@
+import React from "react";
+import { Swirl, Faq, Related, Cta, Cases, PlansInner, type RelatedLink } from "./ui";
+
+export type Block =
+  | { type: "h2"; id: string; n: number; text: string }
+  | { type: "h3"; text: string }
+  | { type: "p"; text: string }
+  | { type: "label"; text: string }
+  | { type: "pills" | "list"; ordered: boolean; items: string[] }
+  | { type: "quote"; text: string };
+
+export type ContentPage = {
+  slug: string; kind: "landing" | "post"; kicker: string; h1: string; intro: string; metaLine: string;
+  stats: { value: string; label: string }[]; body: Block[]; faqs: { q: string; a: string }[]; related: RelatedLink[];
+  title: string; description: string; date?: string | null; short?: string; cases?: string[]; pricing?: boolean; relatedTitle?: string;
+  category?: string; readMeta?: string;
+};
+
+const STICKER_R = [-5, 4, -3, 6];
+
+function BodyBlock({ b }: { b: Block }) {
+  switch (b.type) {
+    case "h2": return <h2 className="sp-h2" id={b.id}><span className="sp-n">{String(b.n).padStart(2, "0")}</span>{b.text}</h2>;
+    case "h3": return <h3 className="sp-h3">{b.text}</h3>;
+    case "p": return <p className="sp-p">{b.text}</p>;
+    case "label": return <p className="sp-label">{b.text}</p>;
+    case "pills": return <ul className="sp-pills">{b.items.map((i) => <li key={i}>{i}</li>)}</ul>;
+    case "list": {
+      const items = b.items.map((i) => <li key={i}>{i}</li>);
+      return b.ordered ? <ol className="sp-list">{items}</ol> : <ul className="sp-list">{items}</ul>;
+    }
+    case "quote": return <blockquote className="sp-quote"><p>{b.text}</p></blockquote>;
+  }
+}
+
+/** Template for landing pages, services, sectors and blog posts. */
+export default function SeoPage({ page }: { page: ContentPage }) {
+  const post = page.kind === "post";
+  const toc = page.body.filter((b): b is Extract<Block, { type: "h2" }> => b.type === "h2");
+  return (
+    <main id="main" className={`page-seo${post ? " page-post" : ""}`}>
+      <section className={`sp-hero${post ? " sp-hero--post" : ""}`} id="top">
+        <Swirl />
+        <nav className="sp-crumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a><span>/</span>
+          {post && (<><a href="/blog">Insights</a><span>/</span></>)}
+          <span aria-current="page">{page.kicker || page.h1}</span>
+        </nav>
+        {page.kicker && !post && <span className="pill pill--ink sp-kicker">{page.kicker}</span>}
+        {page.metaLine && <p className="sp-meta">{page.metaLine}</p>}
+        <h1 className="sp-title">{page.h1}</h1>
+        <p className="sp-intro">{page.intro}</p>
+        {page.stats.length > 0 && (
+          <div className="sp-stats">
+            {page.stats.map((s, i) => (
+              <div className="sp-stat" key={s.label} style={{ ["--r" as string]: `${STICKER_R[i % 4]}deg` }}><b>{s.value}</b><span>{s.label}</span></div>
+            ))}
+          </div>
+        )}
+      </section>
+
+      <section className="sp-body">
+        <aside className="sp-toc">
+          {toc.length > 1 && (<><p className="kicker">On this page</p><ol>{toc.map((t) => <li key={t.id}><a href={`#${t.id}`}>{t.text}</a></li>)}</ol></>)}
+        </aside>
+        <div className="sp-content">{page.body.map((b, i) => <BodyBlock key={i} b={b} />)}</div>
+      </section>
+
+      {page.pricing && (
+        <section className="sp-plans">
+          <div className="sec-head"><p className="kicker">Packages</p><h2 className="sec-title dual" data-split="">Starting<br />prices</h2></div>
+          <PlansInner variant="summary" />
+          <p className="plans-note">Reach figures are campaign targets, not guarantees. Prices are starting points; a written quote confirms scope and whether ad spend is included.</p>
+        </section>
+      )}
+      <Cases slugs={page.cases ?? []} />
+      <Faq faqs={page.faqs} />
+      <Related links={page.related} title={page.relatedTitle ?? "Keep reading"} />
+      <Cta text={post ? "Want this run for you instead of by you?" : undefined} />
+    </main>
+  );
+}
