@@ -94,6 +94,10 @@ export function initSite(page) {
   // refresh mid-anim and make scroll scenes jump or skip.
   ScrollTrigger.config({ ignoreMobileResize: true });
   window.addEventListener("load", function () { ScrollTrigger.refresh(); }, { once: true, signal: pageCtl.signal });
+  // Lazy images load after ScrollTrigger measured positions; their pop-in
+  // shifts layout (the "stuck/jump while scrolling" feel). Refresh on loads.
+  var imgRefresh = debounce(function () { ScrollTrigger.refresh(); }, 250);
+  document.addEventListener("load", function (e) { if (e.target && e.target.tagName === "IMG") imgRefresh(); }, true);
 
   /* ---------- Smooth scroll ---------- */
   if (Lenis && !lenis) {
@@ -1055,7 +1059,7 @@ export function initSite(page) {
       var bar = $(".rule-bar i", r);
       gsap.to(bar, {
         scaleX: 1, ease: "none",
-        scrollTrigger: { trigger: r, start: i === 0 ? "top center" : "top bottom", end: function () { return "top " + pinTop(i) + "px"; }, scrub: true, invalidateOnRefresh: true }
+        scrollTrigger: { trigger: r, start: i === 0 ? "top center" : "top bottom", end: function () { return "top " + pinTop(i) + "px"; }, scrub: 0.4, invalidateOnRefresh: true }
       });
       var title = $(".rule-title", r), text = $(".rule-text", r), label = $(".rule-label", r);
       var chars = SplitText.create(title, { type: "words,chars", charsClass: "ch", mask: "chars" }).chars;
@@ -1104,7 +1108,7 @@ export function initSite(page) {
     plans.forEach(function (pl) { gsap.set(pl, { rotation: readRot(pl) }); });
     ScrollTrigger.batch(".plan", {
       start: "top 88%", once: true,
-      onEnter: function (els) { gsap.from(els, { y: 140, scale: 0.8, opacity: 0, rotation: 0, duration: 1, ease: "back.out(1.6)", stagger: 0.1 }); }
+      onEnter: function (els) { gsap.from(els, { y: 80, scale: 0.92, opacity: 0, rotation: 0, duration: 0.7, ease: "power3.out", stagger: 0.06 }); }
     });
     gsap.from(".plans-note", { opacity: 0, y: 20, duration: 0.8, scrollTrigger: { trigger: ".plans-note", start: "top 95%", once: true } });
     if (!canHover) return;
@@ -1128,7 +1132,7 @@ export function initSite(page) {
       .to(chars, { yPercent: 0, duration: 0.9, ease: "back.out(1.7)", stagger: 0.03 }, 0.2)
       .to(back, { scale: 1, duration: 0.6, ease: "back.out(2.5)" }, 0.5);
     onLoaderDone(function () { tl.play(); });
-    gsap.to(img, { yPercent: 12, ease: "none", scrollTrigger: { trigger: ".cs-hero", start: "top top", end: "bottom top", scrub: true } });
+    gsap.to(img, { yPercent: 12, ease: "none", scrollTrigger: { trigger: ".cs-hero", start: "top top", end: "bottom top", scrub: 0.4 } });
 
     $$(".cs-h, .cs-p").forEach(function (el) {
       var lines = SplitText.create(el, { type: "lines", mask: "lines", linesClass: "ln" }).lines;
@@ -1241,7 +1245,7 @@ export function initSite(page) {
     });
     ScrollTrigger.batch(".rel-card, .post-card", {
       start: "top 92%", once: true,
-      onEnter: function (els) { gsap.from(els, { y: 100, scale: 0.85, opacity: 0, duration: 0.9, ease: "back.out(1.6)", stagger: 0.08 }); }
+      onEnter: function (els) { gsap.from(els, { y: 70, scale: 0.94, opacity: 0, duration: 0.65, ease: "power3.out", stagger: 0.05 }); }
     });
     gsap.from(".sp-cta-btns .talk", { scale: 0, duration: 0.6, ease: "back.out(2.5)", stagger: 0.1, scrollTrigger: { trigger: ".sp-cta", start: "top 75%", once: true } });
     if ($(".brief-form")) {

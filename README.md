@@ -31,6 +31,22 @@ on the Render static-site service (API `serviceDetails.headers`). Legacy
 `.html` URL redirects were dropped (static host doesn't apply `_redirects`);
 old URLs simply 404 now. Legacy `/agent` URL also 404s — remove if unwanted.
 
+## Scroll stability (user-reported jank, fixed)
+
+Root causes found by frame-by-frame probing and fixed:
+1. Lazy images without intrinsic dimensions -> layout shift while scrolling
+   (content "jumps/sticks" as images pop in, ScrollTrigger positions stale).
+   Every `<img>` now carries measured width/height (generated
+   `src/data/imageDims.json` + `D()` helper in CaseStudy/AboutBody), and
+   motion/site.js refreshes ScrollTrigger (debounced) on image load as a net.
+2. Entrance reveals too heavy on mobile (y:140, 1s, back.out) -> felt like
+   late "stuck then jump". Lightened: y:70-80, 0.65-0.7s, power3.out.
+3. `scrub: true` on rules bars / case parallax -> snappy 1:1 with flicks;
+   now `scrub: 0.4` for smooth two-way motion.
+
+Verified: long-idle drift <=4px on home/about/blog/SEO (3s holds at 3 scroll
+positions per page), blink-probe and 24-check QA suite in `qa/`.
+
 ## Run it
 
 ```bash

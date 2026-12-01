@@ -1,4 +1,6 @@
 import React from "react";
+import dims from "@/data/imageDims.json";
+const D = (f: string) => (dims as unknown as Record<string, [number, number]>)[f] ?? [900, 1200];
 import site from "@/data/site.json";
 import { clientBySlug, ProjectCardInner } from "./ui";
 
@@ -34,9 +36,9 @@ export default function CaseStudy({ data }: { data: Case }) {
       </section>
 
       <section className="cs-gallery">
-        <figure className="cs-shot"><span className="cs-shot-tag">{data.shotLabels[0]}</span><img src={`/assets/clients/${c.slug}-before.jpg`} alt={`${c.name} channel before the campaign`} loading="lazy" /></figure>
-        <figure className="cs-shot"><span className="cs-shot-tag cs-shot-tag--c">{data.shotLabels[1]}</span><img src={`/assets/clients/${c.slug}-after.jpg`} alt={`${c.name} channel after the campaign`} loading="lazy" /></figure>
-        <figure className="cs-wide"><img src={`/assets/cases/hover-${c.slug}.jpg`} alt={`${c.name} results summary`} loading="lazy" /></figure>
+        <figure className="cs-shot"><span className="cs-shot-tag">{data.shotLabels[0]}</span><img src={`/assets/clients/${c.slug}-before.jpg`} width={D(`${c.slug}-before.jpg`)[0]} height={D(`${c.slug}-before.jpg`)[1]} alt={`${c.name} channel before the campaign`} loading="lazy" /></figure>
+        <figure className="cs-shot"><span className="cs-shot-tag cs-shot-tag--c">{data.shotLabels[1]}</span><img src={`/assets/clients/${c.slug}-after.jpg`} width={D(`${c.slug}-after.jpg`)[0]} height={D(`${c.slug}-after.jpg`)[1]} alt={`${c.name} channel after the campaign`} loading="lazy" /></figure>
+        <figure className="cs-wide"><img src={`/assets/cases/hover-${c.slug}.jpg`} width={900} height={1125} alt={`${c.name} results summary`} loading="lazy" /></figure>
       </section>
 
       <section className="work cs-more">

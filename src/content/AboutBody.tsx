@@ -1,4 +1,6 @@
 import React from "react";
+import dims from "@/data/imageDims.json";
+const D = (f: string) => (dims as unknown as Record<string, [number, number]>)[f] ?? [800, 800];
 
 export default function AboutBody() {
   return (
@@ -121,24 +123,24 @@ export default function AboutBody() {
       </div>
       <div className="slider mood-row" data-speed="1" data-dir="-1" data-hover-slow>
         <div className="slider-track">
-          <div className="mood"><img src="/assets/about/real/need-clients.jpg" alt="TELES ADS NEED CLIENTS written on a yellow car" loading="lazy" /></div>
-          <div className="mood"><img src="/assets/clients/killerpips-after.jpg" alt="Killerpips channel after a campaign" loading="lazy" /></div>
-          <div className="mood"><img src="/assets/about/real/generate-leads.jpg" alt="Start generate leads poster" loading="lazy" /></div>
-          <div className="mood"><img src="/assets/clients/matematik-after.jpg" alt="Russian-language trading channel after a campaign" loading="lazy" /></div>
-          <div className="mood"><img src="/assets/about/real/teles-art.jpg" alt="TELES ADS artwork" loading="lazy" /></div>
-          <div className="mood"><img src="/assets/clients/x-trader-marco-after.jpg" alt="X Trader Marco channel after a campaign" loading="lazy" /></div>
-          <div className="mood"><img src="/assets/about/real/detective.jpg" alt="Pixel detective mascot" loading="lazy" /></div>
+          <div className="mood"><img src="/assets/about/real/need-clients.jpg" width={D("need-clients.jpg")[0]} height={D("need-clients.jpg")[1]} alt="TELES ADS NEED CLIENTS written on a yellow car" loading="lazy" /></div>
+          <div className="mood"><img src="/assets/clients/killerpips-after.jpg" width={D("killerpips-after.jpg")[0]} height={D("killerpips-after.jpg")[1]} alt="Killerpips channel after a campaign" loading="lazy" /></div>
+          <div className="mood"><img src="/assets/about/real/generate-leads.jpg" width={D("generate-leads.jpg")[0]} height={D("generate-leads.jpg")[1]} alt="Start generate leads poster" loading="lazy" /></div>
+          <div className="mood"><img src="/assets/clients/matematik-after.jpg" width={D("matematik-after.jpg")[0]} height={D("matematik-after.jpg")[1]} alt="Russian-language trading channel after a campaign" loading="lazy" /></div>
+          <div className="mood"><img src="/assets/about/real/teles-art.jpg" width={D("teles-art.jpg")[0]} height={D("teles-art.jpg")[1]} alt="TELES ADS artwork" loading="lazy" /></div>
+          <div className="mood"><img src="/assets/clients/x-trader-marco-after.jpg" width={D("x-trader-marco-after.jpg")[0]} height={D("x-trader-marco-after.jpg")[1]} alt="X Trader Marco channel after a campaign" loading="lazy" /></div>
+          <div className="mood"><img src="/assets/about/real/detective.jpg" width={D("detective.jpg")[0]} height={D("detective.jpg")[1]} alt="Pixel detective mascot" loading="lazy" /></div>
         </div>
       </div>
       <div className="slider mood-row" data-speed="1" data-dir="1" data-hover-slow>
         <div className="slider-track">
-          <div className="mood"><img src="/assets/clients/metehan-salih-after.jpg" alt="Turkish trading channel after a campaign" loading="lazy" /></div>
-          <div className="mood"><img src="/assets/clients/bkc-after.jpg" alt="Binance Killers channel after a campaign" loading="lazy" /></div>
-          <div className="mood"><img src="/assets/clients/a2-trader-after.jpg" alt="A2 Trader channel after a campaign" loading="lazy" /></div>
-          <div className="mood"><img src="/assets/clients/lc-trader-after.jpg" alt="LC Trader channel after a campaign" loading="lazy" /></div>
-          <div className="mood"><img src="/assets/clients/gold-platinum-after.jpg" alt="Gold Platinum channel after a campaign" loading="lazy" /></div>
-          <div className="mood"><img src="/assets/clients/trippatrading-after.jpg" alt="TrippaTrading channel after a campaign" loading="lazy" /></div>
-          <div className="mood"><img src="/assets/clients/flexx-trading-after.jpg" alt="Flexx Trading channel after a campaign" loading="lazy" /></div>
+          <div className="mood"><img src="/assets/clients/metehan-salih-after.jpg" width={D("metehan-salih-after.jpg")[0]} height={D("metehan-salih-after.jpg")[1]} alt="Turkish trading channel after a campaign" loading="lazy" /></div>
+          <div className="mood"><img src="/assets/clients/bkc-after.jpg" width={D("bkc-after.jpg")[0]} height={D("bkc-after.jpg")[1]} alt="Binance Killers channel after a campaign" loading="lazy" /></div>
+          <div className="mood"><img src="/assets/clients/a2-trader-after.jpg" width={D("a2-trader-after.jpg")[0]} height={D("a2-trader-after.jpg")[1]} alt="A2 Trader channel after a campaign" loading="lazy" /></div>
+          <div className="mood"><img src="/assets/clients/lc-trader-after.jpg" width={D("lc-trader-after.jpg")[0]} height={D("lc-trader-after.jpg")[1]} alt="LC Trader channel after a campaign" loading="lazy" /></div>
+          <div className="mood"><img src="/assets/clients/gold-platinum-after.jpg" width={D("gold-platinum-after.jpg")[0]} height={D("gold-platinum-after.jpg")[1]} alt="Gold Platinum channel after a campaign" loading="lazy" /></div>
+          <div className="mood"><img src="/assets/clients/trippatrading-after.jpg" width={D("trippatrading-after.jpg")[0]} height={D("trippatrading-after.jpg")[1]} alt="TrippaTrading channel after a campaign" loading="lazy" /></div>
+          <div className="mood"><img src="/assets/clients/flexx-trading-after.jpg" width={D("flexx-trading-after.jpg")[0]} height={D("flexx-trading-after.jpg")[1]} alt="Flexx Trading channel after a campaign" loading="lazy" /></div>
         </div>
       </div>
     </section>
