@@ -22,6 +22,15 @@ The TELES ADS site as a Next.js 15 app (App Router, TypeScript, React 19). Every
   SplitText characters (pale→orange→ink sweep is the design), LCP ≈ loader
   length (the intro is intentional).
 
+## Hosting: 100% static (Render static site)
+
+`next.config.mjs` uses `output: "export"` — every page is prerendered HTML
+(`out/`), served with no Node server: **no cold starts, ~0.05-0.25s loads**.
+robots.txt and sitemap.xml are static files; security headers are configured
+on the Render static-site service (API `serviceDetails.headers`). Legacy
+`.html` URL redirects were dropped (static host doesn't apply `_redirects`);
+old URLs simply 404 now. Legacy `/agent` URL also 404s — remove if unwanted.
+
 ## Run it
 
 ```bash
