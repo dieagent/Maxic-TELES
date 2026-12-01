@@ -1,0 +1,2021 @@
+{
+  "data_source": "unmeasured_discovery",
+  "note": "Free discovery (on-site n-grams + optional autocomplete). Search volume and difficulty are unmeasured; connect GSC, DataForSEO, or Ahrefs for measured metrics.",
+  "autocomplete_status": "ok",
+  "keywords": [
+    {
+      "keyword": "teles ads",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 13,
+      "doc_frequency": 9,
+      "relevance_score": 102.38,
+      "cluster": "ads",
+      "urls": [
+        "https://maxic-teles.onrender.com/about",
+        "https://maxic-teles.onrender.com/contact",
+        "https://maxic-teles.onrender.com/privacy-policy",
+        "https://maxic-teles.onrender.com/telegram-advertising",
+        "https://maxic-teles.onrender.com/work",
+        "https://maxic-teles.onrender.com/work-forex-advance",
+        "https://maxic-teles.onrender.com/work-fxtradingvision",
+        "https://maxic-teles.onrender.com/work-quotex",
+        "https://maxic-teles.onrender.com/work-trading-signals"
+      ]
+    },
+    {
+      "keyword": "telegram advertising",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 15,
+      "doc_frequency": 8,
+      "relevance_score": 97.5,
+      "cluster": "telegram",
+      "urls": [
+        "https://maxic-teles.onrender.com/",
+        "https://maxic-teles.onrender.com/about",
+        "https://maxic-teles.onrender.com/blog",
+        "https://maxic-teles.onrender.com/blog/why-your-telegram-channel-loses-members-after-a-campaign",
+        "https://maxic-teles.onrender.com/services",
+        "https://maxic-teles.onrender.com/telegram-ads-cost",
+        "https://maxic-teles.onrender.com/telegram-advertising",
+        "https://maxic-teles.onrender.com/work-quotex"
+      ]
+    },
+    {
+      "keyword": "advertising agency",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 10,
+      "doc_frequency": 8,
+      "relevance_score": 72.0,
+      "cluster": "advertising",
+      "urls": [
+        "https://maxic-teles.onrender.com/about",
+        "https://maxic-teles.onrender.com/binary-trading-ads",
+        "https://maxic-teles.onrender.com/crypto-ads",
+        "https://maxic-teles.onrender.com/forex-ads",
+        "https://maxic-teles.onrender.com/pocket-option-ads",
+        "https://maxic-teles.onrender.com/quotex-ads",
+        "https://maxic-teles.onrender.com/telegram-advertising",
+        "https://maxic-teles.onrender.com/trading-ads"
+      ]
+    },
+    {
+      "keyword": "telegram ads",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 12,
+      "doc_frequency": 8,
+      "relevance_score": 69.0,
+      "cluster": "telegram",
+      "urls": [
+        "https://maxic-teles.onrender.com/",
+        "https://maxic-teles.onrender.com/blog/telegram-ads-vs-channel-placements",
+        "https://maxic-teles.onrender.com/services",
+        "https://maxic-teles.onrender.com/telegram-ads-cost",
+        "https://maxic-teles.onrender.com/telegram-advertising",
+        "https://maxic-teles.onrender.com/telegram-channel-promotion",
+        "https://maxic-teles.onrender.com/work-forex-advance",
+        "https://maxic-teles.onrender.com/work-trading-signals"
+      ]
+    },
+    {
+      "keyword": "telegram channel",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 11,
+      "doc_frequency": 4,
+      "relevance_score": 49.0,
+      "cluster": "telegram",
+      "urls": [
+        "https://maxic-teles.onrender.com/about",
+        "https://maxic-teles.onrender.com/blog/how-to-vet-a-telegram-channel-before-buying-a-placement",
+        "https://maxic-teles.onrender.com/blog/why-your-telegram-channel-loses-members-after-a-campaign",
+        "https://maxic-teles.onrender.com/telegram-channel-promotion"
+      ]
+    },
+    {
+      "keyword": "case study",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 8,
+      "doc_frequency": 4,
+      "relevance_score": 36.0,
+      "cluster": "case",
+      "urls": [
+        "https://maxic-teles.onrender.com/work-forex-advance",
+        "https://maxic-teles.onrender.com/work-fxtradingvision",
+        "https://maxic-teles.onrender.com/work-quotex",
+        "https://maxic-teles.onrender.com/work-trading-signals"
+      ]
+    },
+    {
+      "keyword": "signal channels",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 7,
+      "relevance_score": 28.88,
+      "cluster": "channels",
+      "urls": [
+        "https://maxic-teles.onrender.com/",
+        "https://maxic-teles.onrender.com/binary-trading-ads",
+        "https://maxic-teles.onrender.com/forex-ads",
+        "https://maxic-teles.onrender.com/pocket-option-ads",
+        "https://maxic-teles.onrender.com/quotex-ads",
+        "https://maxic-teles.onrender.com/trading-ads",
+        "https://maxic-teles.onrender.com/work"
+      ]
+    },
+    {
+      "keyword": "ads case study",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 27.6,
+      "cluster": "ads",
+      "urls": [
+        "https://maxic-teles.onrender.com/work-forex-advance",
+        "https://maxic-teles.onrender.com/work-fxtradingvision",
+        "https://maxic-teles.onrender.com/work-quotex",
+        "https://maxic-teles.onrender.com/work-trading-signals"
+      ]
+    },
+    {
+      "keyword": "teles ads case",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 27.6,
+      "cluster": "ads",
+      "urls": [
+        "https://maxic-teles.onrender.com/work-forex-advance",
+        "https://maxic-teles.onrender.com/work-fxtradingvision",
+        "https://maxic-teles.onrender.com/work-quotex",
+        "https://maxic-teles.onrender.com/work-trading-signals"
+      ]
+    },
+    {
+      "keyword": "trading advertising",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 3,
+      "relevance_score": 24.5,
+      "cluster": "advertising",
+      "urls": [
+        "https://maxic-teles.onrender.com/binary-trading-ads",
+        "https://maxic-teles.onrender.com/sectors",
+        "https://maxic-teles.onrender.com/trading-ads"
+      ]
+    },
+    {
+      "keyword": "ads case",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 24.0,
+      "cluster": "ads",
+      "urls": [
+        "https://maxic-teles.onrender.com/work-forex-advance",
+        "https://maxic-teles.onrender.com/work-fxtradingvision",
+        "https://maxic-teles.onrender.com/work-quotex",
+        "https://maxic-teles.onrender.com/work-trading-signals"
+      ]
+    },
+    {
+      "keyword": "binary trading",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 3,
+      "relevance_score": 23.62,
+      "cluster": "trading",
+      "urls": [
+        "https://maxic-teles.onrender.com/binary-trading-ads",
+        "https://maxic-teles.onrender.com/sectors",
+        "https://maxic-teles.onrender.com/work-quotex"
+      ]
+    },
+    {
+      "keyword": "compliant creative",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 6,
+      "relevance_score": 22.5,
+      "cluster": "creative",
+      "urls": [
+        "https://maxic-teles.onrender.com/binary-trading-ads",
+        "https://maxic-teles.onrender.com/blog/advertising-trading-channels-without-breaking-compliance",
+        "https://maxic-teles.onrender.com/forex-ads",
+        "https://maxic-teles.onrender.com/pocket-option-ads",
+        "https://maxic-teles.onrender.com/quotex-ads",
+        "https://maxic-teles.onrender.com/trading-ads"
+      ]
+    },
+    {
+      "keyword": "channel placements",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 3,
+      "relevance_score": 21.0,
+      "cluster": "channel",
+      "urls": [
+        "https://maxic-teles.onrender.com/blog/telegram-ads-vs-channel-placements",
+        "https://maxic-teles.onrender.com/how-to-advertise-on-telegram",
+        "https://maxic-teles.onrender.com/telegram-advertising"
+      ]
+    },
+    {
+      "keyword": "channel promotion",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 3,
+      "relevance_score": 20.12,
+      "cluster": "channel",
+      "urls": [
+        "https://maxic-teles.onrender.com/blog",
+        "https://maxic-teles.onrender.com/quotex-ads",
+        "https://maxic-teles.onrender.com/telegram-channel-promotion"
+      ]
+    },
+    {
+      "keyword": "telegram campaigns",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 19.12,
+      "cluster": "telegram",
+      "urls": [
+        "https://maxic-teles.onrender.com/blog",
+        "https://maxic-teles.onrender.com/crypto-ads",
+        "https://maxic-teles.onrender.com/forex-ads",
+        "https://maxic-teles.onrender.com/quotex-ads",
+        "https://maxic-teles.onrender.com/trading-ads"
+      ]
+    },
+    {
+      "keyword": "ads advertising agency",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 18.11,
+      "cluster": "ads",
+      "urls": [
+        "https://maxic-teles.onrender.com/binary-trading-ads",
+        "https://maxic-teles.onrender.com/pocket-option-ads",
+        "https://maxic-teles.onrender.com/quotex-ads"
+      ]
+    },
+    {
+      "keyword": "targeted telegram",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 16.88,
+      "cluster": "telegram",
+      "urls": [
+        "https://maxic-teles.onrender.com/binary-trading-ads",
+        "https://maxic-teles.onrender.com/forex-ads",
+        "https://maxic-teles.onrender.com/quotex-ads",
+        "https://maxic-teles.onrender.com/telegram-channel-promotion",
+        "https://maxic-teles.onrender.com/trading-ads"
+      ]
+    },
+    {
+      "keyword": "ads advertising",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 15.75,
+      "cluster": "ads",
+      "urls": [
+        "https://maxic-teles.onrender.com/binary-trading-ads",
+        "https://maxic-teles.onrender.com/pocket-option-ads",
+        "https://maxic-teles.onrender.com/quotex-ads"
+      ]
+    },
+    {
+      "keyword": "trading ads",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 15.0,
+      "cluster": "ads",
+      "urls": [
+        "https://maxic-teles.onrender.com/binary-trading-ads",
+        "https://maxic-teles.onrender.com/trading-ads"
+      ]
+    },
+    {
+      "keyword": "telegram advertising agency",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 2,
+      "relevance_score": 12.94,
+      "cluster": "telegram",
+      "urls": [
+        "https://maxic-teles.onrender.com/about",
+        "https://maxic-teles.onrender.com/telegram-advertising"
+      ]
+    },
+    {
+      "keyword": "binary trading advertising",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 2,
+      "relevance_score": 12.07,
+      "cluster": "advertising",
+      "urls": [
+        "https://maxic-teles.onrender.com/binary-trading-ads",
+        "https://maxic-teles.onrender.com/sectors"
+      ]
+    },
+    {
+      "keyword": "cost per",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 12.0,
+      "cluster": "per",
+      "urls": [
+        "https://maxic-teles.onrender.com/forex-ads",
+        "https://maxic-teles.onrender.com/how-to-advertise-on-telegram",
+        "https://maxic-teles.onrender.com/telegram-ads-cost",
+        "https://maxic-teles.onrender.com/telegram-channel-promotion"
+      ]
+    },
+    {
+      "keyword": "bot development",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 12.0,
+      "cluster": "development",
+      "urls": [
+        "https://maxic-teles.onrender.com/services",
+        "https://maxic-teles.onrender.com/telegram-bot-development"
+      ]
+    },
+    {
+      "keyword": "forex advance",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 11.25,
+      "cluster": "forex",
+      "urls": [
+        "https://maxic-teles.onrender.com/work-forex-advance"
+      ]
+    },
+    {
+      "keyword": "pocket option",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 11.25,
+      "cluster": "pocket",
+      "urls": [
+        "https://maxic-teles.onrender.com/pocket-option-ads"
+      ]
+    },
+    {
+      "keyword": "trading signals",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 11.25,
+      "cluster": "trading",
+      "urls": [
+        "https://maxic-teles.onrender.com/work-trading-signals"
+      ]
+    },
+    {
+      "keyword": "ads vs channel",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "ads",
+      "urls": [
+        "https://maxic-teles.onrender.com/blog/telegram-ads-vs-channel-placements"
+      ]
+    },
+    {
+      "keyword": "advertise on telegram",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "telegram",
+      "urls": [
+        "https://maxic-teles.onrender.com/how-to-advertise-on-telegram"
+      ]
+    },
+    {
+      "keyword": "advertising trading channels",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "advertising",
+      "urls": [
+        "https://maxic-teles.onrender.com/blog/advertising-trading-channels-without-breaking-compliance"
+      ]
+    },
+    {
+      "keyword": "channels without breaking",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "channels",
+      "urls": [
+        "https://maxic-teles.onrender.com/blog/advertising-trading-channels-without-breaking-compliance"
+      ]
+    },
+    {
+      "keyword": "members after campaign",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "campaign",
+      "urls": [
+        "https://maxic-teles.onrender.com/blog/why-your-telegram-channel-loses-members-after-a-campaign"
+      ]
+    },
+    {
+      "keyword": "telegram ads vs",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "telegram",
+      "urls": [
+        "https://maxic-teles.onrender.com/blog/telegram-ads-vs-channel-placements"
+      ]
+    },
+    {
+      "keyword": "telegram channel promotion",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "telegram",
+      "urls": [
+        "https://maxic-teles.onrender.com/telegram-channel-promotion"
+      ]
+    },
+    {
+      "keyword": "trading channels without",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "trading",
+      "urls": [
+        "https://maxic-teles.onrender.com/blog/advertising-trading-channels-without-breaking-compliance"
+      ]
+    },
+    {
+      "keyword": "vet telegram channel",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "telegram",
+      "urls": [
+        "https://maxic-teles.onrender.com/blog/how-to-vet-a-telegram-channel-before-buying-a-placement"
+      ]
+    },
+    {
+      "keyword": "vs channel placements",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "channel",
+      "urls": [
+        "https://maxic-teles.onrender.com/blog/telegram-ads-vs-channel-placements"
+      ]
+    },
+    {
+      "keyword": "without breaking compliance",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "without",
+      "urls": [
+        "https://maxic-teles.onrender.com/blog/advertising-trading-channels-without-breaking-compliance"
+      ]
+    },
+    {
+      "keyword": "ads vs",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "ads",
+      "urls": [
+        "https://maxic-teles.onrender.com/blog/telegram-ads-vs-channel-placements"
+      ]
+    },
+    {
+      "keyword": "advertising trading",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "advertising",
+      "urls": [
+        "https://maxic-teles.onrender.com/blog/advertising-trading-channels-without-breaking-compliance"
+      ]
+    },
+    {
+      "keyword": "breaking compliance",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "compliance",
+      "urls": [
+        "https://maxic-teles.onrender.com/blog/advertising-trading-channels-without-breaking-compliance"
+      ]
+    },
+    {
+      "keyword": "channels without",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "channels",
+      "urls": [
+        "https://maxic-teles.onrender.com/blog/advertising-trading-channels-without-breaking-compliance"
+      ]
+    },
+    {
+      "keyword": "privacy policy",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "privacy",
+      "urls": [
+        "https://maxic-teles.onrender.com/privacy-policy"
+      ]
+    },
+    {
+      "keyword": "trading channels",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "trading",
+      "urls": [
+        "https://maxic-teles.onrender.com/blog/advertising-trading-channels-without-breaking-compliance"
+      ]
+    },
+    {
+      "keyword": "vet telegram",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "telegram",
+      "urls": [
+        "https://maxic-teles.onrender.com/blog/how-to-vet-a-telegram-channel-before-buying-a-placement"
+      ]
+    },
+    {
+      "keyword": "vs channel",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "channel",
+      "urls": [
+        "https://maxic-teles.onrender.com/blog/telegram-ads-vs-channel-placements"
+      ]
+    },
+    {
+      "keyword": "without breaking",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "without",
+      "urls": [
+        "https://maxic-teles.onrender.com/blog/advertising-trading-channels-without-breaking-compliance"
+      ]
+    },
+    {
+      "keyword": "telegram bot development",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.34,
+      "cluster": "telegram",
+      "urls": [
+        "https://maxic-teles.onrender.com/telegram-bot-development"
+      ]
+    },
+    {
+      "keyword": "advertising for signal",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 9.06,
+      "cluster": "advertising",
+      "urls": [
+        "https://maxic-teles.onrender.com/binary-trading-ads",
+        "https://maxic-teles.onrender.com/pocket-option-ads",
+        "https://maxic-teles.onrender.com/quotex-ads"
+      ]
+    },
+    {
+      "keyword": "cost per join",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 9.06,
+      "cluster": "per",
+      "urls": [
+        "https://maxic-teles.onrender.com/forex-ads",
+        "https://maxic-teles.onrender.com/how-to-advertise-on-telegram",
+        "https://maxic-teles.onrender.com/telegram-channel-promotion"
+      ]
+    },
+    {
+      "keyword": "adss forex",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "adss forex broker",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "adss forex broker review",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "adss forex trading",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "adventures in telegram bot development",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "amenity day spa mountain view ca telegram ads",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "apa itu mobrog",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "best marketing telegram channels",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "best telegram ads",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "best telegram ads agency",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "best telegram ads bot",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "best telegram ads manager",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "best telegram ads platform",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "best telegram channels for advertising",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "best telegram marketing course",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "crypto ads",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "crypto ads click login",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "crypto ads network",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "discord advertising service telegram forum",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "does telegram have ads",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "forex ads",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "forex ads agency",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "forex ads on facebook",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "forex meta ads",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "forex telegram ads",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "forex trading ads",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "free telegram advertising groups",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "how do telegram ads work",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "how long telegram ads review",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "how much telegram ads cost",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "how much telegram ads pay",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "how telegram ads work",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "how to advertise on telegram",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "how to create telegram ads",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "how to post telegram ads",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "how to run telegram ads",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "how to telegram ads",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "how to use telegram ads",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "maleny telegram advertising",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "quotex ads",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "schwammkuchen",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "star telegram advertising",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "telegram ads library",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "telegram ads log in",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "telegram ads manager",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "telegram ads platform",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "telegram ads price",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "telegram ads run",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "telegram ads support",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "telegram advertising bot",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "telegram advertising bot github",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "telegram advertising channel",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "telegram advertising cost",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "telegram advertising group links",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "telegram advertising groups",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "telegram advertising platform",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "telegram bot ppt development",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "telegram channel promo",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "telegram channel promo code",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "telegram channel promotion bot",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "telegram channel promotion bot free",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "telegram channel promotion free",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "telegram channel promotion groups",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "telegram channel promotion india",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "telegram channel promotion service",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "telegram channel promotion website",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "was ist ads",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "what is my telegram address",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "what telegram app is used for",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "what telegram is mainly used for",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "what telegram used for",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "why is everyone using telegram",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "why my telegram ads in review",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "why telegram ads decline",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    },
+    {
+      "keyword": "why telegram is so popular",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_suggestion",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null
+    }
+  ],
+  "questions": [
+    {
+      "question": "How does teles ads work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://maxic-teles.onrender.com/about",
+        "https://maxic-teles.onrender.com/contact",
+        "https://maxic-teles.onrender.com/privacy-policy",
+        "https://maxic-teles.onrender.com/telegram-advertising",
+        "https://maxic-teles.onrender.com/work",
+        "https://maxic-teles.onrender.com/work-forex-advance",
+        "https://maxic-teles.onrender.com/work-fxtradingvision",
+        "https://maxic-teles.onrender.com/work-quotex",
+        "https://maxic-teles.onrender.com/work-trading-signals"
+      ]
+    },
+    {
+      "question": "What is teles ads?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://maxic-teles.onrender.com/about",
+        "https://maxic-teles.onrender.com/contact",
+        "https://maxic-teles.onrender.com/privacy-policy",
+        "https://maxic-teles.onrender.com/telegram-advertising",
+        "https://maxic-teles.onrender.com/work",
+        "https://maxic-teles.onrender.com/work-forex-advance",
+        "https://maxic-teles.onrender.com/work-fxtradingvision",
+        "https://maxic-teles.onrender.com/work-quotex",
+        "https://maxic-teles.onrender.com/work-trading-signals"
+      ]
+    },
+    {
+      "question": "How does advertising agency work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://maxic-teles.onrender.com/about",
+        "https://maxic-teles.onrender.com/binary-trading-ads",
+        "https://maxic-teles.onrender.com/crypto-ads",
+        "https://maxic-teles.onrender.com/forex-ads",
+        "https://maxic-teles.onrender.com/pocket-option-ads",
+        "https://maxic-teles.onrender.com/quotex-ads",
+        "https://maxic-teles.onrender.com/telegram-advertising",
+        "https://maxic-teles.onrender.com/trading-ads"
+      ]
+    },
+    {
+      "question": "How does telegram ads work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://maxic-teles.onrender.com/",
+        "https://maxic-teles.onrender.com/blog/telegram-ads-vs-channel-placements",
+        "https://maxic-teles.onrender.com/services",
+        "https://maxic-teles.onrender.com/telegram-ads-cost",
+        "https://maxic-teles.onrender.com/telegram-advertising",
+        "https://maxic-teles.onrender.com/telegram-channel-promotion",
+        "https://maxic-teles.onrender.com/work-forex-advance",
+        "https://maxic-teles.onrender.com/work-trading-signals"
+      ]
+    },
+    {
+      "question": "How does telegram advertising work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://maxic-teles.onrender.com/",
+        "https://maxic-teles.onrender.com/about",
+        "https://maxic-teles.onrender.com/blog",
+        "https://maxic-teles.onrender.com/blog/why-your-telegram-channel-loses-members-after-a-campaign",
+        "https://maxic-teles.onrender.com/services",
+        "https://maxic-teles.onrender.com/telegram-ads-cost",
+        "https://maxic-teles.onrender.com/telegram-advertising",
+        "https://maxic-teles.onrender.com/work-quotex"
+      ]
+    },
+    {
+      "question": "What is advertising agency?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://maxic-teles.onrender.com/about",
+        "https://maxic-teles.onrender.com/binary-trading-ads",
+        "https://maxic-teles.onrender.com/crypto-ads",
+        "https://maxic-teles.onrender.com/forex-ads",
+        "https://maxic-teles.onrender.com/pocket-option-ads",
+        "https://maxic-teles.onrender.com/quotex-ads",
+        "https://maxic-teles.onrender.com/telegram-advertising",
+        "https://maxic-teles.onrender.com/trading-ads"
+      ]
+    },
+    {
+      "question": "What is telegram ads?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://maxic-teles.onrender.com/",
+        "https://maxic-teles.onrender.com/blog/telegram-ads-vs-channel-placements",
+        "https://maxic-teles.onrender.com/services",
+        "https://maxic-teles.onrender.com/telegram-ads-cost",
+        "https://maxic-teles.onrender.com/telegram-advertising",
+        "https://maxic-teles.onrender.com/telegram-channel-promotion",
+        "https://maxic-teles.onrender.com/work-forex-advance",
+        "https://maxic-teles.onrender.com/work-trading-signals"
+      ]
+    },
+    {
+      "question": "What is telegram advertising?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://maxic-teles.onrender.com/",
+        "https://maxic-teles.onrender.com/about",
+        "https://maxic-teles.onrender.com/blog",
+        "https://maxic-teles.onrender.com/blog/why-your-telegram-channel-loses-members-after-a-campaign",
+        "https://maxic-teles.onrender.com/services",
+        "https://maxic-teles.onrender.com/telegram-ads-cost",
+        "https://maxic-teles.onrender.com/telegram-advertising",
+        "https://maxic-teles.onrender.com/work-quotex"
+      ]
+    },
+    {
+      "question": "How does case study work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://maxic-teles.onrender.com/work-forex-advance",
+        "https://maxic-teles.onrender.com/work-fxtradingvision",
+        "https://maxic-teles.onrender.com/work-quotex",
+        "https://maxic-teles.onrender.com/work-trading-signals"
+      ]
+    },
+    {
+      "question": "How does telegram channel work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://maxic-teles.onrender.com/about",
+        "https://maxic-teles.onrender.com/blog/how-to-vet-a-telegram-channel-before-buying-a-placement",
+        "https://maxic-teles.onrender.com/blog/why-your-telegram-channel-loses-members-after-a-campaign",
+        "https://maxic-teles.onrender.com/telegram-channel-promotion"
+      ]
+    },
+    {
+      "question": "What is case study?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://maxic-teles.onrender.com/work-forex-advance",
+        "https://maxic-teles.onrender.com/work-fxtradingvision",
+        "https://maxic-teles.onrender.com/work-quotex",
+        "https://maxic-teles.onrender.com/work-trading-signals"
+      ]
+    },
+    {
+      "question": "What is telegram channel?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://maxic-teles.onrender.com/about",
+        "https://maxic-teles.onrender.com/blog/how-to-vet-a-telegram-channel-before-buying-a-placement",
+        "https://maxic-teles.onrender.com/blog/why-your-telegram-channel-loses-members-after-a-campaign",
+        "https://maxic-teles.onrender.com/telegram-channel-promotion"
+      ]
+    },
+    {
+      "question": "How to Advertise on Telegram: A Practical Guide | TELES ADS?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://maxic-teles.onrender.com/how-to-advertise-on-telegram"
+      ]
+    },
+    {
+      "question": "How to advertise on Telegram?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://maxic-teles.onrender.com/how-to-advertise-on-telegram"
+      ]
+    },
+    {
+      "question": "How to Vet a Telegram Channel Before Buying a Placement | TELES ADS?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://maxic-teles.onrender.com/blog/how-to-vet-a-telegram-channel-before-buying-a-placement"
+      ]
+    },
+    {
+      "question": "How to vet a Telegram channel before you buy?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://maxic-teles.onrender.com/blog/how-to-vet-a-telegram-channel-before-buying-a-placement"
+      ]
+    },
+    {
+      "question": "What Telegram advertising costs?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://maxic-teles.onrender.com/telegram-ads-cost"
+      ]
+    },
+    {
+      "question": "What we actually do?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://maxic-teles.onrender.com/services"
+      ]
+    },
+    {
+      "question": "Why channels lose members after a campaign?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://maxic-teles.onrender.com/blog/why-your-telegram-channel-loses-members-after-a-campaign"
+      ]
+    },
+    {
+      "question": "Why Your Telegram Channel Loses Members After a Campaign | TELES ADS?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://maxic-teles.onrender.com/blog/why-your-telegram-channel-loses-members-after-a-campaign"
+      ]
+    },
+    {
+      "question": "does telegram have ads?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_or_forum",
+      "related_urls": []
+    },
+    {
+      "question": "how do telegram ads work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_or_forum",
+      "related_urls": []
+    },
+    {
+      "question": "how long telegram ads review?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_or_forum",
+      "related_urls": []
+    },
+    {
+      "question": "how much telegram ads cost?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_or_forum",
+      "related_urls": []
+    },
+    {
+      "question": "how much telegram ads pay?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_or_forum",
+      "related_urls": []
+    },
+    {
+      "question": "how telegram ads work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_or_forum",
+      "related_urls": []
+    },
+    {
+      "question": "how to create telegram ads?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_or_forum",
+      "related_urls": []
+    },
+    {
+      "question": "how to post telegram ads?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_or_forum",
+      "related_urls": []
+    },
+    {
+      "question": "how to run telegram ads?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_or_forum",
+      "related_urls": []
+    },
+    {
+      "question": "how to telegram ads?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_or_forum",
+      "related_urls": []
+    },
+    {
+      "question": "how to use telegram ads?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_or_forum",
+      "related_urls": []
+    },
+    {
+      "question": "what is my telegram address?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_or_forum",
+      "related_urls": []
+    },
+    {
+      "question": "what telegram app is used for?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_or_forum",
+      "related_urls": []
+    },
+    {
+      "question": "what telegram is mainly used for?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_or_forum",
+      "related_urls": []
+    },
+    {
+      "question": "what telegram used for?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_or_forum",
+      "related_urls": []
+    },
+    {
+      "question": "why is everyone using telegram?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_or_forum",
+      "related_urls": []
+    },
+    {
+      "question": "why my telegram ads in review?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_or_forum",
+      "related_urls": []
+    },
+    {
+      "question": "why telegram ads decline?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_or_forum",
+      "related_urls": []
+    },
+    {
+      "question": "why telegram is so popular?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "autocomplete_or_forum",
+      "related_urls": []
+    }
+  ],
+  "cannibalization_candidates": [
+    {
+      "phrase": "teles ads",
+      "page_count": 8,
+      "urls": [
+        "https://maxic-teles.onrender.com/about",
+        "https://maxic-teles.onrender.com/contact",
+        "https://maxic-teles.onrender.com/privacy-policy",
+        "https://maxic-teles.onrender.com/work",
+        "https://maxic-teles.onrender.com/work-forex-advance",
+        "https://maxic-teles.onrender.com/work-fxtradingvision",
+        "https://maxic-teles.onrender.com/work-quotex",
+        "https://maxic-teles.onrender.com/work-trading-signals"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "advertising agency",
+      "page_count": 6,
+      "urls": [
+        "https://maxic-teles.onrender.com/about",
+        "https://maxic-teles.onrender.com/binary-trading-ads",
+        "https://maxic-teles.onrender.com/crypto-ads",
+        "https://maxic-teles.onrender.com/pocket-option-ads",
+        "https://maxic-teles.onrender.com/quotex-ads",
+        "https://maxic-teles.onrender.com/telegram-advertising"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "telegram advertising",
+      "page_count": 5,
+      "urls": [
+        "https://maxic-teles.onrender.com/",
+        "https://maxic-teles.onrender.com/about",
+        "https://maxic-teles.onrender.com/blog",
+        "https://maxic-teles.onrender.com/telegram-ads-cost",
+        "https://maxic-teles.onrender.com/telegram-advertising"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ads case",
+      "page_count": 4,
+      "urls": [
+        "https://maxic-teles.onrender.com/work-forex-advance",
+        "https://maxic-teles.onrender.com/work-fxtradingvision",
+        "https://maxic-teles.onrender.com/work-quotex",
+        "https://maxic-teles.onrender.com/work-trading-signals"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "ads case study",
+      "page_count": 4,
+      "urls": [
+        "https://maxic-teles.onrender.com/work-forex-advance",
+        "https://maxic-teles.onrender.com/work-fxtradingvision",
+        "https://maxic-teles.onrender.com/work-quotex",
+        "https://maxic-teles.onrender.com/work-trading-signals"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "case study",
+      "page_count": 4,
+      "urls": [
+        "https://maxic-teles.onrender.com/work-forex-advance",
+        "https://maxic-teles.onrender.com/work-fxtradingvision",
+        "https://maxic-teles.onrender.com/work-quotex",
+        "https://maxic-teles.onrender.com/work-trading-signals"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "teles ads case",
+      "page_count": 4,
+      "urls": [
+        "https://maxic-teles.onrender.com/work-forex-advance",
+        "https://maxic-teles.onrender.com/work-fxtradingvision",
+        "https://maxic-teles.onrender.com/work-quotex",
+        "https://maxic-teles.onrender.com/work-trading-signals"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "ads advertising",
+      "page_count": 3,
+      "urls": [
+        "https://maxic-teles.onrender.com/binary-trading-ads",
+        "https://maxic-teles.onrender.com/pocket-option-ads",
+        "https://maxic-teles.onrender.com/quotex-ads"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "ads advertising agency",
+      "page_count": 3,
+      "urls": [
+        "https://maxic-teles.onrender.com/binary-trading-ads",
+        "https://maxic-teles.onrender.com/pocket-option-ads",
+        "https://maxic-teles.onrender.com/quotex-ads"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "telegram channel",
+      "page_count": 3,
+      "urls": [
+        "https://maxic-teles.onrender.com/blog/how-to-vet-a-telegram-channel-before-buying-a-placement",
+        "https://maxic-teles.onrender.com/blog/why-your-telegram-channel-loses-members-after-a-campaign",
+        "https://maxic-teles.onrender.com/telegram-channel-promotion"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "trading advertising",
+      "page_count": 3,
+      "urls": [
+        "https://maxic-teles.onrender.com/binary-trading-ads",
+        "https://maxic-teles.onrender.com/sectors",
+        "https://maxic-teles.onrender.com/trading-ads"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ads agency",
+      "page_count": 2,
+      "urls": [
+        "https://maxic-teles.onrender.com/forex-ads",
+        "https://maxic-teles.onrender.com/trading-ads"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "binary trading",
+      "page_count": 2,
+      "urls": [
+        "https://maxic-teles.onrender.com/binary-trading-ads",
+        "https://maxic-teles.onrender.com/sectors"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "binary trading advertising",
+      "page_count": 2,
+      "urls": [
+        "https://maxic-teles.onrender.com/binary-trading-ads",
+        "https://maxic-teles.onrender.com/sectors"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "channel promotion",
+      "page_count": 2,
+      "urls": [
+        "https://maxic-teles.onrender.com/quotex-ads",
+        "https://maxic-teles.onrender.com/telegram-channel-promotion"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "telegram ads",
+      "page_count": 2,
+      "urls": [
+        "https://maxic-teles.onrender.com/blog/telegram-ads-vs-channel-placements",
+        "https://maxic-teles.onrender.com/services"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "telegram advertising agency",
+      "page_count": 2,
+      "urls": [
+        "https://maxic-teles.onrender.com/about",
+        "https://maxic-teles.onrender.com/telegram-advertising"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "trading ads",
+      "page_count": 2,
+      "urls": [
+        "https://maxic-teles.onrender.com/binary-trading-ads",
+        "https://maxic-teles.onrender.com/trading-ads"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    }
+  ]
+}

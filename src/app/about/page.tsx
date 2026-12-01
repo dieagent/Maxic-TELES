@@ -4,7 +4,7 @@ import { JsonLd } from "@/components/ui";
 import { buildMetadata, graph, webpage, breadcrumb } from "@/lib/seo";
 
 const title = "About TELES ADS | Telegram Advertising Agency since 2024";
-const description = "TELES ADS started in August 2024 as a Telegram channel running ads for trading communities and grew into a Telegram-first growth agency, with representation in India and the UAE.";
+const description = "TELES ADS started in August 2024 as a Telegram channel running ads for trading communities and grew into a Telegram-first agency with teams in India & the UAE.";
 export const metadata = buildMetadata({ path: "/about", title, description });
 
 export default function About() {

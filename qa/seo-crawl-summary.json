@@ -1,0 +1,920 @@
+{
+  "meta": {
+    "start_url": "https://maxic-teles.onrender.com/",
+    "canonical_host": "maxic-teles.onrender.com",
+    "pages_crawled": 27,
+    "max_pages": 60,
+    "robots_skipped": 0,
+    "robots_status": "ok",
+    "robots_http_status": 200,
+    "robots_error": null,
+    "crawl_blocked_reason": null,
+    "errors_count": 0,
+    "sitemap_urls_count": 0,
+    "depth_limited": false,
+    "rate_limited": false,
+    "truncated": false,
+    "crawl_complete": true
+  },
+  "summary": {
+    "status_counts": {
+      "200": 27
+    },
+    "duplicate_titles": [],
+    "duplicate_descriptions": [],
+    "duplicate_h1s": [],
+    "missing_titles": [],
+    "missing_descriptions": [],
+    "thin_pages_under_300w": [
+      "https://maxic-teles.onrender.com/contact",
+      "https://maxic-teles.onrender.com/work",
+      "https://maxic-teles.onrender.com/work-forex-advance",
+      "https://maxic-teles.onrender.com/work-fxtradingvision",
+      "https://maxic-teles.onrender.com/work-quotex",
+      "https://maxic-teles.onrender.com/work-trading-signals"
+    ],
+    "redirect_chains": [],
+    "broken_internal_links": [],
+    "orphan_urls": [],
+    "orphans_verified": true,
+    "unverified_orphan_candidates": [],
+    "uncrawled_sitemap_urls": [],
+    "ai_directive_pages": [],
+    "top_linked_pages": [
+      {
+        "url": "https://maxic-teles.onrender.com/",
+        "inlinks": 26
+      },
+      {
+        "url": "https://maxic-teles.onrender.com/about",
+        "inlinks": 26
+      },
+      {
+        "url": "https://maxic-teles.onrender.com/binary-trading-ads",
+        "inlinks": 26
+      },
+      {
+        "url": "https://maxic-teles.onrender.com/blog",
+        "inlinks": 26
+      },
+      {
+        "url": "https://maxic-teles.onrender.com/contact",
+        "inlinks": 26
+      },
+      {
+        "url": "https://maxic-teles.onrender.com/crypto-ads",
+        "inlinks": 26
+      },
+      {
+        "url": "https://maxic-teles.onrender.com/forex-ads",
+        "inlinks": 26
+      },
+      {
+        "url": "https://maxic-teles.onrender.com/how-to-advertise-on-telegram",
+        "inlinks": 26
+      },
+      {
+        "url": "https://maxic-teles.onrender.com/pocket-option-ads",
+        "inlinks": 26
+      },
+      {
+        "url": "https://maxic-teles.onrender.com/privacy-policy",
+        "inlinks": 26
+      }
+    ],
+    "least_linked_pages": [
+      {
+        "url": "https://maxic-teles.onrender.com/blog/why-your-telegram-channel-loses-members-after-a-campaign",
+        "inlinks": 1
+      },
+      {
+        "url": "https://maxic-teles.onrender.com/blog/advertising-trading-channels-without-breaking-compliance",
+        "inlinks": 3
+      },
+      {
+        "url": "https://maxic-teles.onrender.com/blog/how-to-vet-a-telegram-channel-before-buying-a-placement",
+        "inlinks": 4
+      },
+      {
+        "url": "https://maxic-teles.onrender.com/blog/telegram-ads-vs-channel-placements",
+        "inlinks": 4
+      },
+      {
+        "url": "https://maxic-teles.onrender.com/work-quotex",
+        "inlinks": 8
+      },
+      {
+        "url": "https://maxic-teles.onrender.com/work-forex-advance",
+        "inlinks": 9
+      },
+      {
+        "url": "https://maxic-teles.onrender.com/work-fxtradingvision",
+        "inlinks": 9
+      },
+      {
+        "url": "https://maxic-teles.onrender.com/work-trading-signals",
+        "inlinks": 10
+      },
+      {
+        "url": "https://maxic-teles.onrender.com/",
+        "inlinks": 26
+      },
+      {
+        "url": "https://maxic-teles.onrender.com/about",
+        "inlinks": 26
+      }
+    ]
+  },
+  "pages": [
+    {
+      "url": "https://maxic-teles.onrender.com/",
+      "final_url": "https://maxic-teles.onrender.com/",
+      "status": 200,
+      "depth": 0,
+      "redirect_hops": 0,
+      "title": "TELES ADS | Telegram Advertising & Growth Agency",
+      "title_len": 48,
+      "meta_description": "Telegram advertising and growth agency for forex, binary, crypto and signal channels: Telegram Ads, Meta, Google, creative and bots. From $359.",
+      "desc_len": 143,
+      "h1": [
+        "Built tobe seen"
+      ],
+      "h1_count": 1,
+      "word_count": 738,
+      "canonical": "https://telesads.com",
+      "inlinks": 26,
+      "outlinks": 22,
+      "images_total": 6,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "FAQPage",
+        "Organization",
+        "ProfessionalService",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://maxic-teles.onrender.com/about",
+      "final_url": "https://maxic-teles.onrender.com/about",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "About TELES ADS | Telegram Advertising Agency since 2024",
+      "title_len": 56,
+      "meta_description": "TELES ADS started in August 2024 as a Telegram channel running ads for trading communities and grew into a Telegram-first growth agency, with representation in India and the UAE.",
+      "desc_len": 178,
+      "h1": [
+        "Small team,big Telegram energy"
+      ],
+      "h1_count": 1,
+      "word_count": 386,
+      "canonical": "https://telesads.com/about",
+      "inlinks": 26,
+      "outlinks": 18,
+      "images_total": 17,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "AboutPage",
+        "BreadcrumbList",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://maxic-teles.onrender.com/binary-trading-ads",
+      "final_url": "https://maxic-teles.onrender.com/binary-trading-ads",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Binary Trading Ads & Advertising Agency | TELES ADS",
+      "title_len": 51,
+      "meta_description": "Binary trading advertising for signal channels and educators, where lawful. Compliant creative, targeted Telegram placement and transparent reporting.",
+      "desc_len": 150,
+      "h1": [
+        "Binary trading advertising, handled carefully"
+      ],
+      "h1_count": 1,
+      "word_count": 598,
+      "canonical": "https://telesads.com/binary-trading-ads",
+      "inlinks": 26,
+      "outlinks": 19,
+      "images_total": 3,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://maxic-teles.onrender.com/blog",
+      "final_url": "https://maxic-teles.onrender.com/blog",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Insights | Telegram Advertising Guides | TELES ADS",
+      "title_len": 50,
+      "meta_description": "Practical guides on Telegram advertising, channel promotion, media buying and compliant campaigns for trading and crypto communities.",
+      "desc_len": 133,
+      "h1": [
+        "Field notes from running Telegram campaigns"
+      ],
+      "h1_count": 1,
+      "word_count": 328,
+      "canonical": "https://telesads.com/blog",
+      "inlinks": 26,
+      "outlinks": 22,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Blog",
+        "BreadcrumbList",
+        "CollectionPage",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://maxic-teles.onrender.com/blog/advertising-trading-channels-without-breaking-compliance",
+      "final_url": "https://maxic-teles.onrender.com/blog/advertising-trading-channels-without-breaking-compliance",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Advertising Trading Channels Without Breaking Compliance | TELES ADS",
+      "title_len": 68,
+      "meta_description": "Why profit claims get trading ad accounts banned, what you can say instead, and how compliant creative often outperforms hype on subscriber quality.",
+      "desc_len": 148,
+      "h1": [
+        "Advertising trading channels without breaking compliance"
+      ],
+      "h1_count": 1,
+      "word_count": 578,
+      "canonical": "https://telesads.com/blog/advertising-trading-channels-without-breaking-compliance",
+      "inlinks": 3,
+      "outlinks": 21,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://maxic-teles.onrender.com/blog/how-to-vet-a-telegram-channel-before-buying-a-placement",
+      "final_url": "https://maxic-teles.onrender.com/blog/how-to-vet-a-telegram-channel-before-buying-a-placement",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "How to Vet a Telegram Channel Before Buying a Placement | TELES ADS",
+      "title_len": 67,
+      "meta_description": "Subscriber count is the easiest metric to fake. Six signals that reveal whether a Telegram channel's audience is real before you pay for a post.",
+      "desc_len": 144,
+      "h1": [
+        "How to vet a Telegram channel before you buy"
+      ],
+      "h1_count": 1,
+      "word_count": 620,
+      "canonical": "https://telesads.com/blog/how-to-vet-a-telegram-channel-before-buying-a-placement",
+      "inlinks": 4,
+      "outlinks": 21,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://maxic-teles.onrender.com/blog/telegram-ads-vs-channel-placements",
+      "final_url": "https://maxic-teles.onrender.com/blog/telegram-ads-vs-channel-placements",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Telegram Ads vs Channel Placements: Which to Use | TELES ADS",
+      "title_len": 60,
+      "meta_description": "The official Telegram Ads platform and direct channel placements price differently, target differently and fail differently. How to choose between them.",
+      "desc_len": 152,
+      "h1": [
+        "Telegram Ads vs channel placements"
+      ],
+      "h1_count": 1,
+      "word_count": 627,
+      "canonical": "https://telesads.com/blog/telegram-ads-vs-channel-placements",
+      "inlinks": 4,
+      "outlinks": 21,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://maxic-teles.onrender.com/blog/why-your-telegram-channel-loses-members-after-a-campaign",
+      "final_url": "https://maxic-teles.onrender.com/blog/why-your-telegram-channel-loses-members-after-a-campaign",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Why Your Telegram Channel Loses Members After a Campaign | TELES ADS",
+      "title_len": 68,
+      "meta_description": "Paid campaigns deliver joins; weak onboarding loses them within days. The retention gaps that quietly waste most Telegram advertising budgets.",
+      "desc_len": 142,
+      "h1": [
+        "Why channels lose members after a campaign"
+      ],
+      "h1_count": 1,
+      "word_count": 567,
+      "canonical": "https://telesads.com/blog/why-your-telegram-channel-loses-members-after-a-campaign",
+      "inlinks": 1,
+      "outlinks": 21,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://maxic-teles.onrender.com/contact",
+      "final_url": "https://maxic-teles.onrender.com/contact",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Contact TELES ADS | Send a Telegram Campaign Brief",
+      "title_len": 50,
+      "meta_description": "Send a campaign brief to TELES ADS: niche, destination link, target countries, objective and budget. Packages from $359. Reply via Telegram or email.",
+      "desc_len": 149,
+      "h1": [
+        "Tell us what you\u2019re growing"
+      ],
+      "h1_count": 1,
+      "word_count": 184,
+      "canonical": "https://telesads.com/contact",
+      "inlinks": 26,
+      "outlinks": 18,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "ContactPage",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://maxic-teles.onrender.com/crypto-ads",
+      "final_url": "https://maxic-teles.onrender.com/crypto-ads",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Crypto Advertising Agency | Web3 Ads | TELES ADS",
+      "title_len": 48,
+      "meta_description": "Crypto and Web3 advertising agency. Telegram campaigns, community growth and creative for tokens, exchanges, DeFi products and NFT projects.",
+      "desc_len": 140,
+      "h1": [
+        "Crypto advertising and Web3 growth"
+      ],
+      "h1_count": 1,
+      "word_count": 650,
+      "canonical": "https://telesads.com/crypto-ads",
+      "inlinks": 26,
+      "outlinks": 19,
+      "images_total": 3,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://maxic-teles.onrender.com/forex-ads",
+      "final_url": "https://maxic-teles.onrender.com/forex-ads",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Forex Ads Agency | Forex Advertising | TELES ADS",
+      "title_len": 48,
+      "meta_description": "Forex advertising agency for signal channels, educators and brokers. Targeted Telegram campaigns, compliant creative and transparent cost-per-join reporting.",
+      "desc_len": 157,
+      "h1": [
+        "Forex advertising, built for real traders"
+      ],
+      "h1_count": 1,
+      "word_count": 643,
+      "canonical": "https://telesads.com/forex-ads",
+      "inlinks": 26,
+      "outlinks": 20,
+      "images_total": 3,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://maxic-teles.onrender.com/how-to-advertise-on-telegram",
+      "final_url": "https://maxic-teles.onrender.com/how-to-advertise-on-telegram",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "How to Advertise on Telegram: A Practical Guide | TELES ADS",
+      "title_len": 59,
+      "meta_description": "A step-by-step guide to advertising on Telegram \u2014 the official Ads platform, channel placements, targeting, creative and how to measure cost per join.",
+      "desc_len": 150,
+      "h1": [
+        "How to advertise on Telegram"
+      ],
+      "h1_count": 1,
+      "word_count": 758,
+      "canonical": "https://telesads.com/how-to-advertise-on-telegram",
+      "inlinks": 26,
+      "outlinks": 18,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://maxic-teles.onrender.com/pocket-option-ads",
+      "final_url": "https://maxic-teles.onrender.com/pocket-option-ads",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Pocket Option Ads & Advertising Agency | TELES ADS",
+      "title_len": 50,
+      "meta_description": "Pocket Option advertising for signal channels, educators and affiliates where lawful. Telegram campaign management, compliant creative and honest reporting.",
+      "desc_len": 156,
+      "h1": [
+        "Pocket Option advertising and promotion"
+      ],
+      "h1_count": 1,
+      "word_count": 562,
+      "canonical": "https://telesads.com/pocket-option-ads",
+      "inlinks": 26,
+      "outlinks": 18,
+      "images_total": 3,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://maxic-teles.onrender.com/privacy-policy",
+      "final_url": "https://maxic-teles.onrender.com/privacy-policy",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Privacy Policy \u2014 TELES ADS",
+      "title_len": 26,
+      "meta_description": "How TELES ADS handles information: no cookies, no trackers, no data storage. The only data we hold is what you send us yourself on Telegram or by email.",
+      "desc_len": 152,
+      "h1": [
+        "Privacy policy"
+      ],
+      "h1_count": 1,
+      "word_count": 687,
+      "canonical": "https://telesads.com/privacy-policy",
+      "inlinks": 26,
+      "outlinks": 18,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Organization",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://maxic-teles.onrender.com/quotex-ads",
+      "final_url": "https://maxic-teles.onrender.com/quotex-ads",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Quotex Ads & Advertising Agency | TELES ADS",
+      "title_len": 43,
+      "meta_description": "Quotex advertising for signal channels, educators and affiliates where lawful. Targeted Telegram campaigns with compliant creative and clear reporting.",
+      "desc_len": 151,
+      "h1": [
+        "Quotex advertising and channel promotion"
+      ],
+      "h1_count": 1,
+      "word_count": 548,
+      "canonical": "https://telesads.com/quotex-ads",
+      "inlinks": 26,
+      "outlinks": 19,
+      "images_total": 3,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://maxic-teles.onrender.com/sectors",
+      "final_url": "https://maxic-teles.onrender.com/sectors",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Sectors | Forex, Crypto, Binary & Trading Advertising | TELES ADS",
+      "title_len": 65,
+      "meta_description": "Forex, crypto and Web3, binary, gambling, arbitrage, meme coin, SaaS, creators and e-commerce \u2014 where lawful and compliant.",
+      "desc_len": 123,
+      "h1": [
+        "Niches most agencies decline"
+      ],
+      "h1_count": 1,
+      "word_count": 474,
+      "canonical": "https://telesads.com/sectors",
+      "inlinks": 26,
+      "outlinks": 18,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://maxic-teles.onrender.com/services",
+      "final_url": "https://maxic-teles.onrender.com/services",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Services | Telegram Ads, Meta, Google, Creative & Bots | TELES ADS",
+      "title_len": 66,
+      "meta_description": "Telegram advertising, Meta & Instagram ads, Google Ads, creative production, growth consulting, bot development and automation.",
+      "desc_len": 127,
+      "h1": [
+        "What we actually do"
+      ],
+      "h1_count": 1,
+      "word_count": 519,
+      "canonical": "https://telesads.com/services",
+      "inlinks": 26,
+      "outlinks": 18,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "ItemList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://maxic-teles.onrender.com/telegram-ads-cost",
+      "final_url": "https://maxic-teles.onrender.com/telegram-ads-cost",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Telegram Advertising Cost & Pricing Explained | TELES ADS",
+      "title_len": 57,
+      "meta_description": "What Telegram advertising actually costs in 2026 \u2014 CPM on Telegram Ads, channel placement pricing, and the factors that move cost per subscriber.",
+      "desc_len": 145,
+      "h1": [
+        "What Telegram advertising costs"
+      ],
+      "h1_count": 1,
+      "word_count": 999,
+      "canonical": "https://telesads.com/telegram-ads-cost",
+      "inlinks": 26,
+      "outlinks": 21,
+      "images_total": 3,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://maxic-teles.onrender.com/telegram-advertising",
+      "final_url": "https://maxic-teles.onrender.com/telegram-advertising",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Telegram Advertising Agency | TELES ADS",
+      "title_len": 39,
+      "meta_description": "TELES ADS is a Telegram advertising agency running paid Telegram Ads, channel placements and campaign management for trading, crypto and online businesses.",
+      "desc_len": 155,
+      "h1": [
+        "Telegram advertising, run properly"
+      ],
+      "h1_count": 1,
+      "word_count": 841,
+      "canonical": "https://telesads.com/telegram-advertising",
+      "inlinks": 26,
+      "outlinks": 21,
+      "images_total": 3,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://maxic-teles.onrender.com/telegram-bot-development",
+      "final_url": "https://maxic-teles.onrender.com/telegram-bot-development",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Telegram Bot Development & Automation | TELES ADS",
+      "title_len": 49,
+      "meta_description": "Custom Telegram bot development and marketing automation \u2014 lead capture, onboarding flows, support bots and campaign automation built around your funnel.",
+      "desc_len": 153,
+      "h1": [
+        "Telegram bots that do real work"
+      ],
+      "h1_count": 1,
+      "word_count": 602,
+      "canonical": "https://telesads.com/telegram-bot-development",
+      "inlinks": 26,
+      "outlinks": 18,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://maxic-teles.onrender.com/telegram-channel-promotion",
+      "final_url": "https://maxic-teles.onrender.com/telegram-channel-promotion",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Telegram Channel Promotion & Growth | TELES ADS",
+      "title_len": 47,
+      "meta_description": "Promote and grow a Telegram channel with paid placements, targeted Telegram Ads and retention automation. Real subscribers, transparent cost per join.",
+      "desc_len": 150,
+      "h1": [
+        "Telegram channel promotion that holds"
+      ],
+      "h1_count": 1,
+      "word_count": 693,
+      "canonical": "https://telesads.com/telegram-channel-promotion",
+      "inlinks": 26,
+      "outlinks": 21,
+      "images_total": 3,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://maxic-teles.onrender.com/trading-ads",
+      "final_url": "https://maxic-teles.onrender.com/trading-ads",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Trading Ads Agency | Trading Advertising | TELES ADS",
+      "title_len": 52,
+      "meta_description": "Trading advertising agency for signal channels, educators and trading communities. Compliant creative, targeted Telegram campaigns and honest reporting.",
+      "desc_len": 152,
+      "h1": [
+        "Trading advertising without the hype"
+      ],
+      "h1_count": 1,
+      "word_count": 693,
+      "canonical": "https://telesads.com/trading-ads",
+      "inlinks": 26,
+      "outlinks": 20,
+      "images_total": 3,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://maxic-teles.onrender.com/work",
+      "final_url": "https://maxic-teles.onrender.com/work",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Work | Telegram Channels Grown by TELES ADS",
+      "title_len": 43,
+      "meta_description": "Forex, binary, crypto and signal channels TELES ADS has run campaigns for, with before and after screenshots and case studies.",
+      "desc_len": 126,
+      "h1": [
+        "A few channelswe helped grow"
+      ],
+      "h1_count": 1,
+      "word_count": 167,
+      "canonical": "https://telesads.com/work",
+      "inlinks": 26,
+      "outlinks": 22,
+      "images_total": 12,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://maxic-teles.onrender.com/work-forex-advance",
+      "final_url": "https://maxic-teles.onrender.com/work-forex-advance",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Forex Advance | TELES ADS case study",
+      "title_len": 36,
+      "meta_description": "Forex Advance case study: a 13-day Meta and Telegram Ads campaign took the channel from 30.13K to 34.8K members (+4,670).",
+      "desc_len": 121,
+      "h1": [
+        "Forex Advance"
+      ],
+      "h1_count": 1,
+      "word_count": 227,
+      "canonical": "https://telesads.com/work-forex-advance",
+      "inlinks": 9,
+      "outlinks": 22,
+      "images_total": 7,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://maxic-teles.onrender.com/work-fxtradingvision",
+      "final_url": "https://maxic-teles.onrender.com/work-fxtradingvision",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "FxTradingVision | TELES ADS case study",
+      "title_len": 38,
+      "meta_description": "FxTradingVision case study: three weeks of Luxury campaigns took a 331.7K-member forex channel to 337.3K (+5,600).",
+      "desc_len": 114,
+      "h1": [
+        "FxTradingVision"
+      ],
+      "h1_count": 1,
+      "word_count": 212,
+      "canonical": "https://telesads.com/work-fxtradingvision",
+      "inlinks": 9,
+      "outlinks": 22,
+      "images_total": 7,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://maxic-teles.onrender.com/work-quotex",
+      "final_url": "https://maxic-teles.onrender.com/work-quotex",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Quotex | TELES ADS case study",
+      "title_len": 29,
+      "meta_description": "Quotex case study: 1.3+ years of Telegram advertising for a big binary trading channel, in the founder's own words.",
+      "desc_len": 115,
+      "h1": [
+        "Quotex"
+      ],
+      "h1_count": 1,
+      "word_count": 222,
+      "canonical": "https://telesads.com/work-quotex",
+      "inlinks": 8,
+      "outlinks": 22,
+      "images_total": 7,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://maxic-teles.onrender.com/work-trading-signals",
+      "final_url": "https://maxic-teles.onrender.com/work-trading-signals",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Trading Signals | TELES ADS case study",
+      "title_len": 38,
+      "meta_description": "Trading Signals case study: three Luxury packages on Telegram Ads grew the channel from 132.7K to 140.5K members (+7,800).",
+      "desc_len": 122,
+      "h1": [
+        "Trading Signals"
+      ],
+      "h1_count": 1,
+      "word_count": 224,
+      "canonical": "https://telesads.com/work-trading-signals",
+      "inlinks": 10,
+      "outlinks": 22,
+      "images_total": 7,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    }
+  ]
+}
