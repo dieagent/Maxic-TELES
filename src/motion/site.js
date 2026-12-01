@@ -10,15 +10,36 @@ import { SplitText } from "gsap/SplitText";
 import { DrawSVGPlugin } from "gsap/DrawSVGPlugin";
 import Lenis from "lenis";
 
-let started = false;
+/* Lifecycle state at module scope: Next.js keeps this module loaded across
+   client-side navigations, so initSite must re-run for every route. (The old
+   `started` guard killed all animations/menus/forms on every page after the
+   first — reported as "animations broken on phone". Motion.tsx's `cancelled`
+   flag already guards React strict-mode double-invocation.) */
+var lenis = null;              // one Lenis instance for the whole session
+var pageCtl = null;            // AbortController for this page's listeners
+var SIG = {};                  // addEventListener options for this page
+var bootedOnce = false;
+
+function teardownPage() {
+  try {
+    ScrollTrigger.getAll().forEach(function (t) { t.kill(); });
+    gsap.globalTimeline.getChildren(true, true, true).forEach(function (t) { t.kill(); });
+  } catch (e) {}
+  try { if (pageCtl) pageCtl.abort(); } catch (e) {}
+  pageCtl = new AbortController();
+  SIG = { signal: pageCtl.signal };
+  // stale lightbox shells from the previous page (initLightbox appends to <body>)
+  Array.prototype.forEach.call(document.querySelectorAll(".lb"), function (el) { el.remove(); });
+}
 
 /**
  * Start every animation for the current page.
  * @param {"home"|"about"|"work"|"case"|"seo"} page
  */
 export function initSite(page) {
-  if (started) return; // React strict mode runs effects twice in development
-  started = true;
+  if (bootedOnce) teardownPage();
+  bootedOnce = true;
+  if (!pageCtl) { pageCtl = new AbortController(); SIG = { signal: pageCtl.signal }; }
 
   var html = document.documentElement;
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -55,7 +76,7 @@ export function initSite(page) {
     "C740 1960 560 1900 470 2000 C380 2100 460 2200 380 2260 C300 2320 120 2320 -40 2400";
   $$(".services-path path").forEach(function (p) { p.setAttribute("d", SERVICE_PATH); });
   placeServices();
-  window.addEventListener("resize", debounce(function () { placeServices(); if (hasGSAP) ScrollTrigger.refresh(); }, 200));
+  window.addEventListener("resize", debounce(function () { placeServices(); if (hasGSAP) ScrollTrigger.refresh(); }, 200), SIG);
 
   if (!animated) {
     finishLoading();
@@ -69,15 +90,19 @@ export function initSite(page) {
   }
 
   gsap.registerPlugin(ScrollTrigger, SplitText, DrawSVGPlugin);
+  // Phones: hiding/showing the URL bar fires resize events that would
+  // refresh mid-anim and make scroll scenes jump or skip.
+  ScrollTrigger.config({ ignoreMobileResize: true });
+  window.addEventListener("load", function () { ScrollTrigger.refresh(); }, { once: true, signal: pageCtl.signal });
 
   /* ---------- Smooth scroll ---------- */
-  if (Lenis) {
+  if (Lenis && !lenis) {
     lenis = new Lenis({ duration: canHover ? 1.5 : 1.0, wheelMultiplier: 0.85, smoothWheel: true });
-    lenis.stop();
     lenis.on("scroll", ScrollTrigger.update);
     gsap.ticker.add(function (t) { lenis.raf(t * 1000); });
     gsap.ticker.lagSmoothing(0);
   }
+  if (lenis) lenis.stop(); // released when this page's loader exits
 
   var fontsReady = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
   Promise.race([fontsReady, new Promise(function (r) { setTimeout(r, 2500); })]).then(function () {
@@ -241,7 +266,14 @@ export function initSite(page) {
   function initAbout() {
     var text = $(".about-text");
     if (!text) return;
-    var split = SplitText.create(text, { type: "words,chars", charsClass: "ch" });
+    // SR-safe split: keep one clean copy for screen readers, hide the
+    // split glyphs from the a11y tree (aria-label on <p> is spec-prohibited).
+    var srCopy = document.createElement("span");
+    srCopy.className = "sr-only";
+    srCopy.textContent = text.textContent;
+    var split = SplitText.create(text, { type: "words,chars", charsClass: "ch", aria: "off" });
+    text.insertBefore(srCopy, text.firstChild);
+    split.words.forEach(function (w) { w.setAttribute("aria-hidden", "true"); });
     var chars = split.chars;
     var pills = $$(".about-pill");
     pills.forEach(function (p) { wrapPillText(p); gsap.set(p, { rotation: readRot(p), scale: 0 }); });
@@ -287,7 +319,7 @@ export function initSite(page) {
       var mag = 1 + 3 * Math.min(1, Math.hypot(nx, ny));
       var a = Math.atan2(ny, nx) + Math.PI;
       shadows.forEach(function (s) { s.x(Math.cos(a) * mag); s.y(Math.sin(a) * mag); });
-    });
+    }, SIG);
   }
 
   /* ---------- Line-by-line heading reveals ---------- */
@@ -578,7 +610,7 @@ export function initSite(page) {
       });
     });
     if (items[0]) { open(items[0], true); active = items[0]; }
-    window.addEventListener("resize", debounce(function () { if (active && anim) gsap.set($(".faq-q-btn", active), { width: openW() }); }, 150));
+    window.addEventListener("resize", debounce(function () { if (active && anim) gsap.set($(".faq-q-btn", active), { width: openW() }); }, 150), SIG);
 
     if (anim) {
       ScrollTrigger.batch(".faq-item", { start: "top 92%", once: true, onEnter: function (els) { gsap.from(els, { y: 40, opacity: 0, duration: 0.8, ease: "power3.out", stagger: 0.06 }); } });
@@ -718,8 +750,8 @@ export function initSite(page) {
     }
     toggle.addEventListener("click", function () { set(!open); });
     $$("a", menu).forEach(function (a) { a.addEventListener("click", function () { if (open) set(false); }); });
-    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && open) set(false); });
-    document.addEventListener("contact:open", function () { if (open) set(false); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && open) set(false); }, SIG);
+    document.addEventListener("contact:open", function () { if (open) set(false); }, SIG);
   }
 
   /* =========================================================
@@ -757,7 +789,7 @@ export function initSite(page) {
         .to(items, { opacity: 0, duration: 0.25, stagger: 0.01 })
         .to(wipe, { drawSVG: "100% 100%", duration: 0.8, ease: "power3.inOut" }, "-=0.1");
     }
-    document.addEventListener("click", function (e) { if (e.target.closest(".cta-btn")) { e.preventDefault(); openIt(); } });
+    document.addEventListener("click", function (e) { if (e.target.closest(".cta-btn")) { e.preventDefault(); openIt(); } }, SIG);
     closeBtn.addEventListener("click", closeIt);
     document.addEventListener("keydown", function (e) {
       if (!isOpen) return;
@@ -767,7 +799,7 @@ export function initSite(page) {
         if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
         else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
       }
-    });
+   }, SIG);
   }
 
   /* ---------- Smooth anchor links ---------- */
@@ -811,8 +843,8 @@ export function initSite(page) {
         if (baseDir > 0 && x === 0) x = -setW;
       }
       build();
-      window.addEventListener("resize", debounce(build, 200));
-      window.addEventListener("load", build);
+      window.addEventListener("resize", debounce(build, 200), SIG);
+      window.addEventListener("load", build, SIG);
 
       if (canHover && slider.hasAttribute("data-hover-slow")) {
         slider.addEventListener("mouseenter", function () { hoverTarget = 0.2; });
@@ -1001,7 +1033,7 @@ export function initSite(page) {
     });
     closeBtn.addEventListener("click", hide);
     overlay.addEventListener("click", function (e) { if (e.target === overlay) hide(); });
-    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && open) hide(); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && open) hide(); }, SIG);
   }
 
   /* House rules: CSS-sticky cards that stack; a bar fills as each card
@@ -1163,7 +1195,7 @@ export function initSite(page) {
     links.forEach(function (a) { a.addEventListener("click", function (e) { e.preventDefault(); show(a); }); });
     closeBtn.addEventListener("click", hide);
     lb.addEventListener("click", function (e) { if (e.target === lb) hide(); });
-    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && open) hide(); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && open) hide(); }, SIG);
   }
 
 

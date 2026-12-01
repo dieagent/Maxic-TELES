@@ -807,3 +807,5 @@ ol.sp-list li::before { content: counter(li); width: 1.6rem; height: 1.6rem; lef
   .brief-link--sm { font-size: 1.0625rem; }
   .brief-title { font-size: 2.6rem; }
 }
+
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }

@@ -2,6 +2,26 @@
 
 The TELES ADS site as a Next.js 15 app (App Router, TypeScript, React 19). Every page is pre-rendered to static HTML at build time, so it's fast and fully crawlable by search engines and AI assistants.
 
+## Security & QA
+
+- Security headers set in `next.config.mjs`: HSTS (2y, preload), CSP
+  (`default-src 'self'`, inline allowed only where Next hydration/GSAP styles
+  require it, `frame-ancestors 'none'`), X-Frame-Options DENY, nosniff,
+  Referrer-Policy, Permissions-Policy, COOP. No cookies, no external origins.
+- Attack-tested (all clean): reflected/reflected-encoded XSS probes (static
+  HTML never echoes query strings), path traversal (5 encodings), sensitive-file
+  enumeration (.env/.git/package.json/config → 404), HTTP method abuse (405),
+  CRLF injection, 16KB URLs, 9KB headers, null bytes, 30-request concurrency.
+- `qa/maxic-qa.cjs`: 23 checks — loader release, hero/scroll animations, menu,
+  contact overlay, lightbox, brief form, no stuck-hidden elements after full
+  scroll on every page, no horizontal overflow, **client-side route-change
+  animation integrity** (mobile 390×844 touch + desktop 1440).
+- Accessibility: GSAP SplitText runs with `aria:"off"` + visually-hidden clean
+  copy + `aria-hidden` split words (the plugin's default `aria-label` on `<p>`
+  is spec-prohibited). Known accepted flags: color-contrast on mid-animation
+  SplitText characters (pale→orange→ink sweep is the design), LCP ≈ loader
+  length (the intro is intentional).
+
 ## Run it
 
 ```bash
