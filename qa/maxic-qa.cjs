@@ -4,7 +4,7 @@
  * client-side navigation (the old `started`-guard bug), console errors. */
 const { chromium } = require("playwright");
 
-const BASE = process.env.QA_URL || "http://127.0.0.1:3000";
+const BASE = process.env.QA_URL || "http://127.0.0.1:4000"; // static preview (out/)
 const results = { errors: {}, overflows: [], hiddenOffenders: [], checks: [] };
 const check = (name, ok, detail) => { results.checks.push(`${ok ? "PASS" : "FAIL"} ${name}${detail ? " — " + detail : ""}`); console.log(`${ok ? "✓" : "✗"} ${name}${detail ? " — " + detail : ""}`); };
 
@@ -88,7 +88,20 @@ async function interactSuite(page, label, shotPrefix) {
   m.on("pageerror", (e) => { (results.errors["m:" + (new URL(m.url()).pathname)] ||= []).push("PAGEERROR " + e.message); });
   m.on("console", (msg) => { if (msg.type() === "error") (results.errors["m:" + (new URL(m.url()).pathname)] ||= []).push(msg.text()); });
 
-  await visit(m, "/", "m/home", "/home/user/maxic-teles/qa/shots/m-01-home-hero.png");
+  // loader frames: capture DURING the intro (mobile) and assert the mark fits
+  await m.goto(BASE + "/", { waitUntil: "domcontentloaded" });
+  await m.waitForTimeout(700);
+  await m.screenshot({ path: "/home/user/maxic-teles/qa/shots/m-00-loader-early.png" });
+  const lw = await m.evaluate(() => { const el = document.querySelector(".loader-mark"); return el ? el.getBoundingClientRect().width : -1; });
+  check("m/loader: logo fits viewport during intro", lw > 0 && lw <= 390, `logo width ${Math.round(lw)}px (viewport 390)`);
+  await m.waitForTimeout(800);
+  await m.screenshot({ path: "/home/user/maxic-teles/qa/shots/m-00b-loader-late.png" });
+  try { await m.waitForFunction(() => !document.documentElement.classList.contains("is-loading"), null, { timeout: 9000 }); }
+  catch { check("m/home: loader completes", false, "is-loading stuck"); }
+  await m.waitForTimeout(1800);
+  const loaderOk = await m.evaluate(() => !document.documentElement.classList.contains("is-loading"));
+  check("m/home: loader released", loaderOk);
+  await m.screenshot({ path: "/home/user/maxic-teles/qa/shots/m-01-home-hero.png" });
 
   // hero animated?
   const hero = await m.evaluate(() => {
@@ -140,17 +153,19 @@ async function interactSuite(page, label, shotPrefix) {
   } else console.log("– m/work: no lightbox links (all cards have pages)");
 
   // contact overlay
-  await m.goto(BASE + "/contact", { waitUntil: "domcontentloaded" });
-  await m.waitForTimeout(2200);
-  const cta = m.locator(".cta-btn:visible").first();
-  if (await cta.count()) {
-    await cta.scrollIntoViewIfNeeded(); await cta.tap(); await m.waitForTimeout(1000);
-    const cOpen = await m.evaluate(() => { const c = document.querySelector(".contact"); return c && !c.hidden; });
-    check("m/contact: overlay opens on Let's Talk tap", cOpen);
-    await m.screenshot({ path: "/home/user/maxic-teles/qa/shots/m-06-contact.png" });
-    await m.locator(".contact-close").tap(); await m.waitForTimeout(1300);
-    check("m/contact: overlay closes", await m.evaluate(() => { const c = document.querySelector(".contact"); return c && c.hidden; }));
-  }
+  try {
+    await m.goto(BASE + "/contact", { waitUntil: "domcontentloaded" });
+    await m.waitForTimeout(2200);
+    const cta = m.locator(".cta-btn:visible").first();
+    if (await cta.count()) {
+      await cta.scrollIntoViewIfNeeded(); await cta.tap({ timeout: 8000 }); await m.waitForTimeout(1000);
+      const cOpen = await m.evaluate(() => { const c = document.querySelector(".contact"); return c && !c.hidden; });
+      check("m/contact: overlay opens on Let's Talk tap", cOpen);
+      await m.screenshot({ path: "/home/user/maxic-teles/qa/shots/m-06-contact.png" });
+      await m.locator(".contact-close").tap({ timeout: 8000 }); await m.waitForTimeout(1300);
+      check("m/contact: overlay closes", await m.evaluate(() => { const c = document.querySelector(".contact"); return c && c.hidden; }));
+    }
+  } catch (e) { check("m/contact: flow completed", false, e.message.slice(0, 80)); }
   await scrollAll(m);
   await overflowScan(m, "m/contact");
   // brief form present?
