@@ -132,7 +132,7 @@ export default function HomeBody() {
         <span className="pill pill--ink pe-pill" style={{"--r": "-6deg", "left": "8%", "top": "22%"}}>Forex</span>
         <span className="pill pill--ink pe-pill" style={{"--r": "8deg", "left": "74%", "top": "18%"}}>Binary</span>
         <span className="pill pill--ink pe-pill" style={{"--r": "-4deg", "left": "66%", "top": "52%"}}>Crypto</span>
-        <a className="talk talk--sm" href="/work"><span className="talk-fill"></span><span className="talk-text">See all work</span><span className="talk-dot"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7" /></svg></span></a>
+        <a className="talk talk--sm" href="/case-studies"><span className="talk-fill"></span><span className="talk-text">Client works, our results</span><span className="talk-dot"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7" /></svg></span></a>
       </div>
     </section>
 

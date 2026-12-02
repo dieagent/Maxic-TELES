@@ -26,7 +26,7 @@ export default function ProofStrip() {
       </div>
       <div className="proof-links">
         <a className="talk talk--sm" href="https://t.me/Teles_Feedback" target="_blank" rel="noopener"><span className="talk-fill"></span><span className="talk-text">Read client feedback ↗</span><span className="talk-dot"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7" /></svg></span></a>
-        <a className="talk talk--sm talk--light" href="/work"><span className="talk-fill"></span><span className="talk-text">See the case math</span><span className="talk-dot"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7" /></svg></span></a>
+        <a className="talk talk--sm talk--light" href="/case-studies"><span className="talk-fill"></span><span className="talk-text">See the case math</span><span className="talk-dot"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7" /></svg></span></a>
       </div>
     </section>
   );
