@@ -70,7 +70,7 @@ function fetch2(url, method = "GET") {
   check("C/robots: 200 + sitemap line", robots.status === 200 && robots.body.includes("Sitemap"), String(robots.status));
 
   /* ============ BROWSER JOURNEYS ============ */
-  const browser = await chromium.launch({ args: ["--no-sandbox"] });
+  const browser = await chromium.launch({ args: ["--no-sandbox", ...(process.env.QA_DNS_MAP ? [`--host-resolver-rules=MAP ${process.env.QA_DNS_MAP}`] : [])] });
   const m = await browser.newPage({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true, deviceScaleFactor: 2 });
   const consoleErrors = [];
   m.on("pageerror", (e) => consoleErrors.push("PAGEERROR " + e.message.slice(0, 100)));
