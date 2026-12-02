@@ -61,5 +61,5 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://telesads.com/sitemap.xml
-Host: https://telesads.com
+Sitemap: https://telesads.org/sitemap.xml
+Host: https://telesads.org

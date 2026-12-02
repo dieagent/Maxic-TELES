@@ -42,7 +42,7 @@ Q: How do we start?
 A: Send us a brief on Telegram: what you’re growing, who it’s for and your budget range. We’ll come back with a plan.
 
 ---
-Source: https://telesads.com/services
+Source: https://telesads.org/services
 
 01Services
 # What we actually do
@@ -116,7 +116,7 @@ The operational layer — dashboards, automated reporting and assistants that re
 - Telegram mini-app concepts
 
 ---
-Source: https://telesads.com/sectors
+Source: https://telesads.org/sectors
 
 02Sectors
 # Niches most agencies decline
@@ -187,7 +187,7 @@ We don’t price a campaign we don’t understand. Every prospect answers these 
 - 08Is the offer compliant with platform and local rules?
 
 ---
-Source: https://telesads.com/telegram-advertising
+Source: https://telesads.org/telegram-advertising
 
 Telegram Advertising
 # Telegram advertising, run properly
@@ -225,7 +225,7 @@ Q: Do you guarantee a number of subscribers?
 A: No. Anyone guaranteeing a member count is either buying fake accounts or guessing. We forecast ranges based on the budget, niche and historical cost per join for comparable campaigns, and we report against that forecast honestly.
 
 ---
-Source: https://telesads.com/telegram-channel-promotion
+Source: https://telesads.org/telegram-channel-promotion
 
 Channel Promotion
 # Telegram channel promotion that holds
@@ -258,7 +258,7 @@ Q: Can you help with the channel content itself?
 A: We produce ad creative, landing pages and onboarding sequences. We do not write your ongoing editorial content, though we will advise on posting structure where it affects retention.
 
 ---
-Source: https://telesads.com/telegram-bot-development
+Source: https://telesads.org/telegram-bot-development
 
 Bots & Automation
 # Telegram bots that do real work
@@ -292,7 +292,7 @@ Q: Can you fix or take over an existing bot?
 A: Often, depending on how it was built and whether the source is available. We will review it and tell you honestly whether repair or rebuild is the better value.
 
 ---
-Source: https://telesads.com/trading-ads
+Source: https://telesads.org/trading-ads
 
 Trading Ads
 # Trading advertising without the hype
@@ -329,7 +329,7 @@ Q: Can you produce the ad creative?
 A: Yes — copy, banners, video concepts and landing pages. Creative is usually where trading campaigns are won or lost, so we prefer to produce it rather than inherit it.
 
 ---
-Source: https://telesads.com/forex-ads
+Source: https://telesads.org/forex-ads
 
 Forex Ads
 # Forex advertising, built for real traders
@@ -362,7 +362,7 @@ Q: Can you target specific countries?
 A: Yes. Both Telegram Ads and direct placements allow geographic focus, though placement targeting is approximate and depends on the host channel's actual audience rather than its stated one.
 
 ---
-Source: https://telesads.com/crypto-ads
+Source: https://telesads.org/crypto-ads
 
 Crypto & Web3
 # Crypto advertising and Web3 growth
@@ -395,7 +395,7 @@ Q: Can you help moderate the community after launch?
 A: We build the automation — welcome flows, anti-spam setup, FAQ bots and escalation paths. Ongoing human moderation is usually better handled by your own team, who know the project.
 
 ---
-Source: https://telesads.com/binary-trading-ads
+Source: https://telesads.org/binary-trading-ads
 
 Binary Trading
 # Binary trading advertising, handled carefully
@@ -428,7 +428,7 @@ Q: Do you work with platform affiliates?
 A: Yes, where the platform operates lawfully in the target market and the affiliate relationship is disclosed.
 
 ---
-Source: https://telesads.com/quotex-ads
+Source: https://telesads.org/quotex-ads
 
 Quotex
 # Quotex advertising and channel promotion
@@ -461,7 +461,7 @@ Q: Do you promise subscriber numbers?
 A: No. We forecast a cost-per-join range and report actual performance against it.
 
 ---
-Source: https://telesads.com/pocket-option-ads
+Source: https://telesads.org/pocket-option-ads
 
 Pocket Option
 # Pocket Option advertising and promotion
@@ -494,7 +494,7 @@ Q: Do you guarantee results?
 A: No. We forecast ranges and report actuals. Anyone guaranteeing outcomes in this category is not being straight with you.
 
 ---
-Source: https://telesads.com/telegram-ads-cost
+Source: https://telesads.org/telegram-ads-cost
 
 Pricing Guide
 # What Telegram advertising costs
@@ -531,7 +531,7 @@ Q: What does creative production add?
 A: It varies with format — copy and static banners are quicker than video concepts or a custom landing page. We scope it explicitly in the proposal rather than folding it into a vague media number.
 
 ---
-Source: https://telesads.com/how-to-advertise-on-telegram
+Source: https://telesads.org/how-to-advertise-on-telegram
 
 Guide
 # How to advertise on Telegram
@@ -572,7 +572,7 @@ Q: How long should a first campaign run?
 A: Long enough to gather meaningful data per placement — typically a short test across several channels before concentrating budget on whichever delivered the best cost per join.
 
 ---
-Source: https://telesads.com/blog/how-to-vet-a-telegram-channel-before-buying-a-placement
+Source: https://telesads.org/blog/how-to-vet-a-telegram-channel-before-buying-a-placement
 
 Media Buying·14 September 2026·7 min read
 # How to vet a Telegram channel before you buy
@@ -601,7 +601,7 @@ Sudden vertical jumps in subscriber count without a corresponding jump in views 
 > None of these checks is conclusive alone. Together they are usually enough to separate a channel worth paying for from one that will take your money and deliver silence.
 
 ---
-Source: https://telesads.com/blog/why-your-telegram-channel-loses-members-after-a-campaign
+Source: https://telesads.org/blog/why-your-telegram-channel-loses-members-after-a-campaign
 
 Retention·28 August 2026·5 min read
 # Why channels lose members after a campaign
@@ -625,7 +625,7 @@ A welcome sequence, a pinned index and an optional bot flow that asks a new memb
 > Retention work is the cheapest performance improvement available, because it applies to every subscriber you will ever pay for.
 
 ---
-Source: https://telesads.com/blog/telegram-ads-vs-channel-placements
+Source: https://telesads.org/blog/telegram-ads-vs-channel-placements
 
 Strategy·20 September 2026·6 min read
 # Telegram Ads vs channel placements
@@ -649,7 +649,7 @@ If your audience is definable by topic and language and your budget clears the p
 Compare on cost per join, per source, not on clicks or impressions. That requires tracked links and join attribution set up before launch — retrofitting it after the fact is guesswork. Without per-source data you cannot tell which mechanism worked, and the temptation is to credit whichever one you already preferred.
 
 ---
-Source: https://telesads.com/blog/advertising-trading-channels-without-breaking-compliance
+Source: https://telesads.org/blog/advertising-trading-channels-without-breaking-compliance
 
 Compliance·6 September 2026·6 min read
 # Advertising trading channels without breaking compliance

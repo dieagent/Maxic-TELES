@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import site from "@/data/site.json";
 
-export const DOMAIN = "https://telesads.com";
+export const DOMAIN = "https://telesads.org";
 export const ORG_ID = `${DOMAIN}/#organization`;
 const UPDATED = "2026-12-01";
 
