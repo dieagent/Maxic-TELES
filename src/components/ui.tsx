@@ -107,6 +107,7 @@ export function Cta({ text = "Tell us what you are promoting and where it needs 
     <section className="sp-cta">
       <h2 className="sp-cta-title" data-split="">{text}</h2>
       <div className="sp-cta-btns"><Talk label="Start a campaign" /><Talk label="Send a brief" href="/contact" light /></div>
+      <p className="sp-cta-follow">Building a channel long-term? Follow <a href="https://t.me/TelesAds" target="_blank" rel="noopener">@TelesAds ↗</a> for case-study breakdowns and honest notes — no hype, no fake-member talk.</p>
     </section>
   );
 }

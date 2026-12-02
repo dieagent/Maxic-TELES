@@ -809,3 +809,22 @@ ol.sp-list li::before { content: counter(li); width: 1.6rem; height: 1.6rem; lef
 }
 
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* ---------- Proof strip (facts you can check) ---------- */
+.proof { position: relative; padding: 6rem var(--gutter) 4rem; border-top: 1px solid var(--line-light); }
+.proof .sec-head { margin-bottom: 2.5rem; }
+.proof-sub { max-width: 34rem; margin-top: 1rem; font-size: 1.1rem; line-height: 1.5; color: var(--ink); opacity: .8; }
+.proof-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.proof-card { background: var(--card); border: 2px solid var(--ink); border-radius: 1.4rem; padding: 1.6rem 1.4rem; }
+.proof-card:nth-child(odd) { transform: rotate(-1deg); }
+.proof-card:nth-child(even) { transform: rotate(1.2deg); }
+.proof-card b { display: block; font-family: var(--f-display); font-size: 2.4rem; color: var(--orange); letter-spacing: -.02em; margin-bottom: .6rem; }
+.proof-card span { font-size: .95rem; line-height: 1.45; }
+.proof-links { display: flex; gap: 1rem; margin-top: 2.2rem; flex-wrap: wrap; }
+@media (max-width: 991px) { .proof-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .proof-grid { grid-template-columns: 1fr; } .proof-card { transform: none !important; } .proof-card b { font-size: 2rem; } }
+
+/* ---------- CTA follow line ---------- */
+.sp-cta-follow { margin-top: 1.6rem; font-size: 1rem; opacity: .85; }
+.sp-cta-follow a { color: var(--orange); font-weight: 600; text-decoration: none; border-bottom: 2px solid var(--line-light); }
+.sp-cta-follow a:hover { border-color: var(--orange); }

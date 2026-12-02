@@ -1,0 +1,13 @@
+{
+  "name": "TELES ADS — Telegram Advertising & Growth Agency",
+  "short_name": "TELES ADS",
+  "description": "Telegram-first advertising agency for forex, crypto, binary and signal channels. From $359.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#F6EEE8",
+  "theme_color": "#FF5C00",
+  "icons": [
+    { "src": "/assets/favicon.png", "sizes": "196x196", "type": "image/png" },
+    { "src": "/assets/logo-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

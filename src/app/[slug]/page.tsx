@@ -22,7 +22,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Params) {
   const { slug } = await params;
   const cs = findCase(slug);
-  if (cs) return buildMetadata({ path: `/${slug}`, title: cs.title, description: cs.description, type: "article", image: `/assets/cases/hero-${cs.slug}.jpg` });
+  if (cs) return buildMetadata({ path: `/${slug}`, title: cs.title, description: cs.description, type: "article" });
   const p = findPage(slug);
   return p ? buildMetadata({ path: `/${slug}`, title: p.title, description: p.description }) : {};
 }

@@ -12,6 +12,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(DOMAIN),
   applicationName: "TELES ADS",
   icons: { icon: "/assets/favicon.png", apple: "/assets/logo-512.png" },
+  manifest: "/manifest.webmanifest",
 };
 export const viewport: Viewport = { themeColor: "#FF5C00", width: "device-width", initialScale: 1 };
 

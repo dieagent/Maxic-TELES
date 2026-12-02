@@ -10,7 +10,18 @@ type Json = Record<string, unknown>;
 /* ------------------------------------------------------------------ metadata */
 export function buildMetadata(opts: { path: string; title: string; description: string; image?: string; type?: "website" | "article"; noindex?: boolean }): Metadata {
   const url = DOMAIN + opts.path;
-  const image = DOMAIN + (opts.image ?? "/assets/og-image.jpg");
+  const ogFor = (path: string): string => {
+    if (path === "/") return "/assets/og/og-home.jpg";
+    if (path === "/work") return "/assets/og/og-work.jpg";
+    if (path === "/about") return "/assets/og/og-about.jpg";
+    if (path === "/contact") return "/assets/og/og-contact.jpg";
+    if (path === "/blog") return "/assets/og/og-blog.jpg";
+    const cs = path.match(/^\/work-([a-z0-9-]+)$/);
+    if (cs) return `/assets/og/og-cs-${cs[1]}.jpg`;
+    const slug = path.replace(/^\//, "").replace(/^blog\//, "");
+    return `/assets/og/og-${slug}.jpg`;
+  };
+  const image = DOMAIN + (opts.image ?? ogFor(opts.path));
   return {
     title: { absolute: opts.title },
     description: opts.description,

@@ -1,4 +1,5 @@
 import React from "react";
+import ProofStrip from "@/components/ProofStrip";
 import ProjectCard from "@/components/ProjectCard";
 import Plans from "@/components/Plans";
 
@@ -189,6 +190,7 @@ export default function HomeBody() {
     </section>
 
     
+    <ProofStrip />
     <section className="faq" id="faq">
       <div className="faq-left">
         <p className="kicker">Frequently asked questions</p>

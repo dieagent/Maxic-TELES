@@ -1,0 +1,12 @@
+/* TEAM */
+TELES ADS — Telegram-first advertising & growth agency
+Site: https://telesads.org
+Contact: work@telesads.com [email] / @TeIeAd [telegram]
+Representation: India · UAE — clients worldwide
+Founded: August 2024
+
+/* SITE */
+Static Next.js export, hand-built components, no trackers, no cookies.
+Design: brand orange (#FF5C00) on cream, sticker-pop editorial style.
+Standards: semantic HTML, JSON-LD graph, WCAG-minded contrast, llms.txt for AI agents.
+Last update: 2026-12-02
