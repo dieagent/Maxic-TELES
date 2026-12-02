@@ -20,6 +20,7 @@ export default function Footer() {
         <a className="f-link" href="/services">Services</a>
         <a className="f-link" href="/sectors">Sectors</a>
         <a className="f-link" href="/work">Work</a>
+        <a className="f-link" href="/case-studies">Case studies</a>
         <a className="f-link" href="/about">About us</a>
         <a className="f-link" href="/telegram-ads-cost">Pricing guide</a>
         <a className="f-link" href="/how-to-advertise-on-telegram">How-to guide</a>

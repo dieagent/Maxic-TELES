@@ -1,0 +1,343 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "CollectionPage",
+   "@id": "https://telesads.org/case-studies#webpage",
+   "url": "https://telesads.org/case-studies",
+   "name": "TELES ADS case studies",
+   "description": "Before and after results for 50 Telegram channels TELES ADS has grown, including Quotex, Pocket Option Winners, Cointelegraph, Binance Killers and FxTradingVision.",
+   "isPartOf": {
+    "@id": "https://telesads.org/#website"
+   },
+   "about": {
+    "@id": "https://telesads.org/#organization"
+   },
+   "inLanguage": "en"
+  },
+  {
+   "@type": "ItemList",
+   "name": "TELES ADS client results",
+   "numberOfItems": 50,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "url": "https://telesads.org/case-studies#pocket-option-winners",
+     "name": "Pocket Option Winners: 614,240 → 885,271 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "url": "https://telesads.org/case-studies#technical-crypto-analyst",
+     "name": "Technical CRYPTO Analyst: 533,600 → 543,600 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "url": "https://telesads.org/case-studies#cointelegraph",
+     "name": "Cointelegraph: 430,225 → 519,984 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "url": "https://telesads.org/case-studies#crypto-vip-signal",
+     "name": "Crypto VIP Signal: 446,925 → 470,929 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "url": "https://telesads.org/case-studies#binance-spot-futures",
+     "name": "Binance Spot & Futures Signals: 228,478 → 457,330 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "url": "https://telesads.org/case-studies#tatespeech",
+     "name": "Tatespeech: 343,986 → 448,711 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "url": "https://telesads.org/case-studies#crypto-express",
+     "name": "The Crypto Express: 235,546 → 390,343 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "url": "https://telesads.org/case-studies#bkc",
+     "name": "Binance Killers: 369,600 → 384,400 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "url": "https://telesads.org/case-studies#yousefftrader",
+     "name": "YouseffTrader: 311,146 → 373,984 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "url": "https://telesads.org/case-studies#fxtradingvision",
+     "name": "FxTradingVision: 331,700 → 343,778 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "url": "https://telesads.org/case-studies#tfxc-signals",
+     "name": "TFXC Signals: 239,300 → 309,600 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "url": "https://telesads.org/case-studies#forex-gold-analysis",
+     "name": "Forex Gold Analysis: 237,800 → 245,400 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "url": "https://telesads.org/case-studies#afzal-lokhandwala",
+     "name": "CA Afzal Lokhandwala: 145,188 → 208,392 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 14,
+     "url": "https://telesads.org/case-studies#gtmofx",
+     "name": "GTmoFx: 177,924 → 181,724 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 15,
+     "url": "https://telesads.org/case-studies#jimmy-lesh",
+     "name": "Jimmy Lesh | Trader's life: 169,085 → 177,790 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 16,
+     "url": "https://telesads.org/case-studies#wolfx-signals",
+     "name": "Wolfx Signals: 121,352 → 165,763 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 17,
+     "url": "https://telesads.org/case-studies#crypto-talks",
+     "name": "Crypto Talks: 113,500 → 147,900 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 18,
+     "url": "https://telesads.org/case-studies#trading-signals",
+     "name": "Trading Signals: 132,700 → 144,326 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 19,
+     "url": "https://telesads.org/case-studies#crypto-headlines",
+     "name": "Crypto Headlines: 87,403 → 125,061 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 20,
+     "url": "https://telesads.org/case-studies#fxstreet",
+     "name": "FXStreet Forex News: 82,180 → 106,307 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 21,
+     "url": "https://telesads.org/case-studies#klondike",
+     "name": "Klondike (Crypto Rush): 86,713 → 104,725 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 22,
+     "url": "https://telesads.org/case-studies#crypto-showcase",
+     "name": "Crypto Showcase: 90,852 → 104,064 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 23,
+     "url": "https://telesads.org/case-studies#harmonic-ai",
+     "name": "Harmonic-Ai Trend PredictorX: 56,053 → 101,218 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 24,
+     "url": "https://telesads.org/case-studies#market-makers-fx",
+     "name": "Market Makers FX: 69,322 → 100,439 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 25,
+     "url": "https://telesads.org/case-studies#james-gold-master",
+     "name": "James Gold Master: 72,937 → 97,019 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 26,
+     "url": "https://telesads.org/case-studies#binance-360",
+     "name": "Binance 360: 50,717 → 94,238 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 27,
+     "url": "https://telesads.org/case-studies#trippatrading",
+     "name": "TrippaTrading: 86,735 → 88,943 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 28,
+     "url": "https://telesads.org/case-studies#callisto-fx",
+     "name": "Callisto FX: 71,451 → 88,461 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 29,
+     "url": "https://telesads.org/case-studies#btc-arbitrage",
+     "name": "Btc Arbitrage: 57,091 → 86,948 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 30,
+     "url": "https://telesads.org/case-studies#crypto-arbitrage",
+     "name": "Crypto Arbitrage: 37,180 → 84,035 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 31,
+     "url": "https://telesads.org/case-studies#gg-shot",
+     "name": "GG-Shot Indicator & Signals: 39,943 → 81,044 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 32,
+     "url": "https://telesads.org/case-studies#alexclay",
+     "name": "AlexClay – Trading Analyzes: 56,332 → 80,446 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 33,
+     "url": "https://telesads.org/case-studies#fokiyoks",
+     "name": "Fokiyoks Trading Circle: 52,500 → 77,700 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 34,
+     "url": "https://telesads.org/case-studies#dex-pumps",
+     "name": "DEX Pumps: 52,051 → 72,834 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 35,
+     "url": "https://telesads.org/case-studies#flexx-trading",
+     "name": "Flexx Trading: 67,000 → 70,000 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 36,
+     "url": "https://telesads.org/case-studies#g-calls",
+     "name": "G Calls: 38,796 → 69,757 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 37,
+     "url": "https://telesads.org/case-studies#earn-with-sapna",
+     "name": "Earn With Sapna: 40,279 → 67,713 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 38,
+     "url": "https://telesads.org/case-studies#binary-kings",
+     "name": "Binary Kings: 54,300 → 67,500 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 39,
+     "url": "https://telesads.org/case-studies#cryptomozart",
+     "name": "CryptoMozart’s Profit Signals: 44,155 → 67,148 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 40,
+     "url": "https://telesads.org/case-studies#moody-whales",
+     "name": "The Moody Whales: 33,746 → 65,677 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 41,
+     "url": "https://telesads.org/case-studies#a2-trader",
+     "name": "A2 Trader: 59,900 → 62,800 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 42,
+     "url": "https://telesads.org/case-studies#gold-platinum",
+     "name": "Gold Platinum Trader: 34,000 → 38,000 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 43,
+     "url": "https://telesads.org/case-studies#nigy-trade",
+     "name": "NIGY TRADE: 1 → 35,223 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 44,
+     "url": "https://telesads.org/case-studies#forex-advance",
+     "name": "Forex Advance: 30,130 → 34,800 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 45,
+     "url": "https://telesads.org/case-studies#matematik",
+     "name": "Matematik Trading: 27,400 → 29,800 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 46,
+     "url": "https://telesads.org/case-studies#killerpips",
+     "name": "Killerpips: 27,400 → 29,500 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 47,
+     "url": "https://telesads.org/case-studies#x-trader-marco",
+     "name": "X Trader Marco: 17,803 → 20,651 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 48,
+     "url": "https://telesads.org/case-studies#lc-trader",
+     "name": "LC Trader: 15,700 → 17,500 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 49,
+     "url": "https://telesads.org/case-studies#metehan-salih",
+     "name": "Metehan Salih Duymaz: 11,892 → 13,286 subscribers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 50,
+     "url": "https://telesads.org/case-studies#quotex",
+     "name": "Quotex Signals: 1,829,071 → 1,893,157 subscribers; 1.3+ years of Telegram advertising"
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://telesads.org/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Case studies",
+     "item": "https://telesads.org/case-studies"
+    }
+   ]
+  }
+ ]
+}
