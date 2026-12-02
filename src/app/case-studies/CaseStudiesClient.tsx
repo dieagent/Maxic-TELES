@@ -1,19 +1,16 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect } from "react";
 
 /**
- * Case-studies page shell. Markup is the agent build injected verbatim;
- * this component ports the page's vanilla JS: filters + screenshot viewer
- * run immediately, GSAP motion loads from self-hosted /assets/vendor/.
+ * Case-studies interactions. The markup itself is server-rendered once in
+ * page.tsx (single copy in the HTML — no client-prop serialization); this
+ * component only wires filters, the screenshot viewer and GSAP motion
+ * (self-hosted /assets/vendor/) onto the rendered DOM.
  */
-export default function CaseStudiesClient({ html }: { html: string }) {
-  const hostRef = useRef<HTMLDivElement>(null);
-
+export default function CaseStudiesClient() {
   useEffect(() => {
-    const host = hostRef.current;
-    if (!host) return;
-    const page = host.querySelector<HTMLElement>(".tcs-page");
+    const page = document.querySelector<HTMLElement>(".tcs-page");
     if (!page) return;
     const $$ = (s: string, c?: Element) => Array.prototype.slice.call((c || page).querySelectorAll(s));
 
@@ -94,7 +91,7 @@ export default function CaseStudiesClient({ html }: { html: string }) {
       g.from(".tcs-cta h2, .tcs-btn", { y: 60, opacity: 0, duration: 0.9, ease: "back.out(1.6)", stagger: 0.1, scrollTrigger: { trigger: ".tcs-cta", start: "top 80%", once: true } });
     });
     return () => { cancelled = true; cleanupLb?.(); };
-  }, [html]);
+  }, []);
 
-  return <div ref={hostRef} dangerouslySetInnerHTML={{ __html: html }} />;
+  return null;
 }
