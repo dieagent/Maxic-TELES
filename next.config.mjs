@@ -4,7 +4,7 @@
 // Render static-site `headers` config) because output:export doesn't support them here.
 const nextConfig = {
   output: "export",
-  trailingSlash: false,
+  trailingSlash: true,
   reactStrictMode: true,
   poweredByHeader: false,
   eslint: { ignoreDuringBuilds: true },
