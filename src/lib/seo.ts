@@ -9,7 +9,7 @@ export type Json = Record<string, unknown>;
 
 /* ------------------------------------------------------------------ metadata */
 export function buildMetadata(opts: { path: string; title: string; description: string; image?: string; type?: "website" | "article"; noindex?: boolean }): Metadata {
-  const url = DOMAIN + opts.path;
+  const url = DOMAIN + (opts.path === "/" ? "/" : opts.path + "/");
   const ogFor = (path: string): string => {
     if (path === "/") return "/assets/og/og-home.jpg";
     if (path === "/work") return "/assets/og/og-work.jpg";
