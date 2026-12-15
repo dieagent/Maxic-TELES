@@ -5,7 +5,7 @@ export const DOMAIN = "https://telesads.org";
 export const ORG_ID = `${DOMAIN}/#organization`;
 const UPDATED = "2026-12-01";
 
-type Json = Record<string, unknown>;
+export type Json = Record<string, unknown>;
 
 /* ------------------------------------------------------------------ metadata */
 export function buildMetadata(opts: { path: string; title: string; description: string; image?: string; type?: "website" | "article"; noindex?: boolean }): Metadata {
@@ -46,11 +46,14 @@ export const organization: Json = {
   foundingDate: "2024-08",
   areaServed: ["India", "United Arab Emirates", "Worldwide"],
   knowsAbout: ["Telegram Ads", "Telegram channel promotion", "Forex advertising", "Crypto advertising", "Binary trading advertising", "Meta Ads", "Google Ads", "Telegram bot development", "Marketing automation"],
-  sameAs: ["https://t.me/TelesAds"],
+  sameAs: ["https://t.me/TelesAds", "https://t.me/TeIeAd", "https://telesads.com"],
   contactPoint: [{ "@type": "ContactPoint", contactType: "sales", email: "work@telesads.com", url: "https://t.me/TeIeAd", availableLanguage: ["English", "Hindi"] }],
 };
 
-export const website: Json = { "@type": "WebSite", "@id": `${DOMAIN}/#website`, url: `${DOMAIN}/`, name: "TELES ADS", publisher: { "@id": ORG_ID }, inLanguage: "en" };
+export const website: Json = {
+  "@type": "WebSite", "@id": `${DOMAIN}/#website`, url: `${DOMAIN}/`, name: "TELES ADS", publisher: { "@id": ORG_ID }, inLanguage: "en",
+  potentialAction: { "@type": "SearchAction", target: { "@type": "EntryPoint", urlTemplate: `${DOMAIN}/?s={search_term_string}` }, "query-input": "required name=search_term_string" },
+};
 
 export const offers: Json = {
   "@type": "OfferCatalog",

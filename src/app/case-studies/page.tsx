@@ -1,10 +1,11 @@
 import fs from "fs";
 import path from "path";
 import Shell from "@/components/Shell";
-import { JsonLd } from "@/components/ui";
-import { buildMetadata } from "@/lib/seo";
+import { Faq, JsonLd } from "@/components/ui";
+import { buildMetadata, faqPage } from "@/lib/seo";
 import CaseStudiesClient from "./CaseStudiesClient";
 import ld from "@/content/case-studies-ld.json";
+import pageFaqs from "@/data/pageFaqs.json";
 import "./tcs.css";
 
 const title = "Case Studies | Telegram Channels Grown by TELES ADS";
@@ -19,8 +20,10 @@ export default function CaseStudiesPage() {
   return (
     <Shell page="work">
       <JsonLd data={ld} />
+      <JsonLd data={faqPage(pageFaqs["case-studies"])} />
       <div dangerouslySetInnerHTML={{ __html: markup }} />
       <CaseStudiesClient />
+      <Faq faqs={pageFaqs["case-studies"]} />
     </Shell>
   );
 }

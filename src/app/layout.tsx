@@ -23,6 +23,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${display.variable} ${body.variable}`} suppressHydrationWarning>
       <head>
+        <link rel="alternate" type="application/rss+xml" title="TELES ADS Insights" href="/rss.xml" />
         <script dangerouslySetInnerHTML={{ __html: loaderScript }} />
       </head>
       <body suppressHydrationWarning>

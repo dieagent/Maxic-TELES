@@ -1,0 +1,20 @@
+{
+  "provider": {"name": "TELES ADS", "url": "https://telesads.org", "founded": "2024-08"},
+  "services": [
+    {"name": "Telegram advertising", "url": "https://telesads.org/telegram-advertising", "description": "Official Telegram Ads campaigns and direct channel placements, managed end to end."},
+    {"name": "Telegram channel promotion", "url": "https://telesads.org/telegram-channel-promotion", "description": "Paid and organic placement programmes that grow Telegram channels with real members."},
+    {"name": "Telegram bot development", "url": "https://telesads.org/telegram-bot-development", "description": "Custom bots for onboarding, lead collection and support."},
+    {"name": "Meta & Instagram advertising", "url": "https://telesads.org/services", "description": "Meta and Instagram campaigns supporting Telegram-first funnels."},
+    {"name": "Google Ads", "url": "https://telesads.org/services", "description": "Search and YouTube campaigns alongside Telegram acquisition."},
+    {"name": "Ad creative & landing pages", "url": "https://telesads.org/services", "description": "Ad copy, static and motion creative, landing pages."},
+    {"name": "Growth consulting & automation", "url": "https://telesads.org/services", "description": "Audience research, funnel planning, automation and AI workflows."}
+  ],
+  "case_studies": [
+    {"client": "Forex Advance", "result": "+4,670 members in 13 days (30.13K to 34.8K)", "url": "https://telesads.org/work-forex-advance"},
+    {"client": "Trading Signals", "result": "+7,800 members in 12 days (132.7K to 140.5K)", "url": "https://telesads.org/work-trading-signals"},
+    {"client": "FxTradingVision", "result": "+5,600 members in three weeks at 331.7K scale", "url": "https://telesads.org/work-fxtradingvision"},
+    {"client": "Quotex", "result": "retainer running 1.3+ years", "url": "https://telesads.org/work-quotex"}
+  ],
+  "areas_served": ["India", "United Arab Emirates", "Worldwide"],
+  "compliance": "Regulated categories (forex, binary options, crypto) run only where lawful and compliant with platform rules and local advertising policy. No guaranteed member counts, profits or conversions; no investment advice."
+}

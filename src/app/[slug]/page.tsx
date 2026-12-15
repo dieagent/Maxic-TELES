@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import Shell from "@/components/Shell";
 import SeoPage, { type ContentPage } from "@/components/SeoPage";
 import CaseStudy from "@/components/CaseStudy";
-import { JsonLd, clientBySlug } from "@/components/ui";
+import { Faq, JsonLd, clientBySlug } from "@/components/ui";
 import { buildMetadata, graph, webpage, breadcrumb, service, faqPage, article, ORG_ID } from "@/lib/seo";
 import pages from "@/data/pages.json";
 import site from "@/data/site.json";
@@ -33,11 +33,13 @@ export default async function Page({ params }: Params) {
   const cs = findCase(slug);
   if (cs) {
     const name = clientBySlug(cs.slug).name;
+    const caseFaqs = (cs as { faqs?: { q: string; a: string }[] }).faqs ?? [];
     return (
       <Shell page="case">
         <JsonLd data={graph(webpage(path, cs.title, cs.description), article(path, `${name}: Telegram growth case study`, cs.description, `/assets/cases/hero-${cs.slug}.jpg`, "2026-10-15", "Article", { about: name }),
-          breadcrumb([["Home", "/"], ["Work", "/work"], [name, path]]))} />
+          breadcrumb([["Home", "/"], ["Work", "/work"], [name, path]]), ...(caseFaqs.length ? [faqPage(caseFaqs)] : []))} />
         <CaseStudy data={cs} />
+        {caseFaqs.length > 0 && <Faq faqs={caseFaqs} />}
       </Shell>
     );
   }

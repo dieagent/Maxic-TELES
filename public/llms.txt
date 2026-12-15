@@ -3,9 +3,10 @@
 > TELES ADS is a Telegram-first advertising and digital growth agency, founded in August 2024, with representation in India and the UAE and clients worldwide. It runs Telegram Ads and channel promotion, Meta, Instagram and Google campaigns, ad creative and landing pages, Telegram bots and automation, mainly for forex, binary-options, crypto, signal, creator, SaaS and online-business communities.
 
 Key facts:
+- Identity: TELES ADS (telesads.org) is not affiliated with Tele Ads Agency (teleadsagency.com), Telega.io or any similarly named service.
 - Contact: Telegram @TeIeAd (https://t.me/TeIeAd), email work@telesads.com, channel https://t.me/TelesAds
 - Team: Owner @irugy; Manager @ExpertsAd; new-client contact @TeIeAd
-- Packages (USD, starting prices): Premium $359 / 3 days; Affordable $1,159 / 2 weeks; Expensive $1,399 / 3 weeks; Luxury $1,869 / month. Reach figures are targets, not guarantees.
+- Packages (USD, starting prices): Starter $359 / 3 days; Growth $1,159 / 2 weeks; Pro $1,399 / 3 weeks; Elite $1,869 / month. Reach figures are targets, not guarantees.
 - Results (Sep–Oct 2026, from client channel screenshots): Forex Advance 30.13K → 34.8K members (+4,670); Trading Signals 132.7K → 140.5K (+7,800); FxTradingVision 331.7K → 337.3K (+5,600). Quotex has been a client for 1.3+ years.
 - Position: no guaranteed member counts, profits or conversions; no investment advice; regulated categories (forex, binary options, gambling-related) only where lawful and compliant with platform rules and local advertising policy.
 
@@ -32,6 +33,15 @@ Key facts:
 - [Trading Signals case study](https://telesads.org/work-trading-signals): +7,800 members in 12 days
 - [FxTradingVision case study](https://telesads.org/work-fxtradingvision): +5,600 members in three weeks
 - [Quotex case study](https://telesads.org/work-quotex): long-term client, founder testimonial
+
+
+## Comparisons & benchmarks (citable numbers)
+- [Best Telegram ads agencies 2026](https://telesads.org/best-telegram-ads-agencies): criteria-based comparison of 10 agencies incl. competitors, with a lookalike-names disambiguation
+- [Telegram Ads CPM benchmarks](https://telesads.org/telegram-ads-cpm): observed CPM ranges by geo and niche (Q4 2026), channel-placement CPMs, budget math
+- [Telegram advertising agency India](https://telesads.org/telegram-advertising-agency-india): India market playbook, near-floor CPMs, compliance limits
+- [Telegram advertising agency UAE](https://telesads.org/telegram-advertising-agency-uae): Gulf market playbook, premium CPMs, VARA/ADGM-aware compliance
+
+
 
 ## Company
 - [About](https://telesads.org/about): story, team and principles

@@ -11,9 +11,10 @@ export default function HomeBody() {
       <svg className="hero-swirl hero-swirl--l" viewBox="0 0 300 700" aria-hidden="true"><path d="M-60 40 C 160 120, 260 360, 150 470 C 60 560, -60 470, 20 380 C 110 280, 220 520, 120 640 C 80 690, 20 700, -60 690" /></svg>
       <svg className="hero-swirl hero-swirl--r" viewBox="0 0 300 700" aria-hidden="true"><path d="M360 20 C 200 40, 80 180, 110 300 C 140 420, 300 420, 280 300 C 260 180, 120 220, 70 340 C 30 440, 150 560, 360 560" /></svg>
 
-      <h1 className="hero-title" aria-label="Built to be seen">
-        <span className="hero-line" aria-hidden="true">Built to</span>
-        <span className="hero-line hero-line--big" aria-hidden="true">be seen</span>
+      <h1 className="hero-title" aria-label="Telegram Ads Agency for Forex, Crypto and Trading Channels">
+        <span className="hero-line" aria-hidden="true">Telegram Ads Agency</span>
+        <span className="hero-line hero-line--big" aria-hidden="true">for Forex, Crypto and Trading Channels</span>
+        <span className="hero-line hero-tagline" style={{display: "block", fontSize: "clamp(1rem,1.6vw,1.25rem)", letterSpacing: ".14em", textTransform: "uppercase", opacity: .72, marginTop: "1.2rem", fontWeight: 600}}>Built to be seen</span>
       </h1>
       <div className="hero-pills" aria-hidden="true">
         <span className="pill pill--ink" style={{"--r": "-9deg", "left": "26%", "top": "30%"}}>Telegram-first</span>
@@ -218,6 +219,22 @@ export default function HomeBody() {
         <div className="faq-item"><button className="faq-q-btn" type="button">Which niches do you cover?</button><div className="faq-a"><p>Forex, crypto and Web3, trading communities, arbitrage and finance, SaaS, creators and e-commerce. Regulated categories run only where lawful.</p><span className="faq-logo">TA</span></div></div>
         <div className="faq-item"><button className="faq-q-btn" type="button">How do we start?</button><div className="faq-a"><p>Send us a brief on Telegram: what you’re growing, who it’s for and your budget range. We’ll come back with a plan.</p><span className="faq-logo">TA</span></div></div>
       </div>
+    </section>
+
+    <section id="results-geo" style={{padding: "72px 6vw", background: "#f6f1ea", borderTop: "1px solid rgba(0,0,0,.08)"}}>
+      <p className="kicker" style={{margin: "0 0 8px"}}>Results</p>
+      <h2 className="sp-h2" style={{fontSize: "clamp(1.8rem,3vw,2.6rem)", margin: "0 0 28px"}}>Campaign results, published plainly</h2>
+      <div className="sp-stats" style={{display: "flex", flexWrap: "wrap", gap: "18px"}}>
+        <a className="sp-stat" style={{"--r": "-2deg", textDecoration: "none", color: "inherit"} as React.CSSProperties} href="/work-forex-advance"><b>+4,670</b><span>Forex Advance members in 13 days (30.13K to 34.8K)</span></a>
+        <a className="sp-stat" style={{"--r": "2deg", textDecoration: "none", color: "inherit"} as React.CSSProperties} href="/work-trading-signals"><b>+7,800</b><span>Trading Signals members in 12 days (132.7K to 140.5K)</span></a>
+        <a className="sp-stat" style={{"--r": "-3deg", textDecoration: "none", color: "inherit"} as React.CSSProperties} href="/work-fxtradingvision"><b>+5,600</b><span>FxTradingVision members in three weeks at 331.7K scale</span></a>
+        <a className="sp-stat" style={{"--r": "3deg", textDecoration: "none", color: "inherit"} as React.CSSProperties} href="/work-quotex"><b>1.3+ yrs</b><span>Quotex retainer, ongoing</span></a>
+      </div>
+      <p style={{marginTop: "22px", maxWidth: "640px", fontSize: "15px", lineHeight: 1.55, color: "#333"}}>
+        TELES ADS is a Telegram-first advertising agency founded in August 2024, with representation in India and the UAE
+        and clients worldwide. Owner: @irugy. Manager: @ExpertsAd. New clients: <a href="https://t.me/TeIeAd" target="_blank" rel="noopener">@TeIeAd</a>.
+        {" "}Sep–Oct 2026 figures from client channel screenshots; reach figures are targets, not guarantees.
+      </p>
     </section>
   </main>
   );
