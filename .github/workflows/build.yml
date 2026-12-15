@@ -1,0 +1,38 @@
+name: build-check
+# Drift protection: every push to main must compile and export cleanly.
+# (Production deploys are manual via scripts/deploy.sh until the Vercel
+# account gets a GitHub Login Connection and the project is Git-linked.)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --include=dev
+      - run: npx next build
+      - name: verify static-export layout
+        run: |
+          test -f out/index.html
+          test -f out/about/index.html
+          test -f out/work/index.html
+          test -f out/case-studies/index.html
+          test -f out/telegram-ads-cpm/index.html
+          test -f out/best-telegram-ads-agencies/index.html
+          test -f out/ai/summary.json
+          test -f out/rss.xml
+          test -f out/llms.txt
+          test -f out/fonts/6f186b99b056d3e3-s.p.woff2
+      - name: no old package names anywhere in the export
+        run: |
+          ! grep -rE "Premium package|Affordable package|Expensive package|Luxury package|1 × Affordable|3 × Luxury" out --include="*.html"
+          ! grep -n "^Host:" public/robots.txt

@@ -58,12 +58,39 @@ npm start        # serve the production build
 
 Node 18.18 or newer.
 
-## Deploy on Vercel
+## Deploy on Vercel (current production: telesads.org)
 
-1. Push this folder to a GitHub repository (for example `telesV1`), with this folder as the repository root.
-2. In Vercel, click **Add New → Project**, import the repository and click **Deploy**. Vercel detects Next.js; no settings or environment variables are needed.
-3. Under **Settings → Domains**, add `telesads.com` and `www.telesads.com`, then set the DNS records Vercel shows at your domain registrar.
-4. Once it's live, submit `https://telesads.com/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
+**Current verified method — prebuilt deploy (see `scripts/deploy.sh`):**
+
+```bash
+export VERCEL_TOKEN=<token for the teles-maxic project>
+bash scripts/deploy.sh
+```
+
+That runs: `npm ci` → `next build` (static export to `out/`) → `vercel build --prod`
+(Build Output API v3 routes) → `vercel deploy --prebuilt --prod` → smoke test of
+telesads.org. Config facts that must not change:
+
+- `next.config.mjs` uses `output: "export"` **and `trailingSlash: true`** (the
+  flat-HTML layout 404s on the builder's static serving; the directory layout
+  + prebuilt routes is what works).
+- Canonicals and sitemap `<loc>`s are trailing-slash URLs to match.
+- Fonts live in `public/fonts/` (no `next/font` — see above).
+
+**Git-linked deploys (not yet possible):** the Vercel account has no GitHub
+Login Connection, so `vercel git connect` fails (400) and the API/CLI cannot
+link the repo (project PATCH → 403 with the deploy token). The account owner
+must, once, in the Vercel dashboard: Account Settings → Login Connections →
+connect GitHub (user `dieagent`), then Project `teles-maxic` → Settings → Git →
+connect `dieagent/Maxic-TELES`. After that, every push to `main` deploys from
+source; `.github/workflows/build.yml` already guards the build on every push.
+
+**Rollback:** all deployments are listed in the Vercel dashboard for
+`teles-maxic`; promote the previous one if a deploy goes wrong.
+
+**Citation/GEO tracking:** `node scripts/citation-track.mjs` re-runs the 5
+target prompts through the keyless search proxy + the `geo` audit and saves a
+dated file under `results/citations/`.
 
 ## Project structure
 
@@ -122,4 +149,4 @@ public/
 
 `src/motion/site.js` holds all the motion, started per page by `<Motion page="…" />`. Internal links are normal page loads, so each page starts fresh and the loader is skipped when moving between pages. Hidden start states are set in JavaScript, so content stays visible without JavaScript or with reduced motion turned on.
 
-Fonts: Bricolage Grotesque and Inter Tight, self-hosted through `next/font`. No paid licences are needed.
+Fonts: Bricolage Grotesque and Inter Tight, self-hosted as woff2 files in `public/fonts/` with @font-face + CSS variables in `globals.css` (ported from the next/font output). Do NOT reintroduce `next/font`: its build-time Google Fonts fetch fails on the Vercel build machine (TypeError: Cannot read properties of null) and breaks every build.

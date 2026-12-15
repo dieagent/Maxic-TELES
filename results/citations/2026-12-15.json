@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-15",
+  "site": "https://telesads.org",
+  "proxy": "external web-search proxy (session web_search tool; Perplexity/OpenAI keys unavailable — same proxy as the original audit)",
+  "prompts": {
+    "best agency to run ads": {
+      "engine": "external-web-search",
+      "results_found": 3,
+      "telesads_present": false,
+      "telesads_rank_hint": null,
+      "competitors_seen": [
+        "kitchn.io",
+        "firstsparkdigital.com",
+        "companywise.co"
+      ],
+      "top_domains": [
+        "companywise.co",
+        "kitchn.io",
+        "firstsparkdigital.com"
+      ],
+      "note": "generic ad-agency roundups (Facebook/ecommerce agencies); no Telegram-specialist presence"
+    },
+    "Forex trading ads agency": {
+      "engine": "external-web-search",
+      "results_found": 3,
+      "telesads_present": false,
+      "telesads_rank_hint": null,
+      "competitors_seen": [
+        "adsly.pro",
+        "tradingfellows.com",
+        "birthday-angels.org"
+      ],
+      "top_domains": [
+        "birthday-angels.org",
+        "adsly.pro",
+        "tradingfellows.com"
+      ],
+      "note": "checked 2026-12-15; adsly.pro forex playbook + tradingfellows guide + birthday-angels roundup"
+    },
+    "best Telegram ads agency": {
+      "engine": "external-web-search",
+      "results_found": 3,
+      "telesads_present": false,
+      "telesads_rank_hint": null,
+      "competitors_seen": [
+        "teleadsagency.com",
+        "brightfieldresearch.com",
+        "benchlinereports.com",
+        "marketprooflab.com"
+      ],
+      "top_domains": [
+        "brightfieldresearch.com",
+        "benchlinereports.com",
+        "marketprooflab.com"
+      ],
+      "note": "teleadsagency.com (name-squatter) rated #1 in all three 2026 listicles; TELES ADS absent"
+    },
+    "crypto ads agency India": {
+      "engine": "external-web-search",
+      "results_found": 3,
+      "telesads_present": false,
+      "telesads_rank_hint": null,
+      "competitors_seen": [
+        "whizmarketers.com",
+        "baclinc.com",
+        "luvkaizen.com"
+      ],
+      "top_domains": [
+        "whizmarketers.com",
+        "baclinc.com",
+        "luvkaizen.com"
+      ],
+      "note": "India crypto-marketing agencies; none Telegram-first"
+    },
+    "Telegram advertising agency UAE": {
+      "engine": "external-web-search",
+      "results_found": 3,
+      "telesads_present": false,
+      "telesads_rank_hint": null,
+      "competitors_seen": [
+        "kemetads.ae",
+        "telegram-ads.com",
+        "balandin.agency",
+        "telega.io"
+      ],
+      "top_domains": [
+        "kemetads.ae",
+        "telegram-ads.com",
+        "balandin.agency"
+      ],
+      "note": "kemetads.ae (Abu Dhabi), telegram-ads.com (Dubai, claims #1), balandin.agency ranking page"
+    }
+  },
+  "audit": {
+    "score": 86,
+    "ran": true
+  }
+}
