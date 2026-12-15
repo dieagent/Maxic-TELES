@@ -1,12 +1,8 @@
 import type { Metadata, Viewport } from "next";
-import { Bricolage_Grotesque, Inter_Tight } from "next/font/google";
 import LogoSprite from "@/components/LogoSprite";
 import Loader from "@/components/Loader";
 import { DOMAIN } from "@/lib/seo";
 import "./globals.css";
-
-const display = Bricolage_Grotesque({ subsets: ["latin"], axes: ["wdth", "opsz"], variable: "--font-display", display: "swap" });
-const body = Inter_Tight({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-body", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(DOMAIN),
@@ -21,8 +17,10 @@ const loaderScript = `if(!matchMedia("(prefers-reduced-motion: reduce)").matches
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${body.variable}`} suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning>
       <head>
+        <link rel="preload" href="/fonts/6f186b99b056d3e3-s.p.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        <link rel="preload" href="/fonts/103fc5fac08dcb15-s.p.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         <link rel="alternate" type="application/rss+xml" title="TELES ADS Insights" href="/rss.xml" />
         <script dangerouslySetInnerHTML={{ __html: loaderScript }} />
       </head>
