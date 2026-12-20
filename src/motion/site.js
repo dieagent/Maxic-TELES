@@ -326,6 +326,22 @@ export function initSite(page) {
     }, SIG);
   }
 
+  /* ---------- Team cards: fade + rise, 80ms stagger, once ---------- */
+  var teamCards = $$(".team-card");
+  if (teamCards.length) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var idx = teamCards.indexOf(en.target);
+        en.target.style.transitionDelay = (idx % 8) * 80 + "ms";
+        en.target.classList.add("is-in");
+        io.unobserve(en.target);
+      });
+    }, { threshold: 0.2 });
+    teamCards.forEach(function (c) { io.observe(c); });
+    SIG.signal.addEventListener("abort", function () { io.disconnect(); teamCards.forEach(function (c) { c.classList.add("is-in"); }); });
+  }
+
   /* ---------- Line-by-line heading reveals ---------- */
   function initSplitHeadings() {
     $$("[data-split]").forEach(function (h) {

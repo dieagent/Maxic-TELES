@@ -17,6 +17,7 @@ export default function CaseStudy({ data }: { data: Case }) {
         <img className="cs-hero-img" src={`/assets/cases/hero-${c.slug}.jpg`} alt={`${c.name} channel before and after`} width={1800} height={1000} />
         <a className="cs-back nav-pill" href="/work">← Back to our work</a>
         <h1 className="cs-title">{c.name}</h1>
+        {(c as { slug?: string }).slug === "quotex" && <p className="cs-disclaimer">Results shown are for our clients' Telegram channels. Teles Ads does not offer trading or investment services.</p>}
         <p className="cs-headline">{((site.cases as { slug: string; headline?: string }[]).find((x) => x.slug === (c as { slug?: string }).slug) ?? (c as { headline?: string })).headline}</p>
       </section>
 

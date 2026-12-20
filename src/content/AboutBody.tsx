@@ -1,6 +1,7 @@
 import site from "@/data/site.json";
 import React from "react";
 import dims from "@/data/imageDims.json";
+import { TeamSection } from "@/components/TeamSection";
 const D = (f: string) => (dims as unknown as Record<string, [number, number]>)[f] ?? [800, 800];
 
 export default function AboutBody() {
@@ -201,6 +202,8 @@ export default function AboutBody() {
         <button className="talk magnetic cta-btn" type="button"><span className="talk-fill"></span><span className="talk-text">Let’s Talk</span><span className="talk-dot"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7" /></svg></span></button>
       </div>
     </section>
-  </main>
+
+      <TeamSection />
+      </main>
   );
 }

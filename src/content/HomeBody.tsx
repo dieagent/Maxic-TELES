@@ -2,6 +2,7 @@ import React from "react";
 import ProofStrip from "@/components/ProofStrip";
 import ProjectCard from "@/components/ProjectCard";
 import Plans from "@/components/Plans";
+import { TeamPreview } from "@/components/TeamSection";
 
 export default function HomeBody() {
   return (
@@ -246,6 +247,8 @@ export default function HomeBody() {
         {" "}Sep–Oct 2026 figures from client channel screenshots; reach figures are targets, not guarantees.
       </p>
     </section>
-  </main>
+
+      <TeamPreview />
+      </main>
   );
 }
