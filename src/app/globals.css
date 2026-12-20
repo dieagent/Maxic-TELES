@@ -97,6 +97,7 @@ h1, h2, h3, p { margin: 0; }
 .pill-mask > span { display: inline-block; }
 
 /* ---------- "Let's Talk" button ---------- */
+a.talk { text-decoration: none; }
 .talk {
   position: relative; display: inline-flex; align-items: center; gap: 0.75rem;
   padding: 0.25rem 0.25rem 0.25rem 1.25rem; border-radius: 999px; border: 2px solid var(--ink);
@@ -222,6 +223,7 @@ html.is-loading .loader { display: grid; pointer-events: auto; }
 .sp-dark { stroke: var(--orange); }
 .service-list { list-style: none; margin: 0; padding: 0; }
 .service { position: absolute; left: 0; top: 0; transform: translate(-50%, -50%); white-space: nowrap; }
+.service-link { color: inherit; text-decoration: none; display: block; }
 .service-block { display: grid; grid-template-columns: auto auto; justify-content: center; align-items: center; gap: 0.3rem 0.75rem; color: var(--orange); }
 .service-svg { grid-column: 1 / -1; justify-self: center; }
 .service-float { display: block; width: 100%; height: 100%; animation: svc-float 4s ease-in-out infinite; }

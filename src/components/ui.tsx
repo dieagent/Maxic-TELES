@@ -57,7 +57,7 @@ export function PlansInner({ variant = "features" }: { variant?: "features" | "s
           <p className="plan-name">{p.name}</p>
           <p className="plan-price"><b>${p.price.toLocaleString("en-US")}</b><span>/ {p.per}</span></p>
           {variant === "features" ? <ul>{p.features.map((f) => <li key={f}>{f}</li>)}</ul> : <p className="plan-desc">{p.summary}</p>}
-          <Talk label={`Get ${p.name}`} />
+          <Talk label={`Get ${p.name}`} href={`https://t.me/TeIeAd?text=${encodeURIComponent(`Hi! I want the ${p.name} package ($${p.price.toLocaleString("en-US")} / ${p.per}).`)}`} />
         </article>
       ))}
     </div>
