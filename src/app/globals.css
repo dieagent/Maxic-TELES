@@ -883,3 +883,10 @@ ol.sp-list li::before { content: counter(li); width: 1.6rem; height: 1.6rem; lef
 .wa-float svg { width: 1.9rem; height: 1.9rem; }
 .wa-float:hover { transform: scale(1.06); }
 @media (prefers-reduced-motion: reduce) { .wa-float:hover { transform: none; } }
+
+/* Prompt 2 QW3: hero free-audit offer */
+.hero-offer { display: inline-flex; align-items: center; gap: 0.6rem; margin: 1.6rem auto 0; padding: 0.55rem 1.4rem; border: 2px solid var(--ink); border-radius: 999px; background: var(--cream); color: var(--ink); font-weight: 700; font-size: 0.95rem; text-decoration: none; transition: transform 0.25s ease-out, background 0.25s ease-out; }
+.hero-offer:hover { transform: translateY(-3px); background: var(--orange); }
+.hero-offer-dot { color: var(--orange); font-weight: 800; }
+.hero-offer:hover .hero-offer-dot { color: var(--ink); }
+@media (prefers-reduced-motion: reduce) { .hero-offer, .hero-offer:hover { transform: none; transition: none; } }

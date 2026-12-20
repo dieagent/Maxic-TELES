@@ -16,6 +16,9 @@ export default function HomeBody() {
         <span className="hero-line hero-line--big" aria-hidden="true">for Forex, Crypto and Trading Channels</span>
         <span className="hero-line hero-tagline" style={{display: "block", fontSize: "clamp(1rem,1.6vw,1.25rem)", letterSpacing: ".14em", textTransform: "uppercase", opacity: .72, marginTop: "1.2rem", fontWeight: 600}}>Built to be seen</span>
       </h1>
+      <a className="hero-offer" href="https://t.me/TelesAgentBot" target="_blank" rel="noopener">
+        Free channel audit in 24 hours <span className="hero-offer-dot">→</span> @TelesAgentBot
+      </a>
       <div className="hero-pills" aria-hidden="true">
         <span className="pill pill--ink" style={{"--r": "-9deg", "left": "26%", "top": "30%"}}>Telegram-first</span>
         <span className="pill pill--ink" style={{"--r": "3deg", "left": "45%", "top": "7%"}}>Growth agency</span>
