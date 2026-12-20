@@ -1,0 +1,173 @@
+{
+ "telesads.org": {
+  "pages_crawled": 65,
+  "assets_crawled": 15,
+  "all_200": true,
+  "non200": {},
+  "missing_canonical": [],
+  "missing_h1": [],
+  "missing_meta_desc": [],
+  "noindex_pages": [],
+  "word_count_min": [
+   [
+    385,
+    "https://telesads.org/contact"
+   ],
+   [
+    385,
+    "https://telesads.org/contact/"
+   ],
+   [
+    469,
+    "https://telesads.org/work-fxtradingvision"
+   ]
+  ],
+  "word_count_max": [
+   [
+    1430,
+    "https://telesads.org/best-telegram-ads-agencies/"
+   ],
+   [
+    1811,
+    "https://telesads.org/case-studies"
+   ],
+   [
+    1811,
+    "https://telesads.org/case-studies/"
+   ]
+  ],
+  "most_linked": [
+   [
+    205,
+    "https://telesads.org/work"
+   ],
+   [
+    197,
+    "https://telesads.org/about"
+   ],
+   [
+    195,
+    "https://telesads.org/services"
+   ],
+   [
+    182,
+    "https://telesads.org/contact"
+   ],
+   [
+    148,
+    "https://telesads.org/telegram-ads-cost"
+   ],
+   [
+    142,
+    "https://telesads.org/blog"
+   ],
+   [
+    118,
+    "https://telesads.org/"
+   ],
+   [
+    91,
+    "https://telesads.org/telegram-advertising"
+   ]
+  ],
+  "jsonld_types_used": [
+   "AboutPage",
+   "Article",
+   "Blog",
+   "BlogPosting",
+   "BreadcrumbList",
+   "CollectionPage",
+   "ContactPage",
+   "FAQPage",
+   "ItemList",
+   "Offer",
+   "Organization",
+   "ProfessionalService",
+   "Service",
+   "WebPage",
+   "WebSite"
+  ],
+  "sitemap_urls_seeded": null
+ },
+ "telesads.com": {
+  "pages_crawled": 31,
+  "assets_crawled": 6,
+  "all_200": true,
+  "non200": {},
+  "missing_canonical": [],
+  "missing_h1": [],
+  "missing_meta_desc": [],
+  "noindex_pages": [],
+  "word_count_min": [
+   [
+    311,
+    "https://telesads.com/contact"
+   ],
+   [
+    311,
+    "https://telesads.com/contact/"
+   ],
+   [
+    350,
+    "https://telesads.com/blog"
+   ]
+  ],
+  "word_count_max": [
+   [
+    872,
+    "https://telesads.com/telegram-advertising"
+   ],
+   [
+    971,
+    "https://telesads.com"
+   ],
+   [
+    971,
+    "https://telesads.com/"
+   ]
+  ],
+  "most_linked": [
+   [
+    87,
+    "https://telesads.com/contact"
+   ],
+   [
+    72,
+    "https://telesads.com/trading-ads"
+   ],
+   [
+    72,
+    "https://telesads.com/telegram-advertising"
+   ],
+   [
+    68,
+    "https://telesads.com/blog"
+   ],
+   [
+    66,
+    "https://telesads.com/services"
+   ],
+   [
+    66,
+    "https://telesads.com/agent"
+   ],
+   [
+    40,
+    "https://telesads.com/telegram-channel-promotion"
+   ],
+   [
+    37,
+    "https://telesads.com/work"
+   ]
+  ],
+  "jsonld_types_used": [
+   "Article",
+   "BreadcrumbList",
+   "FAQPage",
+   "Organization",
+   "ProfessionalService",
+   "WebSite"
+  ],
+  "sitemap_urls_seeded": null
+ }
+}

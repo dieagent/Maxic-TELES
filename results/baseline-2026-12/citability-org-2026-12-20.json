@@ -1,0 +1,289 @@
+{
+  "url": "https://telesads.org",
+  "total_blocks_analyzed": 8,
+  "average_citability_score": 39.8,
+  "optimal_length_passages": 1,
+  "grade_distribution": {
+    "A": 0,
+    "B": 0,
+    "C": 2,
+    "D": 4,
+    "F": 2
+  },
+  "top_5_citable": [
+    {
+      "heading": "Campaign results, published plainly",
+      "word_count": 39,
+      "total_score": 55,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 30,
+        "self_containment": 17,
+        "structural_readability": 6,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "TELES ADS is a Telegram-first advertising agency founded in August 2024, with representation in India and the UAE and clients worldwide. Owner: @irugy. Manager: @ExpertsAd. New clients:@TeIeAd.Sep\u2013Oct 2026 figures from..."
+    },
+    {
+      "heading": "Questionswe get a lot",
+      "word_count": 171,
+      "total_score": 51,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 22,
+        "self_containment": 19,
+        "structural_readability": 8,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Telegram is our core. We also run Meta (Facebook and Instagram) and Google campaigns, and handle the creative and landing pages they need. No. Results depend on niche, offer, creative,..."
+    },
+    {
+      "heading": "Telegram Ads Agencyfor Forex, Crypto and Trading ChannelsBuilt to be seen",
+      "word_count": 31,
+      "total_score": 39,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 20,
+        "self_containment": 17,
+        "structural_readability": 2,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "We don\u2019t buy attention. We buy the right attention. Telegram is our core discipline, so every campaign is researched before a cent is spent, measured at every step and reported..."
+    },
+    {
+      "heading": "Specialists, not generalists",
+      "word_count": 21,
+      "total_score": 39,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 30,
+        "self_containment": 7,
+        "structural_readability": 2,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Telegram is the core discipline, not a line item bolted onto a social media retainer. Everything else we do supports it."
+    },
+    {
+      "heading": "Facts youcan check",
+      "word_count": 27,
+      "total_score": 38,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 21,
+        "self_containment": 12,
+        "structural_readability": 5,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "We don\u2019t paste invented quotes. Everything here is verifiable: case studies with per-join math, screenshots from the channels, and a public feedback channel you can read yourself."
+    }
+  ],
+  "bottom_5_citable": [
+    {
+      "heading": "Pick yourpush",
+      "word_count": 75,
+      "total_score": 27,
+      "grade": "F",
+      "label": "Poor Citability",
+      "breakdown": {
+        "answer_block_quality": 3,
+        "self_containment": 17,
+        "structural_readability": 5,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "3 Telegram campaigns, 40\u201380K target reach each2 Instagram ads1 banner ad on our websitePerformance report over 4 days 1 landing page2 Instagram and Facebook ads90\u2013100K target reachBi-weekly performance report Landing..."
+    },
+    {
+      "heading": "Let\u2019s growsomething",
+      "word_count": 20,
+      "total_score": 33,
+      "grade": "F",
+      "label": "Poor Citability",
+      "breakdown": {
+        "answer_block_quality": 21,
+        "self_containment": 10,
+        "structural_readability": 2,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "The fastest way to reach us is Telegram. Tell us what you\u2019re growing, who it\u2019s for and your budget range."
+    },
+    {
+      "heading": "This iswhat we do",
+      "word_count": 141,
+      "total_score": 36,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 9,
+        "self_containment": 20,
+        "structural_readability": 5,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "TelegramAdsChannel promotion and targeted audience acquisition built on real channel research.MetaAdsConversion-focused Facebook and Instagram campaigns with structured creative testing.GoogleAdsSearch and traffic acquisition planned around your landing page, offer and intent.CreativeStudioCopy,..."
+    },
+    {
+      "heading": "Facts youcan check",
+      "word_count": 27,
+      "total_score": 38,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 21,
+        "self_containment": 12,
+        "structural_readability": 5,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "We don\u2019t paste invented quotes. Everything here is verifiable: case studies with per-join math, screenshots from the channels, and a public feedback channel you can read yourself."
+    },
+    {
+      "heading": "Telegram Ads Agencyfor Forex, Crypto and Trading ChannelsBuilt to be seen",
+      "word_count": 31,
+      "total_score": 39,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 20,
+        "self_containment": 17,
+        "structural_readability": 2,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "We don\u2019t buy attention. We buy the right attention. Telegram is our core discipline, so every campaign is researched before a cent is spent, measured at every step and reported..."
+    }
+  ],
+  "all_blocks": [
+    {
+      "heading": "Telegram Ads Agencyfor Forex, Crypto and Trading ChannelsBuilt to be seen",
+      "word_count": 31,
+      "total_score": 39,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 20,
+        "self_containment": 17,
+        "structural_readability": 2,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "We don\u2019t buy attention. We buy the right attention. Telegram is our core discipline, so every campaign is researched before a cent is spent, measured at every step and reported..."
+    },
+    {
+      "heading": "This iswhat we do",
+      "word_count": 141,
+      "total_score": 36,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 9,
+        "self_containment": 20,
+        "structural_readability": 5,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "TelegramAdsChannel promotion and targeted audience acquisition built on real channel research.MetaAdsConversion-focused Facebook and Instagram campaigns with structured creative testing.GoogleAdsSearch and traffic acquisition planned around your landing page, offer and intent.CreativeStudioCopy,..."
+    },
+    {
+      "heading": "Pick yourpush",
+      "word_count": 75,
+      "total_score": 27,
+      "grade": "F",
+      "label": "Poor Citability",
+      "breakdown": {
+        "answer_block_quality": 3,
+        "self_containment": 17,
+        "structural_readability": 5,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "3 Telegram campaigns, 40\u201380K target reach each2 Instagram ads1 banner ad on our websitePerformance report over 4 days 1 landing page2 Instagram and Facebook ads90\u2013100K target reachBi-weekly performance report Landing..."
+    },
+    {
+      "heading": "Specialists, not generalists",
+      "word_count": 21,
+      "total_score": 39,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 30,
+        "self_containment": 7,
+        "structural_readability": 2,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Telegram is the core discipline, not a line item bolted onto a social media retainer. Everything else we do supports it."
+    },
+    {
+      "heading": "Facts youcan check",
+      "word_count": 27,
+      "total_score": 38,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 21,
+        "self_containment": 12,
+        "structural_readability": 5,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "We don\u2019t paste invented quotes. Everything here is verifiable: case studies with per-join math, screenshots from the channels, and a public feedback channel you can read yourself."
+    },
+    {
+      "heading": "Questionswe get a lot",
+      "word_count": 171,
+      "total_score": 51,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 22,
+        "self_containment": 19,
+        "structural_readability": 8,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Telegram is our core. We also run Meta (Facebook and Instagram) and Google campaigns, and handle the creative and landing pages they need. No. Results depend on niche, offer, creative,..."
+    },
+    {
+      "heading": "Campaign results, published plainly",
+      "word_count": 39,
+      "total_score": 55,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 30,
+        "self_containment": 17,
+        "structural_readability": 6,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "TELES ADS is a Telegram-first advertising agency founded in August 2024, with representation in India and the UAE and clients worldwide. Owner: @irugy. Manager: @ExpertsAd. New clients:@TeIeAd.Sep\u2013Oct 2026 figures from..."
+    },
+    {
+      "heading": "Let\u2019s growsomething",
+      "word_count": 20,
+      "total_score": 33,
+      "grade": "F",
+      "label": "Poor Citability",
+      "breakdown": {
+        "answer_block_quality": 21,
+        "self_containment": 10,
+        "structural_readability": 2,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "The fastest way to reach us is Telegram. Tell us what you\u2019re growing, who it\u2019s for and your budget range."
+    }
+  ]
+}

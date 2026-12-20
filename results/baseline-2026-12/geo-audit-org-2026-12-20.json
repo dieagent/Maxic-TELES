@@ -1,0 +1,870 @@
+{
+  "schema_version": 1,
+  "url": "https://telesads.org",
+  "timestamp": "2026-12-20T17:02:00.688850+00:00",
+  "run_timestamp": "2026-12-20T17:02:00.688850+00:00",
+  "score": 86,
+  "band": "excellent",
+  "bot_blocks": [],
+  "error": null,
+  "score_version": 5,
+  "score_max": {
+    "google_ai": 20,
+    "robots": 14,
+    "schema": 14,
+    "content": 14,
+    "brand_entity": 12,
+    "meta": 11,
+    "llms": 6,
+    "signals": 6,
+    "ai_discovery": 3
+  },
+  "google_ai": {
+    "checked": true,
+    "points": 18,
+    "max_points": 20,
+    "final_url": "https://telesads.org",
+    "redirect_hops": 0,
+    "checks": [
+      {
+        "id": "G-INDEX",
+        "status": "pass",
+        "points": 5,
+        "max_points": 5,
+        "evidence": "HTTP 200, indexable, Googlebot allowed",
+        "source_url": "https://developers.google.com/search/docs/essentials/technical",
+        "evidence_level": "google-official"
+      },
+      {
+        "id": "G-SNIPPET",
+        "status": "pass",
+        "points": 5,
+        "max_points": 5,
+        "evidence": "No snippet restrictions",
+        "source_url": "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag",
+        "evidence_level": "google-official"
+      },
+      {
+        "id": "G-CANONICAL",
+        "status": "pass",
+        "points": 3,
+        "max_points": 3,
+        "evidence": "One absolute canonical matching the final URL",
+        "source_url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+        "evidence_level": "google-official"
+      },
+      {
+        "id": "G-DATES",
+        "status": "warn",
+        "points": 1,
+        "max_points": 2,
+        "evidence": "No valid publication or update date found",
+        "source_url": "https://developers.google.com/search/docs/appearance/publication-dates",
+        "evidence_level": "heuristic"
+      },
+      {
+        "id": "G-BYLINE",
+        "status": "warn",
+        "points": 1,
+        "max_points": 2,
+        "evidence": "No author found: Google asks 'who created the content'",
+        "source_url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+        "evidence_level": "heuristic"
+      },
+      {
+        "id": "G-LINKS",
+        "status": "pass",
+        "points": 1,
+        "max_points": 1,
+        "evidence": "53 crawlable <a href> links",
+        "source_url": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+        "evidence_level": "google-official"
+      },
+      {
+        "id": "G-VIEWPORT",
+        "status": "pass",
+        "points": 1,
+        "max_points": 1,
+        "evidence": "meta viewport present",
+        "source_url": "https://developers.google.com/search/docs/appearance/page-experience",
+        "evidence_level": "google-official"
+      },
+      {
+        "id": "G-SITEMAP",
+        "status": "pass",
+        "points": 1,
+        "max_points": 1,
+        "evidence": "Sitemap declared: https://telesads.org/sitemap.xml",
+        "source_url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+        "evidence_level": "google-official"
+      },
+      {
+        "id": "G-GENAI-CONTROL",
+        "status": "manual",
+        "points": 0,
+        "max_points": 0,
+        "evidence": "Check Search Console > Settings > Search generative AI control",
+        "source_url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+        "evidence_level": "google-official"
+      }
+    ],
+    "ai_preferences": {
+      "legacy_directives": [],
+      "ai_training": "",
+      "ai_grounding": "",
+      "robots_txt_ai_training": "",
+      "sources": {},
+      "notes": []
+    }
+  },
+  "checks": {
+    "robots_txt": {
+      "score": 14,
+      "max": 14,
+      "passed": true,
+      "details": {
+        "found": true,
+        "bots_allowed": [
+          "GPTBot",
+          "OAI-SearchBot",
+          "ChatGPT-User",
+          "ClaudeBot",
+          "Claude-SearchBot",
+          "Claude-User",
+          "PerplexityBot",
+          "Perplexity-User",
+          "Googlebot",
+          "Google-Extended",
+          "Google-CloudVertexBot",
+          "Bingbot",
+          "Applebot-Extended",
+          "cohere-ai",
+          "DuckAssistBot",
+          "Bytespider",
+          "meta-externalagent",
+          "Meta-ExternalFetcher",
+          "facebookexternalhit",
+          "Amazonbot",
+          "AI2Bot",
+          "AI2Bot-Dolma",
+          "xAI-Bot",
+          "Applebot",
+          "PetalBot",
+          "YouBot",
+          "CCBot"
+        ],
+        "bots_missing": [],
+        "bots_blocked": [],
+        "bots_partial": [],
+        "citation_bots_ok": true,
+        "crawl_delay": null,
+        "citation_bots_explicit": false,
+        "sitemaps": [
+          "https://telesads.org/sitemap.xml"
+        ],
+        "status_code": 200,
+        "ai_training_group": ""
+      }
+    },
+    "llms_txt": {
+      "score": 6,
+      "max": 6,
+      "passed": true,
+      "details": {
+        "found": true,
+        "has_h1": true,
+        "has_description": true,
+        "has_sections": true,
+        "has_links": true,
+        "word_count": 482,
+        "has_full": true,
+        "sections_count": 6,
+        "links_count": 26,
+        "has_blockquote": true,
+        "has_optional_section": true,
+        "companion_files_hint": false,
+        "validation_warnings": [],
+        "blocked_by_cdn": false
+      }
+    },
+    "schema_jsonld": {
+      "score": 12,
+      "max": 14,
+      "passed": true,
+      "details": {
+        "has_website": true,
+        "has_webapp": false,
+        "has_faq": true,
+        "has_visible_faq": false,
+        "found_types": [
+          "Organization",
+          "WebSite",
+          "ProfessionalService",
+          "WebPage",
+          "FAQPage",
+          "Service",
+          "Service",
+          "Service",
+          "Service",
+          "Service",
+          "Service",
+          "Service",
+          "Offer",
+          "Offer",
+          "Offer",
+          "Offer"
+        ]
+      }
+    },
+    "meta_tags": {
+      "score": 11,
+      "max": 11,
+      "passed": true,
+      "details": {
+        "has_title": true,
+        "has_description": true,
+        "has_canonical": true,
+        "has_og_title": true,
+        "has_og_description": true,
+        "has_og_image": true,
+        "og_type": "website",
+        "title_text": "TELES ADS | Telegram Advertising & Growth Agency",
+        "description_text": "Teles Ads is a Telegram-first ad agency running Forex, crypto and trading-channel campaigns in India, the UAE and worldwide, from $359.",
+        "description_length": 135,
+        "title_length": 48,
+        "canonical_url": "https://telesads.org/",
+        "x_robots_noindex": false,
+        "x_robots_tag": "",
+        "has_noai": false,
+        "noai_value": ""
+      }
+    },
+    "content": {
+      "score": 14,
+      "max": 14,
+      "passed": true,
+      "details": {
+        "has_h1": true,
+        "heading_count": 15,
+        "has_numbers": true,
+        "has_links": true,
+        "word_count": 1058,
+        "h1_text": "Telegram Ads Agencyfor Forex, Crypto and Trading ChannelsBuilt to be seen",
+        "numbers_count": 22,
+        "external_links_count": 9,
+        "has_heading_hierarchy": true,
+        "has_lists_or_tables": true,
+        "has_front_loading": true,
+        "images_alt_ok": true
+      }
+    },
+    "signals": {
+      "score": 4,
+      "max": 6,
+      "passed": true,
+      "details": {
+        "has_lang": true,
+        "lang_value": "en",
+        "has_rss": true,
+        "rss_url": "/rss.xml",
+        "has_freshness": false,
+        "freshness_date": "",
+        "freshness_valid": false
+      }
+    },
+    "ai_discovery": {
+      "score": 2,
+      "max": 3,
+      "passed": true,
+      "details": {
+        "has_well_known_ai": true,
+        "has_summary": true,
+        "has_faq": true,
+        "has_service": false,
+        "summary_valid": true,
+        "faq_count": 0,
+        "endpoints_found": 3,
+        "has_webmcp_declaration": false,
+        "webmcp_declared_tool_count": 0,
+        "has_markdown": false
+      }
+    },
+    "brand_entity": {
+      "score": 8,
+      "max": 12,
+      "passed": true,
+      "details": {
+        "brand_name_consistent": true,
+        "names_found": [
+          "Telegram Ads Agencyfor Forex, Crypto and Trading ChannelsBuilt to be seen",
+          "TELES ADS",
+          "TELES ADS",
+          "TELES ADS",
+          "TELES ADS",
+          "TELES ADS"
+        ],
+        "primary_name": "TELES ADS",
+        "schema_desc_matches_meta": true,
+        "kg_pillar_count": 0,
+        "kg_pillar_urls": [],
+        "has_wikipedia": false,
+        "has_wikidata": false,
+        "has_linkedin": false,
+        "has_crunchbase": false,
+        "has_about_link": true,
+        "has_contact_info": true,
+        "has_geo_schema": true,
+        "has_hreflang": false,
+        "hreflang_count": 0,
+        "faq_depth": 7,
+        "has_recent_articles": false
+      }
+    },
+    "google_ai": {
+      "score": 18,
+      "max": 20,
+      "passed": true,
+      "details": {
+        "checked": true,
+        "points": 18,
+        "max_points": 20,
+        "final_url": "https://telesads.org",
+        "redirect_hops": 0,
+        "checks": [
+          {
+            "id": "G-INDEX",
+            "status": "pass",
+            "points": 5,
+            "max_points": 5,
+            "evidence": "HTTP 200, indexable, Googlebot allowed",
+            "source_url": "https://developers.google.com/search/docs/essentials/technical",
+            "evidence_level": "google-official"
+          },
+          {
+            "id": "G-SNIPPET",
+            "status": "pass",
+            "points": 5,
+            "max_points": 5,
+            "evidence": "No snippet restrictions",
+            "source_url": "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag",
+            "evidence_level": "google-official"
+          },
+          {
+            "id": "G-CANONICAL",
+            "status": "pass",
+            "points": 3,
+            "max_points": 3,
+            "evidence": "One absolute canonical matching the final URL",
+            "source_url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+            "evidence_level": "google-official"
+          },
+          {
+            "id": "G-DATES",
+            "status": "warn",
+            "points": 1,
+            "max_points": 2,
+            "evidence": "No valid publication or update date found",
+            "source_url": "https://developers.google.com/search/docs/appearance/publication-dates",
+            "evidence_level": "heuristic"
+          },
+          {
+            "id": "G-BYLINE",
+            "status": "warn",
+            "points": 1,
+            "max_points": 2,
+            "evidence": "No author found: Google asks 'who created the content'",
+            "source_url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+            "evidence_level": "heuristic"
+          },
+          {
+            "id": "G-LINKS",
+            "status": "pass",
+            "points": 1,
+            "max_points": 1,
+            "evidence": "53 crawlable <a href> links",
+            "source_url": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+            "evidence_level": "google-official"
+          },
+          {
+            "id": "G-VIEWPORT",
+            "status": "pass",
+            "points": 1,
+            "max_points": 1,
+            "evidence": "meta viewport present",
+            "source_url": "https://developers.google.com/search/docs/appearance/page-experience",
+            "evidence_level": "google-official"
+          },
+          {
+            "id": "G-SITEMAP",
+            "status": "pass",
+            "points": 1,
+            "max_points": 1,
+            "evidence": "Sitemap declared: https://telesads.org/sitemap.xml",
+            "source_url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+            "evidence_level": "google-official"
+          },
+          {
+            "id": "G-GENAI-CONTROL",
+            "status": "manual",
+            "points": 0,
+            "max_points": 0,
+            "evidence": "Check Search Console > Settings > Search generative AI control",
+            "source_url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+            "evidence_level": "google-official"
+          }
+        ],
+        "ai_preferences": {
+          "legacy_directives": [],
+          "ai_training": "",
+          "ai_grounding": "",
+          "robots_txt_ai_training": "",
+          "sources": {},
+          "notes": []
+        }
+      }
+    }
+  },
+  "score_breakdown": {
+    "robots": 14,
+    "llms": 6,
+    "schema": 12,
+    "meta": 11,
+    "content": 14,
+    "signals": 4,
+    "ai_discovery": 2,
+    "brand_entity": 8,
+    "negative_penalty": -3,
+    "google_ai": 18
+  },
+  "recommendations": [
+    "[G-DATES] No valid publication or update date found \u2014 https://developers.google.com/search/docs/appearance/publication-dates",
+    "[G-BYLINE] No author found: Google asks 'who created the content' \u2014 https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+    "Add sameAs links in Organization schema to Wikipedia, Wikidata, LinkedIn, or Crunchbase for Knowledge Graph disambiguation",
+    "Keyword stuffing detected: 'telegram' at 3.6% density \u2014 diversify vocabulary",
+    "Create /ai/service.json to describe service capabilities for AI",
+    "Add descriptive labels to forms (label, aria-label) to make them usable by AI agents",
+    "Consider adding WebMCP toolname/tooldescription attributes to interactive elements for Chrome AI agent support"
+  ],
+  "recommendations_by_category": {
+    "google_ai": [
+      "[G-DATES] No valid publication or update date found \u2014 https://developers.google.com/search/docs/appearance/publication-dates",
+      "[G-BYLINE] No author found: Google asks 'who created the content' \u2014 https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+    ],
+    "brand_entity": [
+      "Add sameAs links in Organization schema to Wikipedia, Wikidata, LinkedIn, or Crunchbase for Knowledge Graph disambiguation"
+    ],
+    "other": [
+      "Keyword stuffing detected: 'telegram' at 3.6% density \u2014 diversify vocabulary",
+      "Add descriptive labels to forms (label, aria-label) to make them usable by AI agents",
+      "Consider adding WebMCP toolname/tooldescription attributes to interactive elements for Chrome AI agent support"
+    ],
+    "ai_discovery": [
+      "Create /ai/service.json to describe service capabilities for AI"
+    ]
+  },
+  "webmcp": {
+    "readiness_level": "basic",
+    "agent_ready": false,
+    "has_register_tool": false,
+    "has_tool_attributes": false,
+    "tool_count": 0,
+    "has_potential_action": true,
+    "potential_actions": [
+      "SearchAction"
+    ],
+    "has_labeled_forms": false,
+    "labeled_forms_count": 0,
+    "has_openapi": false,
+    "has_webmcp_declaration": false,
+    "declared_tool_count": 0
+  },
+  "negative_signals": {
+    "severity": "medium",
+    "signals_found": 2,
+    "cta_density_high": false,
+    "cta_count": 0,
+    "has_popup_signals": false,
+    "is_thin_content": false,
+    "empty_links_count": 0,
+    "has_empty_links": false,
+    "broken_links_count": null,
+    "has_broken_links": null,
+    "broken_link_samples": [],
+    "links_checked_count": 0,
+    "links_check_truncated": false,
+    "has_keyword_stuffing": true,
+    "has_author_signal": false,
+    "boilerplate_ratio": 0.17,
+    "has_mixed_signals": false
+  },
+  "cdn_check": {
+    "checked": true,
+    "browser_status": 200,
+    "browser_content_length": 141501,
+    "bot_results": [
+      {
+        "bot": "GPTBot",
+        "status": 200,
+        "content_length": 141501,
+        "blocked": false,
+        "challenge_detected": false
+      },
+      {
+        "bot": "OAI-SearchBot",
+        "status": 200,
+        "content_length": 141501,
+        "blocked": false,
+        "challenge_detected": false
+      },
+      {
+        "bot": "PerplexityBot",
+        "status": 200,
+        "content_length": 141501,
+        "blocked": false,
+        "challenge_detected": false
+      },
+      {
+        "bot": "Claude-SearchBot",
+        "status": 200,
+        "content_length": 141501,
+        "blocked": false,
+        "challenge_detected": false
+      },
+      {
+        "bot": "Googlebot",
+        "status": 200,
+        "content_length": 141501,
+        "blocked": false,
+        "challenge_detected": false
+      },
+      {
+        "bot": "Applebot",
+        "status": 200,
+        "content_length": 141501,
+        "blocked": false,
+        "challenge_detected": false
+      }
+    ],
+    "any_blocked": false,
+    "block_pattern": "none",
+    "cdn_detected": "vercel",
+    "cdn_headers": {
+      "x-vercel-id": "pdx1::p427v-1797786119896-ea3700fdf1fc",
+      "server": "Vercel"
+    },
+    "error": ""
+  },
+  "js_rendering": {
+    "checked": true,
+    "raw_word_count": 1050,
+    "raw_heading_count": 15,
+    "has_empty_root": false,
+    "has_noscript_content": false,
+    "framework_detected": "next.js",
+    "js_dependent": false,
+    "details": "1050 words and 15 headings found in raw HTML. Content is accessible without JavaScript."
+  },
+  "multimodal": {
+    "checked": true,
+    "total_images": 6,
+    "images_with_alt": 6,
+    "alt_coverage": 1.0,
+    "caption_count": 0,
+    "has_video": false,
+    "video_count": 0,
+    "has_video_schema": false,
+    "has_video_captions": false,
+    "has_audio": false,
+    "has_audio_schema": false,
+    "has_transcript": false,
+    "readiness_level": "good"
+  },
+  "trust_stack": {
+    "checked": true,
+    "technical": {
+      "name": "technical",
+      "label": "Technical Trust",
+      "score": 3,
+      "max_score": 5,
+      "signals_found": [
+        "HTTPS",
+        "HSTS"
+      ],
+      "signals_missing": [
+        "Content-Security-Policy header missing",
+        "X-Frame-Options header missing"
+      ],
+      "details": {}
+    },
+    "identity": {
+      "name": "identity",
+      "label": "Identity Trust",
+      "score": 4,
+      "max_score": 5,
+      "signals_found": [
+        "Brand name consistent",
+        "About page",
+        "Contact info",
+        "Organization schema"
+      ],
+      "signals_missing": [
+        "No author attribution found"
+      ],
+      "details": {}
+    },
+    "social": {
+      "name": "social",
+      "label": "Social Trust",
+      "score": 2,
+      "max_score": 5,
+      "signals_found": [
+        "sameAs links (3)",
+        "Multiple sameAs (3+)"
+      ],
+      "signals_missing": [
+        "No Knowledge Graph pillar links",
+        "No reviews or testimonials found",
+        "No social media profile links"
+      ],
+      "details": {}
+    },
+    "academic": {
+      "name": "academic",
+      "label": "Academic Trust",
+      "score": 2,
+      "max_score": 5,
+      "signals_found": [
+        "Numbers cited (22)",
+        "External sources (9 non-social links)"
+      ],
+      "signals_missing": [
+        "No links to authoritative sources (DOI, PubMed, Scholar)",
+        "No References/Sources section",
+        "No original research data patterns"
+      ],
+      "details": {
+        "authoritative_domains": [],
+        "statistics_count": 1,
+        "numbers_count": 22
+      }
+    },
+    "consistency": {
+      "name": "consistency",
+      "label": "Consistency Trust",
+      "score": 4,
+      "max_score": 5,
+      "signals_found": [
+        "Brand name consistent across title/H1/schema",
+        "No mixed signals",
+        "Schema description matches meta"
+      ],
+      "signals_missing": [
+        "No dateModified in schema"
+      ],
+      "details": {}
+    },
+    "composite_score": 15,
+    "grade": "C",
+    "trust_level": "medium"
+  },
+  "prompt_injection": {
+    "checked": true,
+    "hidden_text_found": false,
+    "hidden_text_count": 0,
+    "hidden_text_samples": [],
+    "invisible_unicode_found": false,
+    "invisible_unicode_count": 0,
+    "llm_instruction_found": false,
+    "llm_instruction_count": 0,
+    "llm_instruction_samples": [],
+    "html_comment_injection_found": false,
+    "html_comment_injection_count": 0,
+    "html_comment_samples": [],
+    "monochrome_text_found": false,
+    "monochrome_text_count": 0,
+    "microfont_found": false,
+    "microfont_count": 0,
+    "data_attr_injection_found": false,
+    "data_attr_injection_count": 0,
+    "data_attr_samples": [],
+    "aria_hidden_injection_found": false,
+    "aria_hidden_injection_count": 0,
+    "aria_hidden_samples": [],
+    "ugc_surface_found": false,
+    "ugc_surface_samples": [],
+    "ugc_injection_risk": false,
+    "patterns_found": 0,
+    "severity": "clean",
+    "risk_level": "none"
+  },
+  "rag_chunk": {
+    "checked": true,
+    "total_sections": 11,
+    "sections_in_range": 0,
+    "avg_section_words": 19.4,
+    "has_definition_opening": false,
+    "heading_as_boundary_ratio": 1.36,
+    "anchor_sentences": 35,
+    "chunk_readiness_score": 45
+  },
+  "embedding_proximity": {
+    "checked": true,
+    "skipped_reason": "sentence-transformers not installed (pip install geo-optimizer-skill[embedding])",
+    "model_name": "",
+    "query_scores": [],
+    "avg_similarity": 0.0,
+    "top_similarity": 0.0,
+    "retrievable_chunks": 0,
+    "total_chunks": 0
+  },
+  "content_decay": {
+    "checked": true,
+    "signals": [
+      {
+        "decay_type": "temporal",
+        "text": "sing agency founded in August 2024, with representation in India",
+        "estimated_stale_days": 1095,
+        "suggestion": "Use relative time or add dateModified schema for freshness signals"
+      },
+      {
+        "decay_type": "temporal",
+        "text": "ew clients: @TeIeAd . Sep\u2013Oct 2026 figures from client channel s",
+        "estimated_stale_days": 365,
+        "suggestion": "Use relative time or add dateModified schema for freshness signals"
+      },
+      {
+        "decay_type": "temporal",
+        "text": "pliant with platform rules. \u00a9 2026 TELES ADS Close \u2715 Let\u2019s grow",
+        "estimated_stale_days": 365,
+        "suggestion": "Use relative time or add dateModified schema for freshness signals"
+      },
+      {
+        "decay_type": "statistical",
+        "text": "ies \u2014 the math is in the open 100% of campaigns ship before/after s",
+        "estimated_stale_days": 540,
+        "suggestion": "Add source attribution with date; consider 'as of [date]' pattern"
+      },
+      {
+        "decay_type": "price",
+        "text": "k your push Starter $ 359 / 3 days 3 Telegram",
+        "estimated_stale_days": 180,
+        "suggestion": "Add 'pricing as of [date]' or link to live pricing page"
+      },
+      {
+        "decay_type": "price",
+        "text": "Get Starter Growth $ 1,159 / 2 weeks 1 landing",
+        "estimated_stale_days": 180,
+        "suggestion": "Add 'pricing as of [date]' or link to live pricing page"
+      },
+      {
+        "decay_type": "price",
+        "text": "port Get Growth Pro $ 1,399 / 3 weeks Landing p",
+        "estimated_stale_days": 180,
+        "suggestion": "Add 'pricing as of [date]' or link to live pricing page"
+      },
+      {
+        "decay_type": "price",
+        "text": "eport Get Pro Elite $ 1,869 / month 6 mixed ads across",
+        "estimated_stale_days": 180,
+        "suggestion": "Add 'pricing as of [date]' or link to live pricing page"
+      },
+      {
+        "decay_type": "price",
+        "text": "paign after another $0.72\u2013$1.00 published cos",
+        "estimated_stale_days": 180,
+        "suggestion": "Add 'pricing as of [date]' or link to live pricing page"
+      },
+      {
+        "decay_type": "price",
+        "text": "after another $0.72\u2013$1.00 published cost per",
+        "estimated_stale_days": 180,
+        "suggestion": "Add 'pricing as of [date]' or link to live pricing page"
+      }
+    ],
+    "earliest_decay_days": 180,
+    "decay_risk": "high",
+    "evergreen_score": 53
+  },
+  "platform_citation": {
+    "checked": true,
+    "platforms": [
+      {
+        "platform": "chatgpt",
+        "score": 73,
+        "strengths": [
+          "GPTBot allowed in robots.txt",
+          "llms.txt present",
+          "FAQ schema present",
+          "Well-structured content",
+          "Organization schema present"
+        ],
+        "recommendations": []
+      },
+      {
+        "platform": "perplexity",
+        "score": 60,
+        "strengths": [
+          "PerplexityBot allowed",
+          "llms.txt with links",
+          "Substantial content depth",
+          "External links for source diversity",
+          "RSS feed available"
+        ],
+        "recommendations": [
+          "Add dateModified schema or freshness indicators"
+        ]
+      },
+      {
+        "platform": "google_ai",
+        "score": 89,
+        "strengths": [
+          "Googlebot allowed (feeds Search and AI Overviews)",
+          "Rich schema (3 types)",
+          "Complete meta tags",
+          "Open Graph tags present",
+          "Quality content structure",
+          "Content available without JS (SSR-safe)",
+          "Descriptive image alt text",
+          "sameAs links for authority signals"
+        ],
+        "recommendations": [
+          "Add dateModified / lastmod freshness signals"
+        ]
+      }
+    ]
+  },
+  "context_window": {
+    "checked": true,
+    "total_words": 1050,
+    "total_tokens_estimate": 1365,
+    "front_loaded_ratio": 0.27,
+    "key_info_tokens": 643,
+    "filler_ratio": 0.01,
+    "optimal_for": [
+      "perplexity",
+      "chatgpt",
+      "claude"
+    ],
+    "truncation_risk": "low",
+    "context_efficiency_score": 70
+  },
+  "instruction_readiness": {
+    "checked": true,
+    "labeled_buttons": 17,
+    "unlabeled_buttons": 0,
+    "action_clarity_score": 100,
+    "total_inputs": 0,
+    "labeled_inputs": 0,
+    "typed_inputs": 0,
+    "form_readability_score": 100,
+    "nav_links": 53,
+    "stateful_urls": true,
+    "has_aria_live": true,
+    "has_error_roles": false,
+    "readiness_score": 90,
+    "readiness_level": "advanced"
+  },
+  "http_status": 200,
+  "page_size": 141501,
+  "audit_duration_ms": 2861
+}

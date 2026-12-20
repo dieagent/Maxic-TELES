@@ -1,0 +1,76 @@
+### https://telesads.org (home 200)
+  /robots.txt: 200 (755b)
+  /sitemap.xml: 200 (4837b)
+  /llms.txt: 200 (4419b)
+  /llms-full.txt: 200 (58909b)
+  /.well-known/ai.txt: 200 (512b)
+  headers: {"age": "27586", "cache-control": "public, max-age=0, must-revalidate", "server": "Vercel", "strict-transport-security": "max-age=63072000", "x-vercel-cache": "HIT"}
+### https://telesads.com (home 200)
+  /robots.txt: 200 (93b)
+  /sitemap.xml: 200 (3960b)
+  /llms.txt: 404 (50906b)
+  /llms-full.txt: 404 (50906b)
+  /.well-known/ai.txt: 404 (50906b)
+  headers: {"age": "1565363", "cache-control": "public, max-age=0, must-revalidate", "server": "Vercel", "strict-transport-security": "max-age=63072000", "x-vercel-cache": "HIT"}
+riority></url>\n  <url><loc>https://telesads.org/services/</loc><lastmod>2026-12-02</las"
+  },
+  "/llms.txt": {
+   "status": 200,
+   "bytes": 4419,
+   "head": "# TELES ADS\n\n> TELES ADS is a Telegram-first advertising and digital growth agency, founded in August 2024, with representation in India and the UAE and clients worldwide. It runs Telegram Ads and channel promotion, Meta, Instagram and Google campaigns, ad creative and landing pages, Telegram bots a"
+  },
+  "/llms-full.txt": {
+   "status": 200,
+   "bytes": 58909,
+   "head": "# TELES ADS\n\n> TELES ADS is a Telegram-first advertising and digital growth agency, founded in August 2024, with representation in India and the UAE and clients worldwide. It runs Telegram Ads and channel promotion, Meta, Instagram and Google campaigns, ad creative and landing pages, Telegram bots a"
+  },
+  "/.well-known/ai.txt": {
+   "status": 200,
+   "bytes": 512,
+   "head": "# ai.txt \u2014 AI crawler permissions & site info for telesads.org\n# Syntax per site: https://site.spawning.ai/spawning-zh-subprotocols\n\nInfo-contact: work@telesads.com\nInfo-urls: https://telesads.org/llms.txt\n\nPermission-Allow: GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-User, Claude-SearchB"
+  },
+  "home_headers": {
+   "age": "27586",
+   "cache-control": "public, max-age=0, must-revalidate",
+   "server": "Vercel",
+   "strict-transport-security": "max-age=63072000",
+   "x-vercel-cache": "HIT"
+  },
+  "home_status": 200
+ },
+ "https://telesads.com": {
+  "/robots.txt": {
+   "status": 200,
+   "bytes": 93,
+   "head": "User-Agent: *\nAllow: /\n\nHost: https://telesads.com\nSitemap: https://telesads.com/sitemap.xml\n"
+  },
+  "/sitemap.xml": {
+   "status": 200,
+   "bytes": 3960,
+   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n<url>\n<loc>https://telesads.com</loc>\n<lastmod>2026-10-31T01:50:45.505Z</lastmod>\n<changefreq>weekly</changefreq>\n<priority>1</priority>\n</url>\n<url>\n<loc>https://telesads.com/services</loc>\n<lastmod>"
+  },
+  "/llms.txt": {
+   "status": 404,
+   "bytes": 50906,
+   "head": ""
+  },
+  "/llms-full.txt": {
+   "status": 404,
+   "bytes": 50906,
+   "head": ""
+  },
+  "/.well-known/ai.txt": {
+   "status": 404,
+   "bytes": 50906,
+   "head": ""
+  },
+  "home_headers": {
+   "age": "1565363",
+   "cache-control": "public, max-age=0, must-revalidate",
+   "server": "Vercel",
+   "strict-transport-security": "max-age=63072000",
+   "x-vercel-cache": "HIT"
+  },
+  "home_status": 200
+ }
+}

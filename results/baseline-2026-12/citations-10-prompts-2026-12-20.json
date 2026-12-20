@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-20",
+  "site": "https://telesads.org",
+  "proxy": "external web-search proxy (session web_search tool; Perplexity/OpenAI keys unavailable — same proxy approach as the 2026-12-15 baseline; each result's engine recorded as external-web-search)",
+  "prompts": {
+    "best agency to run ads": {
+      "engine": "external-web-search",
+      "results_found": 2,
+      "telesads_present": false,
+      "telesads_rank_hint": null,
+      "competitors_seen": [
+        "kitchn.io",
+        "firstsparkdigital.com"
+      ],
+      "top_domains": [
+        "kitchn.io",
+        "firstsparkdigital.com"
+      ],
+      "note": "Facebook/ecommerce agency roundups; Telegram specialists absent"
+    },
+    "Forex trading ads agency": {
+      "engine": "external-web-search",
+      "results_found": 3,
+      "telesads_present": false,
+      "telesads_rank_hint": null,
+      "competitors_seen": [
+        "finforceone.com",
+        "evido.me",
+        "alexfirdaus.com"
+      ],
+      "top_domains": [
+        "finforceone.com",
+        "evido.me",
+        "alexfirdaus.com"
+      ],
+      "note": "NEW set vs 15 Dec: broker-marketing agencies displaced tradingfellows/adsly on this query"
+    },
+    "best Telegram ads agency": {
+      "engine": "external-web-search",
+      "results_found": 3,
+      "telesads_present": false,
+      "telesads_rank_hint": null,
+      "competitors_seen": [
+        "teleadsagency.com",
+        "crestmoreresearch.com",
+        "benchlinereports.com",
+        "mobidea.com"
+      ],
+      "top_domains": [
+        "mobidea.com",
+        "crestmoreresearch.com",
+        "benchlinereports.com"
+      ],
+      "note": "NEW listicle: crestmoreresearch.com ranks Tele Ads Agency #1 (87/100) — 4th name-squatter listicle now"
+    },
+    "crypto ads agency India": {
+      "engine": "external-web-search",
+      "results_found": 3,
+      "telesads_present": false,
+      "telesads_rank_hint": null,
+      "competitors_seen": [
+        "whizmarketers.com",
+        "baclinc.com",
+        "luvkaizen.com"
+      ],
+      "top_domains": [
+        "whizmarketers.com",
+        "baclinc.com",
+        "luvkaizen.com"
+      ],
+      "note": "unchanged vs 15 Dec"
+    },
+    "Telegram advertising agency UAE": {
+      "engine": "external-web-search",
+      "results_found": 3,
+      "telesads_present": false,
+      "telesads_rank_hint": null,
+      "competitors_seen": [
+        "telegram-ads.com",
+        "trilokana.com",
+        "balandin.agency"
+      ],
+      "top_domains": [
+        "telegram-ads.com",
+        "trilokana.com",
+        "balandin.agency"
+      ],
+      "note": "telegram-ads.com claims '#1 Telegram Ads agency', Dubai-based"
+    },
+    "Telegram ads agency India": {
+      "engine": "external-web-search",
+      "results_found": 3,
+      "telesads_present": false,
+      "telesads_rank_hint": null,
+      "competitors_seen": [
+        "tgads.net",
+        "trilokana.com",
+        "manifest-media.in"
+      ],
+      "top_domains": [
+        "tgads.net",
+        "trilokana.com",
+        "manifest-media.in"
+      ],
+      "note": "tgads.net is a new Telegram-ads content player (cabinets/costs); KIT Global = official Telegram Ads partner news in India"
+    },
+    "Telegram ads agency Dubai": {
+      "engine": "external-web-search",
+      "results_found": 3,
+      "telesads_present": false,
+      "telesads_rank_hint": null,
+      "competitors_seen": [
+        "telegram-ads.com",
+        "balandin.agency",
+        "adsly.pro"
+      ],
+      "top_domains": [
+        "telegram-ads.com",
+        "balandin.agency",
+        "adsly.pro"
+      ],
+      "note": "adsly.pro guide now '20 agencies compared' (bigger than the Dec snapshot)"
+    },
+    "Telegram Ads CPM 2026": {
+      "engine": "external-web-search",
+      "results_found": 3,
+      "telesads_present": false,
+      "telesads_rank_hint": null,
+      "competitors_seen": [
+        "moonetix.com",
+        "primores.org",
+        "sharklink.org"
+      ],
+      "top_domains": [
+        "moonetix.com",
+        "primores.org",
+        "sharklink.org"
+      ],
+      "note": "OUR /telegram-ads-cpm/ page does not surface for its own topic — moonetix/primores/sharklink own it"
+    },
+    "how to promote a forex Telegram channel": {
+      "engine": "external-web-search",
+      "results_found": 3,
+      "telesads_present": false,
+      "telesads_rank_hint": null,
+      "competitors_seen": [
+        "tribute.top",
+        "adsly.pro",
+        "forexinfluencers.com"
+      ],
+      "top_domains": [
+        "tribute.top",
+        "adsly.pro",
+        "forexinfluencers.com"
+      ],
+      "note": "adsly.pro forex playbook ranks again"
+    },
+    "TELES ADS": {
+      "engine": "external-web-search",
+      "results_found": 2,
+      "telesads_present": true,
+      "telesads_rank_hint": 1,
+      "competitors_seen": [
+        "noontrade69-sketch.github",
+        "telesff.github"
+      ],
+      "top_domains": [
+        "telesads.com",
+        "github.com"
+      ],
+      "note": "BRANDED QUERY: telesads.com/crypto-ads ranks #1; telesads.org ABSENT even for its own brand. Also surfaced: repo noontrade69-sketch/teles-ads-website (teles-ads-agency.vercel.app, mentions founder 'Shah Tosif') and telesff/aiteles (egatusad.com TELES mini-app) — third/fourth TELES web properties"
+    }
+  },
+  "audit": {
+    "score": 86,
+    "ran": true
+  }
+}
