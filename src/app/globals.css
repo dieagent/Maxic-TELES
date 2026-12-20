@@ -890,3 +890,16 @@ ol.sp-list li::before { content: counter(li); width: 1.6rem; height: 1.6rem; lef
 .hero-offer-dot { color: var(--orange); font-weight: 800; }
 .hero-offer:hover .hero-offer-dot { color: var(--ink); }
 @media (prefers-reduced-motion: reduce) { .hero-offer, .hero-offer:hover { transform: none; transition: none; } }
+
+/* Prompt 2 QW5: one real number per case study */
+.cs-headline { display: inline-block; margin: 0.8rem 0 0; padding: 0.35rem 1rem; border: 2px solid var(--ink); border-radius: 999px; background: var(--orange); color: var(--ink); font-weight: 800; font-size: 0.95rem; }
+.project-headline { display: block; margin-top: 0.35rem; font-size: 0.85rem; font-weight: 700; color: var(--orange); }
+
+/* Prompt 2 QW4: live-bots showcase */
+.bots-grid { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.25rem; }
+.bot-card { border: 2px solid var(--ink); border-radius: 1.25rem; background: var(--card); padding: 1.5rem 1.25rem; display: flex; flex-direction: column; align-items: flex-start; gap: 0.6rem; }
+.bot-avatar { width: 6rem; height: 6rem; border-radius: 1.5rem; object-fit: cover; border: 2px solid var(--ink); }
+.bot-avatar--ph { background: var(--cream); }
+.bot-name { margin: 0; font-size: 1.15rem; }
+.bot-desc { margin: 0; font-size: 0.9rem; opacity: 0.85; flex: 1; }
+.bot-demo { font-weight: 700; color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--orange); }

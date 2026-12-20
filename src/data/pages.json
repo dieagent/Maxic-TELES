@@ -334,6 +334,48 @@
    {
     "type": "p",
     "text": "You own the bot. We deliver the code, the hosting arrangement and the documentation needed for someone else to maintain it. Nothing is locked to us."
+   },
+   {
+    "type": "h2",
+    "id": "bots-we-run",
+    "n": 4,
+    "text": "Bots we run"
+   },
+   {
+    "type": "p",
+    "text": "Four live bots our team built and operates right now \u2014 every one is a real, open Telegram bot you can try this minute. Client work shown with the bots' own public profiles."
+   },
+   {
+    "type": "bots",
+    "items": [
+     {
+      "name": "GGSh\u00f8t",
+      "handle": "GGShot_Bot",
+      "desc": "Indicator signals, subscription management and automated trading for the GGShot platform.",
+      "img": "/bots/ggshot.jpg",
+      "demo": "GGShot_Bot"
+     },
+     {
+      "name": "Trading Mentor",
+      "handle": "tradingmentorsIgnaIs_bot",
+      "desc": "Onboarding bot for a trading-education team: materials, strategies and VIP club access.",
+      "img": "/bots/tradingmentor.jpg",
+      "demo": "tradingmentorsIgnaIs_bot"
+     },
+     {
+      "name": "AI GPT5 Trading",
+      "handle": "AIGPT5Trading_bot",
+      "desc": "Installer and free-test bot for the Trader Ben team's trading robot.",
+      "demo": "AIGPT5Trading_bot"
+     },
+     {
+      "name": "Teles Agent",
+      "handle": "TelesAgentBot",
+      "desc": "Our own assistant: package info, briefs and the free 24-hour channel audit.",
+      "img": "/bots/teles-agent.jpg",
+      "demo": "TelesAgentBot"
+     }
+    ]
    }
   ],
   "faqs": [

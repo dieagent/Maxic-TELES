@@ -6,6 +6,7 @@ export type Block =
   | { type: "h2"; id: string; n: number; text: string }
   | { type: "h3"; text: string }
   | { type: "p"; text: string }
+  | { type: "bots"; items: { name: string; handle: string; desc: string; img?: string; demo: string }[] }
   | { type: "label"; text: string }
   | { type: "pills" | "list"; ordered: boolean; items: string[] }
   | { type: "quote"; text: string };
@@ -31,6 +32,20 @@ function BodyBlock({ b }: { b: Block }) {
       return b.ordered ? <ol className="sp-list">{items}</ol> : <ul className="sp-list">{items}</ul>;
     }
     case "quote": return <blockquote className="sp-quote"><p>{b.text}</p></blockquote>;
+    case "bots": return (
+      <ul className="bots-grid">
+        {b.items.map((bot) => (
+          <li key={bot.handle} className="bot-card">
+            {bot.img
+              ? <img className="bot-avatar" src={bot.img} alt={`${bot.name} Telegram profile photo`} width={96} height={96} loading="lazy" decoding="async" />
+              : <svg className="bot-avatar bot-avatar--ph" viewBox="0 0 96 96" aria-label={`${bot.name} bot (profile photo coming soon)`} role="img"><rect x="8" y="8" width="80" height="80" rx="20" fill="var(--card)" stroke="var(--ink)" strokeWidth="4" /><circle cx="36" cy="42" r="6" fill="var(--ink)" /><circle cx="60" cy="42" r="6" fill="var(--ink)" /><path d="M34 62 Q48 72 62 62" fill="none" stroke="var(--ink)" strokeWidth="4" strokeLinecap="round" /><path d="M40 20 h16 M48 20 v10" stroke="var(--orange)" strokeWidth="5" strokeLinecap="round" /></svg>}
+            <h3 className="bot-name">{bot.name}</h3>
+            <p className="bot-desc">{bot.desc}</p>
+            <a className="bot-demo" href={`https://t.me/${bot.demo}`} target="_blank" rel="noopener">Open @{bot.demo} ↗</a>
+          </li>
+        ))}
+      </ul>
+    );
   }
 }
 
