@@ -1,4 +1,5 @@
 import React from "react";
+import { lastChanged, formatDate } from "@/lib/seo";
 import dims from "@/data/imageDims.json";
 const D = (f: string) => (dims as unknown as Record<string, [number, number]>)[f] ?? [900, 1200];
 import site from "@/data/site.json";
@@ -19,7 +20,7 @@ export default function CaseStudy({ data }: { data: Case }) {
       </section>
 
       <section className="cs-info">
-        <div className="cs-side"><p className="kicker">{data.category}</p><p className="cs-when">{data.when}</p></div>
+        <div className="cs-side"><p className="kicker">{data.category}</p><p className="cs-when">{data.when}</p><p className="cs-when">Updated {formatDate(lastChanged(`/work-${data.slug}/`))}</p></div>
         <div className="cs-body">
           <h2 className="cs-h">The context</h2><p className="cs-p">{data.context}</p>
           <h2 className="cs-h">What we did</h2><p className="cs-p">{data.solution}</p>

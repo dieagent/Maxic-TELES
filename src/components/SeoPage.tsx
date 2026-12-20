@@ -1,5 +1,6 @@
 import React from "react";
 import { Swirl, Faq, Related, Cta, Cases, PlansInner, type RelatedLink } from "./ui";
+import { lastChanged, formatDate } from "@/lib/seo";
 
 export type Block =
   | { type: "h2"; id: string; n: number; text: string }
@@ -48,6 +49,7 @@ export default function SeoPage({ page }: { page: ContentPage }) {
         </nav>
         {page.kicker && !post && <span className="pill pill--ink sp-kicker">{page.kicker}</span>}
         {page.metaLine && <p className="sp-meta">{page.metaLine}</p>}
+        {post && <p className="sp-meta">Updated {formatDate(lastChanged(`/blog/${page.slug}/`))}</p>}
         <h1 className="sp-title">{page.h1}</h1>
         <p className="sp-intro">{page.intro}</p>
         {page.stats.length > 0 && (

@@ -169,6 +169,13 @@ export default function HomeBody() {
       </div>
       <Plans variant="features" />
       <p className="plans-note">Reach figures are campaign targets, not guarantees. Member growth depends on your niche, offer, creative and budget.</p>
+      <p className="plans-note" style={{ marginTop: "1.2rem" }}>
+        Planning deeper:{" "}
+        <a href="/telegram-ads-cpm">Telegram Ads CPM in 2026</a> ·{" "}
+        <a href="/telegram-advertising-agency-india">Telegram advertising in India</a> ·{" "}
+        <a href="/telegram-advertising-agency-uae">Telegram advertising in the UAE</a> ·{" "}
+        <a href="/best-telegram-ads-agencies">agencies compared honestly</a>
+      </p>
     </section>
 
     

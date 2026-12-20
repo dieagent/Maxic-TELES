@@ -41,6 +41,14 @@ export default function Footer() {
         <a className="f-link" href="/quotex-ads">Quotex Ads</a>
         <a className="f-link" href="/pocket-option-ads">Pocket Option Ads</a>
       </div>
+      <div className="footer-x">
+        <p className="f-dim">Guides</p>
+        <a className="f-link" href="/telegram-ads-cpm">Telegram Ads CPM in 2026</a>
+        <a className="f-link" href="/telegram-advertising-agency-india">Telegram advertising in India</a>
+        <a className="f-link" href="/telegram-advertising-agency-uae">Telegram advertising in the UAE</a>
+        <a className="f-link" href="/telegram-ads-cost">What Telegram advertising costs</a>
+        <a className="f-link" href="/best-telegram-ads-agencies">Telegram ads agencies compared</a>
+      </div>
       <div className="footer-c">
         <a className="f-link" href="https://t.me/TeIeAd" target="_blank" rel="noopener">Telegram ↗</a>
         <a className="f-link" href="https://t.me/TelesAds" target="_blank" rel="noopener">Channel ↗</a>

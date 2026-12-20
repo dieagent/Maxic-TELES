@@ -45,3 +45,6 @@ for p in "" about/ work/ case-studies/ telegram-ads-cpm/ best-telegram-ads-agenc
   [ "$code" != "200" ] && fail=1
 done
 if [ "$fail" = "0" ]; then echo "OK — production healthy"; else echo "SMOKE TEST FAILED — roll back in the Vercel dashboard (previous deployment)"; exit 1; fi
+
+echo "==> 6/6 IndexNow ping (changed URLs in the deployed commit)"
+node scripts/indexnow.mjs --changed-in-last-commit || echo "IndexNow ping failed (non-fatal)"

@@ -1,9 +1,22 @@
 import type { Metadata } from "next";
 import site from "@/data/site.json";
+import dates from "@/data/dates.json";
 
 export const DOMAIN = "https://telesads.org";
 export const ORG_ID = `${DOMAIN}/#organization`;
-const UPDATED = "2026-12-01";
+
+/* Real last-changed date per URL (generated from git history by scripts/sitemap-dates.mjs). */
+export function lastChanged(path: string): string {
+  const key = path.endsWith("/") ? path : path + "/";
+  return (dates as Record<string, string>)[key] ?? "2026-12-20";
+}
+
+/* "2026-12-15" -> "15 December 2026" for visible "Updated" lines. */
+export function formatDate(iso: string): string {
+  const [y, m, d] = iso.split("-").map(Number);
+  const months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  return `${d} ${months[m - 1]} ${y}`;
+}
 
 export type Json = Record<string, unknown>;
 
@@ -89,7 +102,7 @@ export function service(path: string, name: string, serviceType: string, descrip
 export function article(path: string, headline: string, description: string, image: string, published: string, type = "Article", extra: Json = {}): Json {
   return {
     "@type": type, "@id": `${DOMAIN}${path}#article`, headline, description, url: DOMAIN + path, image: DOMAIN + image,
-    datePublished: published, dateModified: UPDATED, author: { "@id": ORG_ID }, publisher: { "@id": ORG_ID }, inLanguage: "en", mainEntityOfPage: DOMAIN + path, ...extra,
+    datePublished: published, dateModified: lastChanged(path), author: { "@id": ORG_ID }, publisher: { "@id": ORG_ID }, inLanguage: "en", mainEntityOfPage: DOMAIN + path, ...extra,
   };
 }
 
