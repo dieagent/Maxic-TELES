@@ -1,0 +1,168 @@
+{
+ "date": "2026-12-20",
+ "rule": "301 one hop; same-slug to trailing-slash .org URL; catch-all -> https://telesads.org/ (nearest-topic fallbacks are same-slug today, so home only for unmatched paths)",
+ "apply_via": "vercel.json redirects in dieagent/telesads-website (file prepared: vercel.redirects.json) \u2014 deploy blocked, see report",
+ "rows": [
+  {
+   "from": "https://telesads.com/",
+   "to": "https://telesads.org/",
+   "match": "home",
+   "com_status_now": 200,
+   "org_target_status": 200
+  },
+  {
+   "from": "https://telesads.com/about",
+   "to": "https://telesads.org/about/",
+   "match": "same slug",
+   "com_status_now": 200,
+   "org_target_status": 200
+  },
+  {
+   "from": "https://telesads.com/agent",
+   "to": "https://telesads.org/agent/",
+   "match": "same slug",
+   "com_status_now": 200,
+   "org_target_status": 200
+  },
+  {
+   "from": "https://telesads.com/binary-trading-ads",
+   "to": "https://telesads.org/binary-trading-ads/",
+   "match": "same slug",
+   "com_status_now": 200,
+   "org_target_status": 200
+  },
+  {
+   "from": "https://telesads.com/blog",
+   "to": "https://telesads.org/blog/",
+   "match": "same slug",
+   "com_status_now": 200,
+   "org_target_status": 200
+  },
+  {
+   "from": "https://telesads.com/blog/advertising-trading-channels-without-breaking-compliance",
+   "to": "https://telesads.org/blog/advertising-trading-channels-without-breaking-compliance/",
+   "match": "same slug",
+   "com_status_now": 200,
+   "org_target_status": 200
+  },
+  {
+   "from": "https://telesads.com/blog/how-to-vet-a-telegram-channel-before-buying-a-placement",
+   "to": "https://telesads.org/blog/how-to-vet-a-telegram-channel-before-buying-a-placement/",
+   "match": "same slug",
+   "com_status_now": 200,
+   "org_target_status": 200
+  },
+  {
+   "from": "https://telesads.com/blog/telegram-ads-vs-channel-placements",
+   "to": "https://telesads.org/blog/telegram-ads-vs-channel-placements/",
+   "match": "same slug",
+   "com_status_now": 200,
+   "org_target_status": 200
+  },
+  {
+   "from": "https://telesads.com/blog/why-your-telegram-channel-loses-members-after-a-campaign",
+   "to": "https://telesads.org/blog/why-your-telegram-channel-loses-members-after-a-campaign/",
+   "match": "same slug",
+   "com_status_now": 200,
+   "org_target_status": 200
+  },
+  {
+   "from": "https://telesads.com/contact",
+   "to": "https://telesads.org/contact/",
+   "match": "same slug",
+   "com_status_now": 200,
+   "org_target_status": 200
+  },
+  {
+   "from": "https://telesads.com/crypto-ads",
+   "to": "https://telesads.org/crypto-ads/",
+   "match": "same slug",
+   "com_status_now": 200,
+   "org_target_status": 200
+  },
+  {
+   "from": "https://telesads.com/forex-ads",
+   "to": "https://telesads.org/forex-ads/",
+   "match": "same slug",
+   "com_status_now": 200,
+   "org_target_status": 200
+  },
+  {
+   "from": "https://telesads.com/how-to-advertise-on-telegram",
+   "to": "https://telesads.org/how-to-advertise-on-telegram/",
+   "match": "same slug",
+   "com_status_now": 200,
+   "org_target_status": 200
+  },
+  {
+   "from": "https://telesads.com/pocket-option-ads",
+   "to": "https://telesads.org/pocket-option-ads/",
+   "match": "same slug",
+   "com_status_now": 200,
+   "org_target_status": 200
+  },
+  {
+   "from": "https://telesads.com/quotex-ads",
+   "to": "https://telesads.org/quotex-ads/",
+   "match": "same slug",
+   "com_status_now": 200,
+   "org_target_status": 200
+  },
+  {
+   "from": "https://telesads.com/sectors",
+   "to": "https://telesads.org/sectors/",
+   "match": "same slug",
+   "com_status_now": 200,
+   "org_target_status": 200
+  },
+  {
+   "from": "https://telesads.com/services",
+   "to": "https://telesads.org/services/",
+   "match": "same slug",
+   "com_status_now": 200,
+   "org_target_status": 200
+  },
+  {
+   "from": "https://telesads.com/telegram-ads-cost",
+   "to": "https://telesads.org/telegram-ads-cost/",
+   "match": "same slug",
+   "com_status_now": 200,
+   "org_target_status": 200
+  },
+  {
+   "from": "https://telesads.com/telegram-advertising",
+   "to": "https://telesads.org/telegram-advertising/",
+   "match": "same slug",
+   "com_status_now": 200,
+   "org_target_status": 200
+  },
+  {
+   "from": "https://telesads.com/telegram-bot-development",
+   "to": "https://telesads.org/telegram-bot-development/",
+   "match": "same slug",
+   "com_status_now": 200,
+   "org_target_status": 200
+  },
+  {
+   "from": "https://telesads.com/telegram-channel-promotion",
+   "to": "https://telesads.org/telegram-channel-promotion/",
+   "match": "same slug",
+   "com_status_now": 200,
+   "org_target_status": 200
+  },
+  {
+   "from": "https://telesads.com/trading-ads",
+   "to": "https://telesads.org/trading-ads/",
+   "match": "same slug",
+   "com_status_now": 200,
+   "org_target_status": 200
+  },
+  {
+   "from": "https://telesads.com/work",
+   "to": "https://telesads.org/work/",
+   "match": "same slug",
+   "com_status_now": 200,
+   "org_target_status": 200
+  }
+ ]
+}
