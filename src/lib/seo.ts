@@ -46,7 +46,7 @@ export const organization: Json = {
   foundingDate: "2024-08",
   areaServed: ["India", "United Arab Emirates", "Worldwide"],
   knowsAbout: ["Telegram Ads", "Telegram channel promotion", "Forex advertising", "Crypto advertising", "Binary trading advertising", "Meta Ads", "Google Ads", "Telegram bot development", "Marketing automation"],
-  sameAs: ["https://t.me/TelesAds", "https://t.me/TeIeAd", "https://telesads.com"],
+  sameAs: ["https://t.me/TelesAds", "https://t.me/TeIeAd"],
   contactPoint: [{ "@type": "ContactPoint", contactType: "sales", email: "work@telesads.com", url: "https://t.me/TeIeAd", availableLanguage: ["English", "Hindi"] }],
 };
 

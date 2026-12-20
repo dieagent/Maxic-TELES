@@ -2797,5 +2797,133 @@
   "relatedTitle": "Keep reading",
   "pricing": false,
   "cases": []
+ },
+ {
+  "slug": "agent",
+  "kind": "landing",
+  "kicker": "Product",
+  "h1": "TELES Agent, an AI assistant for advertising workflows (beta)",
+  "intro": "TELES Agent is an AI-powered assistant and automation layer for advertising workflows, campaign assistance, Telegram growth and marketing operations \u2014 built so the operational work of running campaigns stops being manual.",
+  "metaLine": "Status: beta \u2014 availability of any individual feature is confirmed with our team before you rely on it.",
+  "stats": [
+   {
+    "value": "9",
+    "label": "Capability areas"
+   },
+   {
+    "value": "Beta",
+    "label": "Status"
+   },
+   {
+    "value": "Telegram",
+    "label": "Surface"
+   }
+  ],
+  "body": [
+   {
+    "type": "p",
+    "text": "TELES Agent is the product layer of TELES ADS: an assistant on Telegram that qualifies requests, explains how campaigns work, and automates the operational steps around advertising \u2014 onboarding questions, package information, campaign workflow guidance, support and growth-related automation."
+   },
+   {
+    "type": "p",
+    "text": "It is in beta. The core flows run today inside Telegram, and the assistant is designed around one rule: it qualifies first and never guesses. Before recommending an approach it asks for your destination link, target countries, campaign objective and budget range."
+   },
+   {
+    "type": "h2",
+    "id": "what-it-is-built-to-handle",
+    "n": 1,
+    "text": "What it is built to handle"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Client onboarding",
+     "Campaign assistance",
+     "Advertising package information",
+     "Campaign workflow guidance",
+     "Customer support",
+     "Growth-related automation",
+     "AI-powered assistance",
+     "Analytics & reporting concepts",
+     "Telegram mini-app experiences"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Capabilities describe product direction. Availability of any individual feature is confirmed with our team before you rely on it."
+   },
+   {
+    "type": "h2",
+    "id": "what-it-will-not-do",
+    "n": 2,
+    "text": "What it will not do"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     "Guarantee member counts, leads or any outcome \u2014 performance depends on niche, offer, creative, audience and platform conditions",
+     "Quote unverified pricing \u2014 pricing requests are routed and confirmed by our team",
+     "Inflate expectations or promise platform results it cannot measure"
+    ]
+   },
+   {
+    "type": "quote",
+    "text": "Illustrative exchange: \u201cCan you guarantee 10,000 members?\u201d \u2014 \u201cNo. Performance depends on niche, offer, creative, audience and platform conditions. I can share the strategy and what we'll measure, but not a guaranteed count.\u201d"
+   },
+   {
+    "type": "h2",
+    "id": "try-the-beta",
+    "n": 3,
+    "text": "Try the beta"
+   },
+   {
+    "type": "p",
+    "text": "TELES Agent runs on Telegram as @TelesAgentBot. Open the bot to test the beta, and send feedback or issues to our feedback channel @Teles_Feedback \u2014 both shape what gets built next."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Is TELES Agent available now?",
+    "a": "It is in beta. Core flows run on Telegram today, and the availability of any individual feature is confirmed with our team before you rely on it."
+   },
+   {
+    "q": "Where does TELES Agent run?",
+    "a": "On Telegram, as the TELES Agent bot @TelesAgentBot."
+   },
+   {
+    "q": "Can TELES Agent guarantee a number of members or results?",
+    "a": "No. Performance depends on niche, offer, creative, audience and platform conditions. The agent shares the strategy and what will be measured, but never guarantees a count."
+   },
+   {
+    "q": "Does TELES Agent quote prices by itself?",
+    "a": "No. It routes requests and passes current pricing from an admin \u2014 it does not quote unverified numbers."
+   }
+  ],
+  "related": [
+   {
+    "href": "/telegram-bot-development",
+    "kicker": "Service",
+    "title": "Telegram Bot Development",
+    "description": "Custom Telegram bots and automation \u2014 lead capture, onboarding flows, support bots and campaign automation built around your funnel."
+   },
+   {
+    "href": "/telegram-advertising",
+    "kicker": "Service",
+    "title": "Telegram Advertising Agency",
+    "description": "TELES ADS is a Telegram advertising agency running paid Telegram Ads, channel placements and campaign management for trading, crypto and online businesses."
+   },
+   {
+    "href": "/contact",
+    "kicker": "Contact",
+    "title": "Start a campaign brief",
+    "description": "Tell us your channel or business link, target countries, objective and budget \u2014 and we will come back with a suitable approach."
+   }
+  ],
+  "title": "TELES Agent \u2014 AI Assistant for Advertising Workflows (Beta)",
+  "description": "TELES Agent is an AI-powered assistant and automation layer for advertising workflows, campaign assistance, Telegram growth and marketing operations. In beta on Telegram.",
+  "short": "TELES Agent",
+  "date": null
  }
 ]

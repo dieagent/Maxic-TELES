@@ -24,6 +24,7 @@ export default function Footer() {
         <a className="f-link" href="/about">About us</a>
         <a className="f-link" href="/telegram-ads-cost">Pricing guide</a>
         <a className="f-link" href="/how-to-advertise-on-telegram">How-to guide</a>
+        <a className="f-link" href="/agent">TELES Agent (beta)</a>
         <a className="f-link" href="/blog">Insights</a>
         <a className="f-link" href="/contact">Contact</a>
         <a className="f-link" href="/privacy-policy">Privacy policy</a>
