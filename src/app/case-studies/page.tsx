@@ -2,7 +2,7 @@ import fs from "fs";
 import path from "path";
 import Shell from "@/components/Shell";
 import { Faq, JsonLd } from "@/components/ui";
-import { buildMetadata, faqPage } from "@/lib/seo";
+import { buildMetadata, faqPage, graph, type Json } from "@/lib/seo";
 import CaseStudiesClient from "./CaseStudiesClient";
 import ld from "@/content/case-studies-ld.json";
 import pageFaqs from "@/data/pageFaqs.json";
@@ -19,7 +19,7 @@ const markup = fs.readFileSync(path.join(process.cwd(), "src/content/case-studie
 export default function CaseStudiesPage() {
   return (
     <Shell page="work">
-      <JsonLd data={ld} />
+      <JsonLd data={graph(...((ld as { "@graph": Json[] })["@graph"]))} />
       <JsonLd data={faqPage(pageFaqs["case-studies"])} />
       <div dangerouslySetInnerHTML={{ __html: markup }} />
       <CaseStudiesClient />

@@ -1,3 +1,4 @@
+import site from "@/data/site.json";
 import React from "react";
 import dims from "@/data/imageDims.json";
 const D = (f: string) => (dims as unknown as Record<string, [number, number]>)[f] ?? [800, 800];
@@ -93,6 +94,14 @@ export default function AboutBody() {
       </section>
 
       
+      <section className="about-fact" id="about-block">
+        <div className="sec-head">
+          <p className="kicker">About TELES ADS</p>
+          <h2 className="sec-title dual" data-split>The facts,<br />in one place</h2>
+        </div>
+        <p className="story-text" style={{ maxWidth: "70ch" }}>{site.aboutBlock}</p>
+      </section>
+
       <section className="team" id="team">
         <div className="sec-head">
           <p className="kicker">The team</p>

@@ -11,6 +11,14 @@ import site from "@/data/site.json";
    landing pages (/forex-ads …), /services, /sectors and case studies (/work-quotex …). */
 type Params = { params: Promise<{ slug: string }> };
 const content = pages as ContentPage[];
+
+/* Service schema only on real service, niche and market pages (Phase 4 step 4).
+   Guides, the pricing page, /agent and privacy-policy stay plain WebPages. */
+const SERVICE_SLUGS = new Set([
+  "telegram-advertising", "telegram-channel-promotion", "telegram-bot-development",
+  "trading-ads", "forex-ads", "crypto-ads", "binary-trading-ads", "quotex-ads", "pocket-option-ads",
+  "telegram-advertising-agency-india", "telegram-advertising-agency-uae",
+]);
 const findPage = (slug: string) => content.find((p) => p.slug === slug);
 const findCase = (slug: string) => (slug.startsWith("work-") ? site.cases.find((c) => `work-${c.slug}` === slug) : undefined);
 
@@ -48,7 +56,7 @@ export default async function Page({ params }: Params) {
   const isHub = slug === "services" || slug === "sectors";
   const nodes = [
     webpage(path, p.title, p.description, slug === "sectors" ? "CollectionPage" : "WebPage"),
-    ...(isHub ? [] : [service(path, p.h1, p.short ?? p.kicker, p.description, slug === "telegram-ads-cost")]),
+    ...(SERVICE_SLUGS.has(slug) ? [service(path, p.h1, p.short ?? p.kicker, p.description)] : []),
     breadcrumb([["Home", "/"], [p.short ?? p.kicker, path]]),
     ...(p.faqs.length ? [faqPage(p.faqs)] : []),
     ...(slug === "services" ? [{

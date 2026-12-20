@@ -59,7 +59,12 @@ export const organization: Json = {
   foundingDate: "2024-08",
   areaServed: ["India", "United Arab Emirates", "Worldwide"],
   knowsAbout: ["Telegram Ads", "Telegram channel promotion", "Forex advertising", "Crypto advertising", "Binary trading advertising", "Meta Ads", "Google Ads", "Telegram bot development", "Marketing automation"],
-  sameAs: ["https://t.me/TelesAds", "https://t.me/TeIeAd"],
+  /* Slogan appears on the site: footer sign-off + home ribbon. */
+  slogan: "Automate. Advertise. Achieve.",
+  /* Real, public profiles that exist today. Phase 8: append live profile URLs ONLY after
+     they exist — LinkedIn, YouTube, Clutch, G2, DesignRush and the TELES ADS X account go
+     here when created/verified. Do not add a URL before the profile is live. */
+  sameAs: ["https://t.me/TelesAds", "https://t.me/TeIeAd", "https://t.me/TelesAgentBot"],
   contactPoint: [{ "@type": "ContactPoint", contactType: "sales", email: "work@telesads.com", url: "https://t.me/TeIeAd", availableLanguage: ["English", "Hindi"] }],
 };
 

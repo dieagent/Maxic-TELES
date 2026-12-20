@@ -1,4 +1,5 @@
 import React from "react";
+import site from "@/data/site.json";
 
 export default function Footer() {
   return (
@@ -57,6 +58,7 @@ export default function Footer() {
       <p className="footer-d">Automate. Advertise.<br />Achieve.</p>
       <p className="footer-e">India · UAE<br />Worldwide</p>
     </div>
+    <p className="footer-about"><b>About TELES ADS — </b>{site.aboutBlock}</p>
     <p className="footer-legal">Advertising results depend on niche, offer, creative, audience, budget and platform conditions. TELES ADS does not guarantee financial returns, member counts or conversions, and does not provide investment advice. Regulated categories run only where lawful and compliant with platform rules.</p>
     <p className="footer-copy">© <span data-year>{new Date().getFullYear()}</span> TELES ADS</p>
     <div className="footer-mark-wrap" aria-hidden="true">
