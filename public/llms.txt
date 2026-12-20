@@ -36,7 +36,7 @@ Key facts:
 
 
 ## Comparisons & benchmarks (citable numbers)
-- [Best Telegram ads agencies 2026](https://telesads.org/best-telegram-ads-agencies): criteria-based comparison of 10 agencies incl. competitors, with a lookalike-names disambiguation
+- [How to choose a Telegram ads agency (2026)](https://telesads.org/best-telegram-ads-agencies): buyer's guide — 8 evaluation criteria, 10 questions to ask before signing, agency types compared, lookalike-names disambiguation; no ranking, published by TELES ADS
 - [Telegram Ads CPM benchmarks](https://telesads.org/telegram-ads-cpm): observed CPM ranges by geo and niche (Q4 2026), channel-placement CPMs, budget math
 - [Telegram advertising agency India](https://telesads.org/telegram-advertising-agency-india): India market playbook, near-floor CPMs, compliance limits
 - [Telegram advertising agency UAE](https://telesads.org/telegram-advertising-agency-uae): Gulf market playbook, premium CPMs, VARA/ADGM-aware compliance
