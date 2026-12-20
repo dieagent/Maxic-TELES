@@ -1,4 +1,5 @@
 import React from "react";
+import { waHref, hasWhatsApp } from "@/components/WhatsApp";
 
 export default function ContactBody() {
   return (
@@ -15,6 +16,7 @@ export default function ContactBody() {
       <div className="brief-side">
         <p className="kicker">Talk to us directly</p>
         <a className="brief-link" href="https://t.me/TeIeAd" target="_blank" rel="noopener">@TeIeAd</a>
+        {hasWhatsApp() && <a className="brief-link" href={waHref()} target="_blank" rel="noopener">WhatsApp ↗</a>}
         <a className="brief-link" href="mailto:work@telesads.com">work@telesads.com</a>
         <a className="brief-link brief-link--sm" href="https://t.me/TelesAds" target="_blank" rel="noopener">Channel @TelesAds ↗</a>
         <a className="brief-link brief-link--sm" href="https://t.me/Teles_Feedback" target="_blank" rel="noopener">Client feedback ↗</a>
