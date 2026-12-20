@@ -41,6 +41,7 @@ export function ProjectCardInner({ slug }: { slug: string }) {
       <div className="project-meta">
         <span className="project-ico" style={{ background: c.color }}>{c.initials}</span>
         <span className="project-name">{c.name}<small>{c.category}</small></span>
+        {(() => { const h = (site.cases as { slug: string; headline?: string }[]).find((x) => x.slug === c.slug)?.headline; return h ? <span className="project-headline">{h}</span> : null; })()}
         <Arrow />
       </div>
     </a>
