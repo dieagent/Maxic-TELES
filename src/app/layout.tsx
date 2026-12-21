@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import LogoSprite from "@/components/LogoSprite";
 import Loader from "@/components/Loader";
+import AiReferralTracker from "@/components/AiReferralTracker";
+import { Analytics } from "@vercel/analytics/react";
 import { DOMAIN } from "@/lib/seo";
 import "./globals.css";
 
@@ -29,6 +31,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a className="skip" href="#main">Skip to content</a>
         <Loader />
         {children}
+        <AiReferralTracker />
+        <Analytics />
       </body>
     </html>
   );
