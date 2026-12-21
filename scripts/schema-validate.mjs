@@ -66,7 +66,7 @@ for (const dir of pages.sort()) {
     }
     if (org.logo && !(org.logo.width >= 112 && org.logo.height >= 112)) problems.push([path, "logo < 112px", ""]);
     for (const u of org.sameAs ?? []) {
-      if (!/^https:\/\/(t\.me|x\.com|www\.linkedin\.com|www\.youtube\.com|clutch\.co|www\.g2\.com|www\.designrush\.com)/.test(u))
+      if (!/^https:\/\/(t\.me|x\.com|www\.instagram\.com|www\.linkedin\.com|www\.youtube\.com|clutch\.co|www\.g2\.com|www\.designrush\.com)/.test(u))
         problems.push([path, "sameAs contains non-profile or unverified URL", u]);
     }
   } else problems.push([path, "NO Organization node in graph", ""]);
