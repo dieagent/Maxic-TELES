@@ -224,26 +224,9 @@ html.is-loading .loader { display: grid; pointer-events: auto; }
 .service-list { list-style: none; margin: 0; padding: 0; }
 .service { position: absolute; left: 0; top: 0; transform: translate(-50%, -50%); white-space: nowrap; }
 .service-link { color: inherit; text-decoration: none; display: block; }
-.service-block { display: grid; grid-template-columns: auto auto; justify-content: center; align-items: center; gap: 0.3rem 0.75rem; color: var(--orange); }
-.service-svg { grid-column: 1 / -1; justify-self: center; }
-.service-float { display: block; width: 100%; height: 100%; animation: svc-float 4s ease-in-out infinite; }
-.service:nth-child(2) .service-float { animation-delay: 0.3s; }
-.service:nth-child(3) .service-float { animation-delay: 0.6s; }
-.service:nth-child(4) .service-float { animation-delay: 0.9s; }
-.service:nth-child(5) .service-float { animation-delay: 1.2s; }
-.service:nth-child(6) .service-float { animation-delay: 1.5s; }
-.service:nth-child(7) .service-float { animation-delay: 1.8s; }
-.service-img { display: block; width: 100%; height: 100%; object-fit: contain; transition: transform 0.25s ease-out, filter 0.25s ease-out; }
-.service:hover .service-img, .service:focus-within .service-img, .service:hover .service-float svg { transform: translateY(-14px) scale(1.08) rotate(4deg); filter: drop-shadow(0 16px 20px rgba(20, 10, 5, 0.28)); }
-@keyframes svc-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
-@media (prefers-reduced-motion: reduce) {
-  .service-float { animation: none; }
-  .service-img, .service-float svg { transition: none; }
-  .service:hover .service-img, .service:hover .service-float svg { transform: none; filter: none; }
-}
+.service-block { display: flex; align-items: center; gap: 0.75rem; color: var(--orange); }
 .sw { font-size: 4.25rem; line-height: 0.9; background: var(--cream); padding: 0 0.25rem; border-radius: 0.5rem; }
-/* Prompt 1: 3D icon ~55-60% of card width, centered above the title */
-.service-svg { width: 7rem; height: 7rem; }
+.service-svg { display: inline-block; width: 4.25rem; height: 4.25rem; flex: none; }
 .service-svg svg { width: 100%; height: 100%; display: block; overflow: visible; }
 .service-para {
   position: absolute; left: 55%; top: 82%; width: 17rem; white-space: normal;
@@ -387,9 +370,9 @@ html:not(.js) .faq-a { height: auto; }
   .services { padding-top: 4rem; }
   .services-stage { height: 250rem; }
   .services-path path { stroke-width: 14; }
-  .service-block { width: 12rem; gap: 0.25rem 0.5rem; }
+  .service-block { flex-wrap: wrap; justify-content: center; width: 12rem; gap: 0.25rem 0.5rem; }
   .sw { font-size: 2.5rem; }
-  .service-svg { width: 6.75rem; height: 6.75rem; }
+  .service-svg { width: 2.5rem; height: 2.5rem; order: 0; }
   .service-para { width: 12.5rem; left: 15%; top: 92%; font-size: 0.75rem; padding: 0.6rem 0.9rem; border-radius: 1.25rem; }
   .principles { padding-top: 5rem; }
   .deck-panel { min-height: 34rem; margin-top: 1.5rem; }
@@ -436,6 +419,7 @@ html:not(.js) .faq-a { height: auto; }
   display: flex; flex-direction: column; justify-content: space-between; padding: 1.75rem; will-change: transform;
 }
 .slide svg { width: 55%; align-self: center; margin-top: 2.5rem; overflow: visible; }
+.slide-img { width: 55%; align-self: center; margin-top: 2.5rem; height: auto; display: block; }
 .slide span { font-family: var(--f-display); font-weight: 800; font-stretch: 75%; text-transform: uppercase; font-size: 2.75rem; line-height: 0.88; letter-spacing: -0.015em; }
 @media (max-width: 767px) {
   .slide { width: 15rem; height: 19rem; padding: 1.25rem; }
