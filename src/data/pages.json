@@ -441,7 +441,7 @@
         "href": "/creators-brands",
         "kicker": "Creators & Brands",
         "title": "Creators & Brands: Vetted Telegram Placements | TELES ADS",
-        "description": "A two-sided network: channel owners get fitting paid placements, brands get vetted channels with honest audience notes. Placement packages from $359."
+        "description": "We place brand promotions on vetted Telegram channels \u2014 audience-checked shortlists, tracked placements and numbers-after reports. Placement packages from $359."
       }
     ],
     "title": "Telegram Bot Development & Automation | TELES ADS",
@@ -2067,7 +2067,7 @@
         "href": "/creators-brands",
         "kicker": "Creators & Brands",
         "title": "Creators & Brands: Vetted Telegram Placements | TELES ADS",
-        "description": "A two-sided network: channel owners get fitting paid placements, brands get vetted channels with honest audience notes. Placement packages from $359."
+        "description": "We place brand promotions on vetted Telegram channels \u2014 audience-checked shortlists, tracked placements and numbers-after reports. Placement packages from $359."
       }
     ],
     "title": "Telegram Ads, Meta, Google, Creative & Bots | TELES ADS",
@@ -3552,7 +3552,7 @@
         "href": "/creators-brands",
         "kicker": "Creators & Brands",
         "title": "Creators & Brands: Vetted Telegram Placements | TELES ADS",
-        "description": "A two-sided network: channel owners get fitting paid placements, brands get vetted channels with honest audience notes. Placement packages from $359."
+        "description": "We place brand promotions on vetted Telegram channels \u2014 audience-checked shortlists, tracked placements and numbers-after reports. Placement packages from $359."
       }
     ],
     "relatedTitle": "Keep reading",
@@ -3652,7 +3652,7 @@
       },
       {
         "type": "p",
-        "text": "Start with an automation audit: we map your channel operations and hand you a prioritised list of what is worth automating and what is not. There is no fixed price card for it \u2014 tell us your setup and we quote it plainly."
+        "text": "Start with a free automation audit: we map your channel operations and hand you a prioritised list of what is worth automating and what is not. It costs nothing \u2014 tell us your setup and we run it."
       },
       {
         "type": "h2",
@@ -3720,7 +3720,7 @@
         "href": "/creators-brands",
         "kicker": "Creators & Brands",
         "title": "Creators & Brands: Vetted Telegram Placements | TELES ADS",
-        "description": "A two-sided network: channel owners get fitting paid placements, brands get vetted channels with honest audience notes. Placement packages from $359."
+        "description": "We place brand promotions on vetted Telegram channels \u2014 audience-checked shortlists, tracked placements and numbers-after reports. Placement packages from $359."
       }
     ],
     "relatedTitle": "Keep reading",
@@ -3845,7 +3845,7 @@
         "href": "/creators-brands",
         "kicker": "Creators & Brands",
         "title": "Creators & Brands: Vetted Telegram Placements | TELES ADS",
-        "description": "A two-sided network: channel owners get fitting paid placements, brands get vetted channels with honest audience notes. Placement packages from $359."
+        "description": "We place brand promotions on vetted Telegram channels \u2014 audience-checked shortlists, tracked placements and numbers-after reports. Placement packages from $359."
       }
     ],
     "relatedTitle": "Keep reading",
@@ -3860,8 +3860,8 @@
     "kind": "landing",
     "kicker": "Creators & Brands",
     "short": "Creators & Brands",
-    "h1": "One network. Two sides win.",
-    "intro": "Channel owners get paid placements that fit their audience. Brands get channels whose people they actually need \u2014 vetted, not scraped.",
+    "h1": "Your promotions, placed on vetted Telegram channels.",
+    "intro": "You brief once. We return a shortlist of vetted Telegram channels with plain audience notes, run the placements with tracking, and report the numbers after \u2014 no spin, no inflated promises.",
     "metaLine": "",
     "stats": [
       {
@@ -3869,8 +3869,8 @@
         "label": "Audience reality checked, not just member counts"
       },
       {
-        "value": "Two sides",
-        "label": "Owners earn; brands reach the right rooms"
+        "value": "Tracked",
+        "label": "Every placement ships with tracking links"
       },
       {
         "value": "From $359",
@@ -3880,23 +3880,29 @@
     "body": [
       {
         "type": "h2",
-        "id": "for-channel-owners",
+        "id": "how-it-runs",
         "n": 1,
-        "text": "For channel owners"
+        "text": "How a placement runs"
       },
       {
-        "type": "p",
-        "text": "We match placement offers to your niche and audience quality \u2014 no spam, no scripts that clash with your voice. Before anything is offered, we check audience overlap, engagement reality and content fit. Commercial terms are agreed with you directly, in writing, before any placement runs \u2014 nothing about payouts is left to guesswork."
+        "type": "list",
+        "ordered": true,
+        "items": [
+          "Brief: you send your brief once; we review it free.",
+          "Shortlist: vetted channels with plain audience notes \u2014 why each fits, what it costs and what honest expectations look like.",
+          "Run: the placement ships with tracking links.",
+          "Report: numbers after, no spin."
+        ]
       },
       {
         "type": "h2",
-        "id": "for-brands",
+        "id": "how-we-vet",
         "n": 2,
-        "text": "For brands"
+        "text": "How we vet channels"
       },
       {
         "type": "p",
-        "text": "You brief once. We return a shortlist of vetted channels with plain audience notes \u2014 why each fits, what it costs and what honest expectations look like. Placements ship with tracking, and you get a numbers-after report without spin."
+        "text": "Before any channel reaches your shortlist, we check audience overlap, engagement reality and content fit \u2014 vetted, not scraped. If a channel's numbers do not hold up, it does not make the list, whatever its member count says."
       },
       {
         "type": "h2",
@@ -3915,24 +3921,8 @@
       },
       {
         "type": "h2",
-        "id": "how-it-runs",
-        "n": 4,
-        "text": "How it runs"
-      },
-      {
-        "type": "list",
-        "ordered": true,
-        "items": [
-          "Apply: owners get a channel review; brands get a brief review (both free).",
-          "Match: we propose the pairing with reasoning.",
-          "Run: the placement ships with tracking links.",
-          "Report: numbers after, no spin."
-        ]
-      },
-      {
-        "type": "h2",
         "id": "from-price",
-        "n": 5,
+        "n": 4,
         "text": "From-price"
       },
       {
@@ -3942,18 +3932,18 @@
       {
         "type": "h2",
         "id": "what-we-exclude",
-        "n": 6,
+        "n": 5,
         "text": "What we exclude"
       },
       {
         "type": "p",
-        "text": "We do not place work that breaks Telegram's rules or platform ad policies, and binary-options brands stay Telegram-native only. Small channels are welcome \u2014 engagement reality matters more than member count."
+        "text": "We do not place work that breaks Telegram's rules or platform ad policies, and binary-options brands stay Telegram-native only."
       }
     ],
     "faqs": [
       {
-        "q": "Can small channels apply?",
-        "a": "Yes \u2014 we check engagement reality, not just member count. Quality beats size."
+        "q": "How are channels vetted?",
+        "a": "Audience overlap, engagement reality and content fit \u2014 checked before anything is proposed, with plain notes on why each channel fits your brief."
       },
       {
         "q": "Which niches are excluded?",
@@ -3966,10 +3956,6 @@
       {
         "q": "How fast does matching start?",
         "a": "Within about a week of a complete brief."
-      },
-      {
-        "q": "How do owners get paid?",
-        "a": "Terms are agreed with you in writing before any placement runs \u2014 no hidden cuts invented afterwards."
       }
     ],
     "related": [
@@ -3993,8 +3979,8 @@
       }
     ],
     "relatedTitle": "Keep reading",
-    "title": "Creators & Brands: Vetted Telegram Placements | TELES ADS",
-    "description": "A two-sided network: channel owners get fitting paid placements, brands get vetted channels with honest audience notes. Placement packages from $359.",
+    "title": "Brand Placements on Vetted Telegram Channels | TELES ADS",
+    "description": "We place brand promotions on vetted Telegram channels \u2014 audience-checked shortlists, tracked placements and numbers-after reports. Placement packages from $359.",
     "date": null,
     "cases": [],
     "pricing": false

@@ -54,6 +54,8 @@ export default function Footer() {
         <a className="f-link" href="https://t.me/TeIeAd" target="_blank" rel="noopener">Telegram ↗</a>
         <a className="f-link" href="https://t.me/TelesAds" target="_blank" rel="noopener">Channel ↗</a>
         <a className="f-link" href="https://t.me/TelesAgentBot" target="_blank" rel="noopener">Agent bot ↗</a>
+        <a className="f-link" href="https://x.com/telesadsx" target="_blank" rel="noopener">X ↗</a>
+        <a className="f-link" href="https://www.instagram.com/telesads/" target="_blank" rel="noopener">Instagram ↗</a>
       </div>
       <p className="footer-d">Automate. Advertise.<br />Achieve.</p>
       <p className="footer-e">India · UAE<br />Worldwide</p>
