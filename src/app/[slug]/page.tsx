@@ -18,6 +18,7 @@ const SERVICE_SLUGS = new Set([
   "telegram-advertising", "telegram-channel-promotion", "telegram-bot-development",
   "trading-ads", "forex-ads", "crypto-ads", "binary-trading-ads", "quotex-ads", "pocket-option-ads",
   "telegram-advertising-agency-india", "telegram-advertising-agency-uae",
+  "meta-instagram-advertising", "automation-ai", "creative-studio", "creators-brands",
 ]);
 const findPage = (slug: string) => content.find((p) => p.slug === slug);
 const findCase = (slug: string) => (slug.startsWith("work-") ? site.cases.find((c) => `work-${c.slug}` === slug) : undefined);

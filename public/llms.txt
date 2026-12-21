@@ -17,6 +17,10 @@ Key facts:
 - [Telegram bot development](https://telesads.org/telegram-bot-development): custom bots for onboarding, lead collection and support
 - [Pricing guide](https://telesads.org/telegram-ads-cost): what Telegram advertising costs and the agency packages
 - [How to advertise on Telegram](https://telesads.org/how-to-advertise-on-telegram): a step-by-step guide
+- [Meta & Instagram advertising](https://telesads.org/meta-instagram-advertising): compliant Meta/Instagram campaigns that feed a Telegram channel; binary options are not run on Meta
+- [Automation & AI](https://telesads.org/automation-ai): Telegram bots, AI intake agents and ad-ops automation; the agency's own Teles Agent is the live case study
+- [Creative Studio](https://telesads.org/creative-studio): Telegram-first ad creatives, motion cards and copy packs, shipped A/B-ready
+- [Creators & Brands](https://telesads.org/creators-brands): vetted two-sided network — channel owners receive placements, brands get vetted channels
 
 ## Niches
 - [Forex ads](https://telesads.org/forex-ads): advertising for forex signal channels, educators and broker affiliates
