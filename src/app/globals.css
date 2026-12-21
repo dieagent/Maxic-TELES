@@ -920,3 +920,11 @@ ol.sp-list li::before { content: counter(li); width: 1.6rem; height: 1.6rem; lef
   .team-avatar, .team-card:hover .team-avatar, .team-preview-item:hover .team-avatar { transform: none; transition: none; }
   .team-grid--ai .team-avatar { animation: none; }
 }
+
+/* Phase 7: comparison table on guide pages */
+.sp-tablewrap { margin: 1.5rem 0 0; overflow-x: auto; }
+.sp-table { width: 100%; border-collapse: collapse; border: 2px solid var(--ink); background: var(--card); }
+.sp-table th { background: var(--orange); color: var(--ink); text-align: left; padding: 0.7rem 1rem; font-weight: 800; border: 2px solid var(--ink); }
+.sp-table td { padding: 0.7rem 1rem; border: 2px solid var(--ink); font-size: 0.95rem; }
+.sp-table tbody tr:nth-child(even) td { background: var(--cream); }
+@media (prefers-reduced-motion: no-preference) { .sp-tablewrap { scroll-behavior: smooth; } }

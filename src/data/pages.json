@@ -622,13 +622,45 @@
     ],
     "body": [
       {
+        "type": "h2",
+        "id": "who-this-is-for",
+        "n": 1,
+        "text": "Who this is for \u2014 and who it isn't"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Licensed or compliant trading educators, signal channels and communities building an audience.",
+          "Forex, crypto and Web3 projects that can pass platform policy screening.",
+          "Affiliates and community owners promoting education \u2014 not investment advice."
+        ]
+      },
+      {
+        "type": "label",
+        "text": "And who it isn't for"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Anyone expecting guaranteed profits, returns or member counts \u2014 we do not offer those to anyone.",
+          "Offers that break Telegram's rules or ad-platform policies.",
+          "Unlicensed investment advice, or services targeting restricted jurisdictions."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "We work in regulated niches only where lawful and compliant with platform rules and local advertising policy \u2014 the limits below apply to every forex engagement."
+      },
+      {
         "type": "p",
         "text": "Forex has the most crowded audience in trading and the most sophisticated one. The same person is subscribed to nine other channels, has seen every variation of the hype creative, and filters it instantly. Standing out means saying something concrete."
       },
       {
         "type": "h2",
         "id": "where-forex-audiences-actually-are",
-        "n": 1,
+        "n": 2,
         "text": "Where forex audiences actually are"
       },
       {
@@ -648,7 +680,7 @@
       {
         "type": "h2",
         "id": "creative-that-survives-a-sceptical-audience",
-        "n": 2,
+        "n": 3,
         "text": "Creative that survives a sceptical audience"
       },
       {
@@ -658,7 +690,7 @@
       {
         "type": "h2",
         "id": "broker-and-affiliate-campaigns",
-        "n": 3,
+        "n": 4,
         "text": "Broker and affiliate campaigns"
       },
       {
@@ -754,13 +786,45 @@
     ],
     "body": [
       {
+        "type": "h2",
+        "id": "who-this-is-for",
+        "n": 1,
+        "text": "Who this is for \u2014 and who it isn't"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Licensed or compliant trading educators, signal channels and communities building an audience.",
+          "Forex, crypto and Web3 projects that can pass platform policy screening.",
+          "Affiliates and community owners promoting education \u2014 not investment advice."
+        ]
+      },
+      {
+        "type": "label",
+        "text": "And who it isn't for"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Anyone expecting guaranteed profits, returns or member counts \u2014 we do not offer those to anyone.",
+          "Offers that break Telegram's rules or ad-platform policies.",
+          "Unlicensed investment advice, or services targeting restricted jurisdictions."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "We work in regulated niches only where lawful and compliant with platform rules and local advertising policy \u2014 the limits below apply to every crypto and Web3 engagement."
+      },
+      {
         "type": "p",
         "text": "Crypto marketing has a credibility problem created by its own history. The projects that grow durably are the ones whose marketing explains the product clearly and resists the temptation to imply price outcomes."
       },
       {
         "type": "h2",
         "id": "community-is-the-product",
-        "n": 1,
+        "n": 2,
         "text": "Community is the product"
       },
       {
@@ -780,7 +844,7 @@
       {
         "type": "h2",
         "id": "launch-versus-sustain",
-        "n": 2,
+        "n": 3,
         "text": "Launch versus sustain"
       },
       {
@@ -790,7 +854,7 @@
       {
         "type": "h2",
         "id": "what-we-will-not-do",
-        "n": 3,
+        "n": 4,
         "text": "What we will not do"
       },
       {
@@ -880,13 +944,45 @@
     ],
     "body": [
       {
+        "type": "h2",
+        "id": "who-this-is-for",
+        "n": 1,
+        "text": "Who this is for \u2014 and who it isn't"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Licensed or compliant trading educators, signal channels and communities building an audience.",
+          "Forex, crypto and Web3 projects that can pass platform policy screening.",
+          "Affiliates and community owners promoting education \u2014 not investment advice."
+        ]
+      },
+      {
+        "type": "label",
+        "text": "And who it isn't for"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Anyone expecting guaranteed profits, returns or member counts \u2014 we do not offer those to anyone.",
+          "Offers that break Telegram's rules or ad-platform policies.",
+          "Unlicensed investment advice, or services targeting restricted jurisdictions."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Binary options are the strictest category we handle: every engagement runs only where lawful, compliant with platform rules and local advertising policy, and Telegram-native by design."
+      },
+      {
         "type": "p",
         "text": "Binary options are restricted or banned for retail clients in several major jurisdictions. Any serious campaign in this category begins with geography, because the wrong target country turns a marketing question into a legal one."
       },
       {
         "type": "h2",
         "id": "geography-comes-first",
-        "n": 1,
+        "n": 2,
         "text": "Geography comes first"
       },
       {
@@ -906,7 +1002,7 @@
       {
         "type": "h2",
         "id": "creative-constraints",
-        "n": 2,
+        "n": 3,
         "text": "Creative constraints"
       },
       {
@@ -916,7 +1012,7 @@
       {
         "type": "h2",
         "id": "where-the-traffic-comes-from",
-        "n": 3,
+        "n": 4,
         "text": "Where the traffic comes from"
       },
       {
@@ -1006,13 +1102,45 @@
     ],
     "body": [
       {
+        "type": "h2",
+        "id": "who-this-is-for",
+        "n": 1,
+        "text": "Who this is for \u2014 and who it isn't"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Licensed or compliant trading educators, signal channels and communities building an audience.",
+          "Forex, crypto and Web3 projects that can pass platform policy screening.",
+          "Affiliates and community owners promoting education \u2014 not investment advice."
+        ]
+      },
+      {
+        "type": "label",
+        "text": "And who it isn't for"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Anyone expecting guaranteed profits, returns or member counts \u2014 we do not offer those to anyone.",
+          "Offers that break Telegram's rules or ad-platform policies.",
+          "Unlicensed investment advice, or services targeting restricted jurisdictions."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Quotex is a restricted category on several ad platforms; our work stays Telegram-native and lawful, compliant with platform rules and local advertising policy."
+      },
+      {
         "type": "p",
         "text": "Quotex audiences skew toward newer traders, which changes both the creative and the responsibility. Campaigns aimed at inexperienced audiences need clearer framing about what is being offered and what it is not."
       },
       {
         "type": "h2",
         "id": "what-we-promote",
-        "n": 1,
+        "n": 2,
         "text": "What we promote"
       },
       {
@@ -1032,7 +1160,7 @@
       {
         "type": "h2",
         "id": "targeting-a-newer-audience-responsibly",
-        "n": 2,
+        "n": 3,
         "text": "Targeting a newer audience responsibly"
       },
       {
@@ -1042,7 +1170,7 @@
       {
         "type": "h2",
         "id": "jurisdiction-and-eligibility",
-        "n": 3,
+        "n": 4,
         "text": "Jurisdiction and eligibility"
       },
       {
@@ -1136,13 +1264,45 @@
     ],
     "body": [
       {
+        "type": "h2",
+        "id": "who-this-is-for",
+        "n": 1,
+        "text": "Who this is for \u2014 and who it isn't"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Licensed or compliant trading educators, signal channels and communities building an audience.",
+          "Forex, crypto and Web3 projects that can pass platform policy screening.",
+          "Affiliates and community owners promoting education \u2014 not investment advice."
+        ]
+      },
+      {
+        "type": "label",
+        "text": "And who it isn't for"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Anyone expecting guaranteed profits, returns or member counts \u2014 we do not offer those to anyone.",
+          "Offers that break Telegram's rules or ad-platform policies.",
+          "Unlicensed investment advice, or services targeting restricted jurisdictions."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Pocket Option is a restricted category on several ad platforms; our work stays Telegram-native and lawful, compliant with platform rules and local advertising policy."
+      },
+      {
         "type": "p",
         "text": "This category lives almost entirely on Telegram. That concentrates both the opportunity and the risk: the audience is reachable, but placement quality varies enormously and a bad channel buy is money spent on accounts that will never engage."
       },
       {
         "type": "h2",
         "id": "placement-quality-is-everything",
-        "n": 1,
+        "n": 2,
         "text": "Placement quality is everything"
       },
       {
@@ -1162,7 +1322,7 @@
       {
         "type": "h2",
         "id": "creative-approach",
-        "n": 2,
+        "n": 3,
         "text": "Creative approach"
       },
       {
@@ -1172,7 +1332,7 @@
       {
         "type": "h2",
         "id": "reporting",
-        "n": 3,
+        "n": 4,
         "text": "Reporting"
       },
       {
@@ -1249,7 +1409,7 @@
     "kicker": "Pricing Guide",
     "h1": "What Telegram advertising costs",
     "intro": "There is no single final price for Telegram advertising. Our listed packages have starting prices, but a complete quote depends on your niche, countries, objective, creative and media needs. Here is how the cost is built so you can judge a proposal.",
-    "metaLine": "",
+    "metaLine": "Last updated: 21 Dec 2026 \u00b7 Reviewed by Shah Tosif, Founder",
     "stats": [
       {
         "value": "2",
@@ -1265,6 +1425,10 @@
       }
     ],
     "body": [
+      {
+        "type": "p",
+        "text": "The direct answer: TELES ADS packages start at $359 for a 3-day Starter sprint, with Growth at $1,159 for two weeks, Pro at $1,399 and Elite at $1,869 monthly. Media spend is separate from the fee \u2014 official Telegram Ads bill on a CPM auction while direct placements are negotiated flat fees \u2014 so your final quote depends on niche, countries and objective. That is why every engagement starts with the free channel audit, not a guess."
+      },
       {
         "type": "p",
         "text": "Two mechanisms price differently. The official Telegram Ads platform sells impressions on a CPM basis with a minimum commitment. Direct channel placements sell a post at a negotiated flat fee. Your effective cost per subscriber comes from combining both with your creative's conversion rate."
@@ -1314,11 +1478,41 @@
         "type": "h2",
         "id": "what-we-charge",
         "n": 4,
-        "text": "What we charge"
+        "text": "What does TELES ADS charge?"
       },
       {
         "type": "p",
         "text": "Our current owner-provided package starting prices (USD) are Starter $359 / 3 days, Growth $1,159 / 2 weeks, Pro $1,399 / 3 weeks, and Elite $1,869 / month. These are not guaranteed totals or reach promises. The minimum total campaign budget and whether media spend is included are not confirmed. For exact scope and a custom quote, share your niche, destination, countries, objective, budget, creative needs, duration and compliance details."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Package",
+          "Starting price",
+          "Timeline"
+        ],
+        "rows": [
+          [
+            "Starter",
+            "$359",
+            "3 days"
+          ],
+          [
+            "Growth",
+            "$1,159",
+            "2 weeks"
+          ],
+          [
+            "Pro",
+            "$1,399",
+            "3 weeks"
+          ],
+          [
+            "Elite",
+            "$1,869",
+            "Monthly"
+          ]
+        ]
       }
     ],
     "faqs": [
@@ -1422,7 +1616,7 @@
     "kicker": "Guide",
     "h1": "How to advertise on Telegram",
     "intro": "This is the process we follow internally, written out. You can run it yourself. If you would rather not, that is what we are for \u2014 but nothing here is withheld.",
-    "metaLine": "",
+    "metaLine": "Last updated: 21 Dec 2026 \u00b7 Reviewed by Shah Tosif, Founder",
     "stats": [
       {
         "value": "6",
@@ -1438,6 +1632,10 @@
       }
     ],
     "body": [
+      {
+        "type": "p",
+        "text": "The short version: fix the destination first, choose one objective, pick between official Telegram Ads (a CPM auction billed in TON) and direct channel placements (a negotiated flat fee), vet every placement properly, write creative that filters, and judge everything on cost per join \u2014 not clicks. The six steps below are the exact process we run for clients; nothing is withheld."
+      },
       {
         "type": "p",
         "text": "Telegram advertising rewards preparation more than budget. Most wasted spend traces back to a decision made before the campaign launched: the wrong destination, an unclear objective, or creative written for the advertiser rather than the reader."
@@ -2437,7 +2635,7 @@
     "title": "Telegram Ads CPM in 2026 \u2014 Benchmarks by Geo & Format",
     "description": "Observed Telegram Ads CPM ranges by geo and niche (Q4 2026): floor CPMs in TON, channel-placement CPMs, what budgets actually buy, and why your CPM jumps.",
     "kicker": "Benchmarks \u00b7 Q4 2026",
-    "metaLine": "",
+    "metaLine": "Last updated: 21 Dec 2026 \u00b7 Reviewed by Shah Tosif, Founder",
     "h1": "Telegram Ads CPM \u2014 what you actually pay",
     "intro": "The official platform publishes no averages, so here are our own observed ranges from live buys across 40+ geos \u2014 floors, effective CPMs, channel placements, and the math of what a budget buys.",
     "stats": [
@@ -2455,6 +2653,10 @@
       }
     ],
     "body": [
+      {
+        "type": "p",
+        "text": "The direct answer: Telegram Ads run as a CPM auction billed in TON, the platform publishes no averages, and our own Q4 2026 buys showed effective CPMs swinging widely by geography \u2014 India among the cheapest meaningful markets, the Gulf among the most expensive. The observed ranges below come from live campaigns; treat them as observations, not platform guarantees."
+      },
       {
         "type": "h2",
         "id": "how-cpm-works",
@@ -2479,7 +2681,7 @@
         "type": "h2",
         "id": "cpm-benchmarks",
         "n": 2,
-        "text": "CPM benchmarks by geo (observed, Q4 2026)"
+        "text": "What CPM should you expect by geo? (observed, Q4 2026)"
       },
       {
         "type": "p",
@@ -2579,7 +2781,7 @@
     "title": "Telegram Advertising Agency in India \u2014 TELES ADS",
     "description": "Telegram-first advertising agency for the Indian market: regional-language channel placement, official Telegram Ads with near-floor CPMs, compliant finance campaigns. Packages from $359.",
     "kicker": "India \u00b7 Telegram Ads",
-    "metaLine": "",
+    "metaLine": "Last updated: 21 Dec 2026 \u00b7 Reviewed by Shah Tosif, Founder",
     "h1": "Telegram advertising for India",
     "intro": "India is Telegram's largest market \u2014 and the cheapest meaningful CPMs on the platform. We run regional-language placements and compliant finance campaigns across it every day.",
     "stats": [
@@ -2597,6 +2799,10 @@
       }
     ],
     "body": [
+      {
+        "type": "p",
+        "text": "The direct answer: India is Telegram's largest market and among its cheapest for meaningful CPMs, and the audiences that convert best gather in regional-language communities around trading, education and creators. We run compliant campaigns across India daily \u2014 with regulated finance offers going through compliance screening before anything is placed."
+      },
       {
         "type": "h2",
         "id": "why-telegram-india",
@@ -2638,7 +2844,7 @@
         "type": "h2",
         "id": "pricing-india",
         "n": 4,
-        "text": "Pricing and engagement"
+        "text": "How much does a Telegram advertising agency cost in India?"
       },
       {
         "type": "p",
@@ -2707,7 +2913,7 @@
     "title": "Telegram Advertising Agency in UAE & Dubai \u2014 TELES ADS",
     "description": "Telegram-first advertising agency for the UAE and Gulf: expat trading communities, Arabic and South Asian-language channels, compliant financial promotion. Packages from $359.",
     "kicker": "UAE \u00b7 Telegram Ads",
-    "metaLine": "",
+    "metaLine": "Last updated: 21 Dec 2026 \u00b7 Reviewed by Shah Tosif, Founder",
     "h1": "Telegram advertising for the UAE",
     "intro": "Premium audience, premium CPMs, zero tolerance for guesswork. We run compliant Gulf-market campaigns daily \u2014 expat traders, Arabic finance channels and the highest-value audience on Telegram.",
     "stats": [
@@ -2725,6 +2931,10 @@
       }
     ],
     "body": [
+      {
+        "type": "p",
+        "text": "The direct answer: the UAE is the premium end of Telegram advertising \u2014 a high-income, international audience of expat traders and founders, premium CPMs and strict compliance expectations. We run Gulf-market campaigns daily against the same package structure (Starter $359 upward), with the media plan fixed after the free audit."
+      },
       {
         "type": "h2",
         "id": "why-telegram-uae",
@@ -2766,7 +2976,7 @@
         "type": "h2",
         "id": "pricing-uae",
         "n": 4,
-        "text": "Pricing and engagement"
+        "text": "How much does Telegram advertising cost in the UAE?"
       },
       {
         "type": "p",

@@ -27,7 +27,7 @@ const walk = (dir, rel = "") => {
 };
 walk(ROOT);
 
-const SERVICE_OK = new Set(["/telegram-advertising/", "/telegram-channel-promotion/", "/telegram-bot-development/", "/trading-ads/", "/forex-ads/", "/crypto-ads/", "/binary-trading-ads/", "/quotex-ads/", "/pocket-option-ads/", "/telegram-advertising-agency-india/", "/telegram-advertising-agency-uae/", "/"]);
+const SERVICE_OK = new Set(["/telegram-advertising/", "/telegram-channel-promotion/", "/telegram-bot-development/", "/trading-ads/", "/forex-ads/", "/crypto-ads/", "/binary-trading-ads/", "/quotex-ads/", "/pocket-option-ads/", "/telegram-advertising-agency-india/", "/telegram-advertising-agency-uae/", "/meta-instagram-advertising/", "/automation-ai/", "/creative-studio/", "/creators-brands/", "/"]);
 
 let orgRef = null;
 const problems = [];

@@ -9,7 +9,8 @@ export type Block =
   | { type: "bots"; items: { name: string; handle: string; desc: string; img?: string; demo: string }[] }
   | { type: "label"; text: string }
   | { type: "pills" | "list"; ordered: boolean; items: string[] }
-  | { type: "quote"; text: string };
+  | { type: "quote"; text: string }
+  | { type: "table"; head: string[]; rows: string[][] };
 
 export type ContentPage = {
   slug: string; kind: "landing" | "post"; kicker: string; h1: string; intro: string; metaLine: string;
@@ -32,6 +33,14 @@ function BodyBlock({ b }: { b: Block }) {
       return b.ordered ? <ol className="sp-list">{items}</ol> : <ul className="sp-list">{items}</ul>;
     }
     case "quote": return <blockquote className="sp-quote"><p>{b.text}</p></blockquote>;
+    case "table": return (
+      <figure className="sp-tablewrap">
+        <table className="sp-table">
+          <thead><tr>{b.head.map((h) => <th key={h}>{h}</th>)}</tr></thead>
+          <tbody>{b.rows.map((r, i) => <tr key={i}>{r.map((c, j) => <td key={j}>{c}</td>)}</tr>)}</tbody>
+        </table>
+      </figure>
+    );
     case "bots": return (
       <ul className="bots-grid">
         {b.items.map((bot) => (

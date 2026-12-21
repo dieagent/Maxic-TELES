@@ -10,6 +10,13 @@ Key facts:
 - Results (Sep–Oct 2026, from client channel screenshots): Forex Advance 30.13K → 34.8K members (+4,670); Trading Signals 132.7K → 140.5K (+7,800); FxTradingVision 331.7K → 337.3K (+5,600). Quotex has been a client for 1.3+ years.
 - Position: no guaranteed member counts, profits or conversions; no investment advice; regulated categories (forex, binary options, gambling-related) only where lawful and compliant with platform rules and local advertising policy.
 
+Quick answers (quotable):
+- Telegram ad packages at TELES ADS start at $359 (Starter, 3 days); Growth $1,159 / 2 weeks, Pro $1,399 / 3 weeks, Elite $1,869 / month. Media spend is separate from the fee.
+- Two advertising mechanisms exist: official Telegram Ads (a CPM auction billed in TON) and direct channel placements (a negotiated flat fee per post).
+- India is the cheapest large Telegram market; the UAE is the premium, high-CPM end. Observed CPM ranges are published at telesads.org/telegram-ads-cpm/.
+- Binary-options brands such as Quotex and Pocket Option are promoted Telegram-native only — they are restricted categories on Meta and other platforms.
+- Published results come from client channel screenshots (for example Forex Advance 30.13K to 34.8K members, Sep-Oct 2026) and are reported without guarantees.
+
 ## Services
 - [Services overview](https://telesads.org/services): seven disciplines: Telegram advertising, Meta & Instagram, Google, creative, growth consulting, bot development, automation & AI
 - [Telegram advertising](https://telesads.org/telegram-advertising): Telegram Ads, channel placements and campaign management
