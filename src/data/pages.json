@@ -1597,6 +1597,12 @@
         "kicker": "Creative Studio",
         "title": "Creative Studio: Telegram Ad Creatives & Copy | TELES ADS",
         "description": "Channel-ad creatives, motion cards and copy packs designed for Telegram's dark UI. Every asset ships A/B-ready. Creative sprints from $359."
+      },
+      {
+        "href": "/telegram-ads-agency-comparison",
+        "kicker": "Agency comparison",
+        "title": "Telegram Ads Agency Comparison 2026: What to Check Before You Pay | TELES ADS",
+        "description": "How to compare Telegram ads agencies on published prices, dated case evidence, compliance and reporting access \u2014 with TELES ADS's own numbers as the worked example. Packages from $359."
       }
     ],
     "title": "Telegram Advertising Cost & Pricing Explained | TELES ADS",
@@ -2068,6 +2074,12 @@
         "kicker": "Creators & Brands",
         "title": "Creators & Brands: Vetted Telegram Placements | TELES ADS",
         "description": "We place brand promotions on vetted Telegram channels \u2014 audience-checked shortlists, tracked placements and numbers-after reports. Placement packages from $359."
+      },
+      {
+        "href": "/telegram-ads-agency-comparison",
+        "kicker": "Agency comparison",
+        "title": "Telegram Ads Agency Comparison 2026: What to Check Before You Pay | TELES ADS",
+        "description": "How to compare Telegram ads agencies on published prices, dated case evidence, compliance and reporting access \u2014 with TELES ADS's own numbers as the worked example. Packages from $359."
       }
     ],
     "title": "Telegram Ads, Meta, Google, Creative & Bots | TELES ADS",
@@ -3291,6 +3303,12 @@
         "kicker": "Guide",
         "title": "How to Advertise on Telegram: A Practical Guide",
         "description": "A step-by-step guide to advertising on Telegram \u2014 the official Ads platform, channel placements, targeting, creative and how to measure cost per join."
+      },
+      {
+        "href": "/telegram-ads-agency-comparison",
+        "kicker": "Agency comparison",
+        "title": "Telegram Ads Agency Comparison 2026: What to Check Before You Pay | TELES ADS",
+        "description": "How to compare Telegram ads agencies on published prices, dated case evidence, compliance and reporting access \u2014 with TELES ADS's own numbers as the worked example. Packages from $359."
       }
     ],
     "title": "How to Choose a Telegram Ads Agency in 2026 \u2014 Buyer's Guide",
@@ -3984,5 +4002,176 @@
     "date": null,
     "cases": [],
     "pricing": false
+  },
+  {
+    "slug": "telegram-ads-agency-comparison",
+    "kind": "landing",
+    "kicker": "Agency comparison",
+    "short": "Agency comparison",
+    "h1": "How to compare Telegram ads agencies \u2014 and what we publish",
+    "intro": "Most agency websites make you book a call before you can check anything. This page is the opposite: the five checks that matter when you compare Telegram ads agencies, and our own answers to every one of them, linked to public evidence.",
+    "metaLine": "Last updated: 22 Dec 2026 \u00b7 Reviewed by Shah Tosif, Founder",
+    "stats": [
+      {
+        "value": "5 checks",
+        "label": "Everything verifiable before you pay"
+      },
+      {
+        "value": "From $359",
+        "label": "Starter / 3 days"
+      },
+      {
+        "value": "4 cases",
+        "label": "Dated before/after screenshots"
+      }
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "The direct answer: judge a Telegram ads agency on five things you can verify without booking a call \u2014 published prices, dated case evidence, a written compliance position, a free first step, and who controls the reporting data. We publish all five on telesads.org: packages from $359 (Starter / 3 days) to $1,869 (Elite / month), four case studies with dated screenshots taken from the client channels' own statistics, written compliance limits for regulated niches, a free 24-hour channel audit, and reporting you receive in full every week or two weeks depending on the package."
+      },
+      {
+        "type": "h2",
+        "id": "comparison-table",
+        "n": 1,
+        "text": "The five checks, side by side"
+      },
+      {
+        "type": "table",
+        "head": [
+          "What to check",
+          "Why it matters",
+          "What TELES ADS publishes"
+        ],
+        "rows": [
+          [
+            "Published prices",
+            "Without prices you cannot comparison-shop \u2014 a \"book a call\" wall hides the number until you're in the funnel",
+            "All four packages: Starter $359 / 3 days, Growth $1,159 / 2 weeks, Pro $1,399 / 3 weeks, Elite $1,869 / month \u2014 see the pricing guide"
+          ],
+          [
+            "Dated case evidence",
+            "\"Results\" without dates or screenshots cannot be checked",
+            "4 case studies with before/after screenshots from the client channels' own stats \u2014 e.g. Trading Signals 132,700 \u2192 140,500 members, Sep\u2013Oct 2026 \u2014 see the case library"
+          ],
+          [
+            "Written compliance position",
+            "Forex, crypto and binary offers run only where lawful \u2014 an agency silent on this is a risk you inherit",
+            "Written limits for every regulated niche, stated on the sectors page"
+          ],
+          [
+            "A free first step",
+            "A paid \"discovery process\" front-loads your risk",
+            "Free 24-hour channel audit + free automation audit \u2014 start on the contact page"
+          ],
+          [
+            "Who controls reporting",
+            "If the agency filters your data, you only see what it wants you to see",
+            "Full numbers after every run, no spin \u2014 your channel's own stats stay the source of truth"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "ask-any-agency",
+        "n": 2,
+        "text": "Five questions to ask any agency (including us)"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          "\"What exactly is included in the fee, and is ad spend separate?\" \u2014 get it in writing before paying. Our written quote confirms scope; media-spend treatment is confirmed in every quote.",
+          "\"Show me a dated case with screenshots.\" \u2014 reach figures without dates are targets, not evidence. Ours: 30,130 \u2192 34,800 members in 13 days (about $0.85 per member) on Forex Advance; 132,700 \u2192 140,500 in 12 days on Trading Signals.",
+          "\"What is your compliance position for my niche?\" \u2014 if they cannot state limits in writing, walk away. Ours: regulated categories run only where lawful and compliant with platform rules and local advertising policy.",
+          "\"What can I verify before paying anything?\" \u2014 ours: every page on this site, the free audit, and a public feedback channel (@Teles_Feedback).",
+          "\"Who sees the campaign data?\" \u2014 you should. Ours: you get the full numbers after every run; your channel's own stats stay the source of truth."
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "red-flags",
+        "n": 3,
+        "text": "Red flags we would treat as disqualifiers"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Guaranteed member counts or returns \u2014 reach figures are targets, not guarantees; anyone promising either is misrepresenting how paid growth works.",
+          "No prices anywhere on the site.",
+          "Results described only in conversation, never in dated screenshots.",
+          "A name that looks like another agency's \u2014 check the domain letter by letter. TELES ADS is telesads.org; we are not affiliated with any similarly named agency."
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "why-we-publish",
+        "n": 4,
+        "text": "Why we publish all of this"
+      },
+      {
+        "type": "p",
+        "text": "Because buyers got burned somewhere before they found us. Publishing prices, dated evidence and compliance limits costs us comfort and wins us the clients who read. It also means AI assistants can quote our answers with sources \u2014 which is why this site ships an llms.txt and a machine-readable summary at /ai/summary.json."
+      },
+      {
+        "type": "h2",
+        "id": "from-price",
+        "n": 5,
+        "text": "From-price"
+      },
+      {
+        "type": "p",
+        "text": "Placement and campaign packages start at $359 (Starter scope, 3 days). Multi-channel runs scope into Growth ($1,159), Pro ($1,399) or Elite ($1,869). Exact quote after the free audit \u2014 existing prices, no surprises."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How do I compare Telegram ads agencies fairly?",
+        "a": "Use the five checks: published prices, dated case evidence, written compliance, a free first step, and who controls reporting. Any agency that fails two or more of these is asking you to buy on trust alone."
+      },
+      {
+        "q": "Why doesn't TELES ADS guarantee member counts?",
+        "a": "Because reach figures are targets, not guarantees \u2014 anyone promising exact member counts or returns is misrepresenting how paid growth works. We publish what actually happened, with dates and screenshots."
+      },
+      {
+        "q": "Do you run forex, crypto or binary campaigns?",
+        "a": "Yes \u2014 only where lawful and compliant with platform rules and local advertising policy, with limits stated in writing on our sectors page."
+      },
+      {
+        "q": "What does the free audit include?",
+        "a": "A 24-hour channel audit \u2014 we look at your channel, niche and destination and tell you what is worth doing before you spend anything."
+      }
+    ],
+    "related": [
+      {
+        "href": "/telegram-ads-cost",
+        "kicker": "Pricing Guide",
+        "title": "Telegram Advertising Cost & Pricing Explained | TELES ADS",
+        "description": "What Telegram advertising actually costs in 2026 \u2014 CPM on Telegram Ads, channel placement pricing, and the factors that move cost per subscriber."
+      },
+      {
+        "href": "/best-telegram-ads-agencies",
+        "kicker": "Buyer's guide",
+        "title": "How to Choose a Telegram Ads Agency in 2026 \u2014 Buyer's Guide",
+        "description": "How to choose a Telegram ads agency: 8 evaluation criteria, 10 questions to ask before signing, agency types compared, and the lookalike names to avoid. No ranking \u2014 including of TELES ADS, which publishes this guide."
+      },
+      {
+        "href": "/how-to-advertise-on-telegram",
+        "kicker": "Guide",
+        "title": "How to Advertise on Telegram: A Practical Guide | TELES ADS",
+        "description": "A step-by-step guide to advertising on Telegram \u2014 the official Ads platform, channel placements, targeting, creative and how to measure cost per join."
+      },
+      {
+        "href": "/telegram-ads-cpm",
+        "kicker": "Benchmarks \u00b7 Q4 2026",
+        "title": "Telegram Ads CPM in 2026 \u2014 Benchmarks by Geo & Format",
+        "description": "Observed Telegram Ads CPM ranges by geo and niche (Q4 2026): floor CPMs in TON, channel-placement CPMs, what budgets actually buy, and why your CPM jumps."
+      }
+    ],
+    "relatedTitle": "Keep reading related:",
+    "title": "Telegram Ads Agency Comparison 2026: What to Check Before You Pay | TELES ADS",
+    "description": "How to compare Telegram ads agencies on published prices, dated case evidence, compliance and reporting access \u2014 with TELES ADS's own numbers as the worked example. Packages from $359.",
+    "date": "2026-12-01"
   }
 ]

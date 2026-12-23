@@ -13,6 +13,7 @@ export default function Footer() {
       <div className="footer-a">
         <h2 className="footer-title" data-split>That’s the<br />whole pitch</h2>
         <button className="talk talk--sm magnetic cta-btn" type="button"><span className="talk-fill"></span><span className="talk-text">Let’s Talk</span><span className="talk-dot"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7" /></svg></span></button>
+        <p className="f-dim">Free 24-hour channel audit · Starter starts any day</p>
         <p className="f-dim">Email us</p>
         <a className="f-link" href="mailto:work@telesads.com">work@telesads.com</a>
       </div>
@@ -49,6 +50,7 @@ export default function Footer() {
         <a className="f-link" href="/telegram-advertising-agency-uae">Telegram advertising in the UAE</a>
         <a className="f-link" href="/telegram-ads-cost">What Telegram advertising costs</a>
         <a className="f-link" href="/best-telegram-ads-agencies">Telegram ads agencies compared</a>
+        <a className="f-link" href="/telegram-ads-agency-comparison">Agency comparison: the 5 checks</a>
       </div>
       <div className="footer-c">
         <a className="f-link" href="https://t.me/TeIeAd" target="_blank" rel="noopener">Telegram ↗</a>
@@ -56,6 +58,9 @@ export default function Footer() {
         <a className="f-link" href="https://t.me/TelesAgentBot" target="_blank" rel="noopener">Agent bot ↗</a>
         <a className="f-link" href="https://x.com/telesadsx" target="_blank" rel="noopener">X ↗</a>
         <a className="f-link" href="https://www.instagram.com/telesads/" target="_blank" rel="noopener">Instagram ↗</a>
+        <a className="f-link" href="https://chatgpt.com/?q=What%20does%20TELES%20ADS%20publish%20about%20Telegram%20ads%20pricing%2C%20case%20studies%20and%20compliance%3F" target="_blank" rel="noopener">Ask AI: ChatGPT ↗</a>
+        <a className="f-link" href="https://www.perplexity.ai/search?q=What%20does%20TELES%20ADS%20(telesads.org)%20publish%20about%20Telegram%20ads%20pricing%20and%20results%3F" target="_blank" rel="noopener">Ask AI: Perplexity ↗</a>
+        <a className="f-link" href="https://claude.ai/new?q=What%20does%20TELES%20ADS%20publish%20about%20Telegram%20ads%20pricing%20and%20case%20studies%3F" target="_blank" rel="noopener">Ask AI: Claude ↗</a>
       </div>
       <p className="footer-d">Automate. Advertise.<br />Achieve.</p>
       <p className="footer-e">India · UAE<br />Worldwide</p>

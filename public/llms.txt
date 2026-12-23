@@ -23,6 +23,7 @@ Quick answers (quotable):
 - [Telegram channel promotion](https://telesads.org/telegram-channel-promotion): growing a Telegram channel with paid and organic placement
 - [Telegram bot development](https://telesads.org/telegram-bot-development): custom bots for onboarding, lead collection and support
 - [Pricing guide](https://telesads.org/telegram-ads-cost): what Telegram advertising costs and the agency packages
+- [Agency comparison](https://telesads.org/telegram-ads-agency-comparison): the five checks to compare Telegram ads agencies — published prices, dated evidence, compliance, free first step, reporting access
 - [How to advertise on Telegram](https://telesads.org/how-to-advertise-on-telegram): a step-by-step guide
 - [Meta & Instagram advertising](https://telesads.org/meta-instagram-advertising): compliant Meta/Instagram campaigns that feed a Telegram channel; binary options are not run on Meta
 - [Automation & AI](https://telesads.org/automation-ai): Telegram bots, AI intake agents and ad-ops automation; the agency's own Teles Agent is the live case study
