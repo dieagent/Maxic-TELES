@@ -19,38 +19,38 @@ export default function Footer() {
       </div>
       <div className="footer-b">
         <p className="f-dim">Main menu</p>
-        <a className="f-link" href="/services">Services</a>
-        <a className="f-link" href="/sectors">Sectors</a>
-        <a className="f-link" href="/work">Work</a>
-        <a className="f-link" href="/case-studies">Case studies</a>
-        <a className="f-link" href="/about">About us</a>
-        <a className="f-link" href="/telegram-ads-cost">Pricing guide</a>
-        <a className="f-link" href="/how-to-advertise-on-telegram">How-to guide</a>
-        <a className="f-link" href="/agent">TELES Agent (beta)</a>
-        <a className="f-link" href="/blog">Insights</a>
-        <a className="f-link" href="/contact">Contact</a>
-        <a className="f-link" href="/privacy-policy">Privacy policy</a>
+        <a className="f-link" href="/services/">Services</a>
+        <a className="f-link" href="/sectors/">Sectors</a>
+        <a className="f-link" href="/work/">Work</a>
+        <a className="f-link" href="/case-studies/">Case studies</a>
+        <a className="f-link" href="/about/">About us</a>
+        <a className="f-link" href="/telegram-ads-cost/">Pricing guide</a>
+        <a className="f-link" href="/how-to-advertise-on-telegram/">How-to guide</a>
+        <a className="f-link" href="/agent/">TELES Agent (beta)</a>
+        <a className="f-link" href="/blog/">Insights</a>
+        <a className="f-link" href="/contact/">Contact</a>
+        <a className="f-link" href="/privacy-policy/">Privacy policy</a>
       </div>
       <div className="footer-x">
         <p className="f-dim">Advertising</p>
-        <a className="f-link" href="/telegram-advertising">Telegram Advertising</a>
-        <a className="f-link" href="/telegram-channel-promotion">Channel Promotion</a>
-        <a className="f-link" href="/telegram-bot-development">Bot Development</a>
-        <a className="f-link" href="/trading-ads">Trading Ads</a>
-        <a className="f-link" href="/forex-ads">Forex Ads</a>
-        <a className="f-link" href="/crypto-ads">Crypto Ads</a>
-        <a className="f-link" href="/binary-trading-ads">Binary Trading Ads</a>
-        <a className="f-link" href="/quotex-ads">Quotex Ads</a>
-        <a className="f-link" href="/pocket-option-ads">Pocket Option Ads</a>
+        <a className="f-link" href="/telegram-advertising/">Telegram Advertising</a>
+        <a className="f-link" href="/telegram-channel-promotion/">Channel Promotion</a>
+        <a className="f-link" href="/telegram-bot-development/">Bot Development</a>
+        <a className="f-link" href="/trading-ads/">Trading Ads</a>
+        <a className="f-link" href="/forex-ads/">Forex Ads</a>
+        <a className="f-link" href="/crypto-ads/">Crypto Ads</a>
+        <a className="f-link" href="/binary-trading-ads/">Binary Trading Ads</a>
+        <a className="f-link" href="/quotex-ads/">Quotex Ads</a>
+        <a className="f-link" href="/pocket-option-ads/">Pocket Option Ads</a>
       </div>
       <div className="footer-x">
         <p className="f-dim">Guides</p>
-        <a className="f-link" href="/telegram-ads-cpm">Telegram Ads CPM in 2026</a>
-        <a className="f-link" href="/telegram-advertising-agency-india">Telegram advertising in India</a>
-        <a className="f-link" href="/telegram-advertising-agency-uae">Telegram advertising in the UAE</a>
-        <a className="f-link" href="/telegram-ads-cost">What Telegram advertising costs</a>
-        <a className="f-link" href="/best-telegram-ads-agencies">Telegram ads agencies compared</a>
-        <a className="f-link" href="/telegram-ads-agency-comparison">Agency comparison: the 5 checks</a>
+        <a className="f-link" href="/telegram-ads-cpm/">Telegram Ads CPM in 2026</a>
+        <a className="f-link" href="/telegram-advertising-agency-india/">Telegram advertising in India</a>
+        <a className="f-link" href="/telegram-advertising-agency-uae/">Telegram advertising in the UAE</a>
+        <a className="f-link" href="/telegram-ads-cost/">What Telegram advertising costs</a>
+        <a className="f-link" href="/best-telegram-ads-agencies/">Telegram ads agencies compared</a>
+        <a className="f-link" href="/telegram-ads-agency-comparison/">Agency comparison: the 5 checks</a>
       </div>
       <div className="footer-c">
         <a className="f-link" href="https://t.me/TeIeAd" target="_blank" rel="noopener">Telegram ↗</a>

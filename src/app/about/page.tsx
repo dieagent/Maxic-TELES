@@ -12,7 +12,7 @@ export default function About() {
   return (
     <Shell page="about" current="/about">
       <JsonLd data={graph(webpage("/about", title, description, "AboutPage"), breadcrumb([["Home", "/"], ["About", "/about"]]), faqPage(pageFaqs.about),
-        { "@type": "Person", "@id": "https://telesads.org/#shah-tosif", name: "Shah Tosif", jobTitle: "Founder", worksFor: { "@id": "https://telesads.org/#organization" },
+        { "@type": "Person", "@id": "https://telesads.org/#shah-tosif", name: "Shah Tosif", jobTitle: "Founder", url: "https://telesads.org/about/", sameAs: ["https://t.me/irugy"], worksFor: { "@id": "https://telesads.org/#organization" },
           image: "https://telesads.org/team/teles-team-shah-tosif-founder-512.webp",
           description: "Founder of TELES ADS, a Telegram-first advertising agency serving India, the UAE and clients worldwide." })} />
       <AboutBody />

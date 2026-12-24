@@ -110,15 +110,15 @@ export default function AboutBody() {
         </div>
         <div className="team-grid">
           <article className="member" data-bio="Owner of TELES ADS.|For new campaigns and partnerships, message the team at @TeIeAd on Telegram.">
-            <div className="member-photo"><img src="/assets/about/team-owner.jpg" alt="Photo placeholder" width="600" height="720" loading="lazy" /></div>
+            <div className="member-photo"><img src="/assets/about/team-owner.jpg" alt="Shah Tosif, founder of TELES ADS" width="600" height="720" loading="lazy" /></div>
             <h3>@irugy</h3><p>Owner</p>
           </article>
           <article className="member" data-bio="Manager at TELES ADS.|Your contact for campaign questions, onboarding and keeping projects on track.">
-            <div className="member-photo"><img src="/assets/about/team-manager.jpg" alt="Photo placeholder" width="600" height="720" loading="lazy" /></div>
+            <div className="member-photo"><img src="/assets/about/team-manager.jpg" alt="TELES ADS team manager" width="600" height="720" loading="lazy" /></div>
             <h3>@ExpertsAd</h3><p>Manager</p>
           </article>
           <article className="member" data-bio="Part of the TELES ADS team.|You can also reach the team as @TelesAdAgent and @TelesAgent on Telegram.">
-            <div className="member-photo"><img src="/assets/about/team-member.jpg" alt="Photo placeholder" width="600" height="720" loading="lazy" /></div>
+            <div className="member-photo"><img src="/assets/about/team-member.jpg" alt="TELES ADS team member" width="600" height="720" loading="lazy" /></div>
             <h3>@TelesTeam1</h3><p>Team</p>
           </article>
         </div>

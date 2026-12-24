@@ -87,11 +87,12 @@ export const offers: Json = {
 };
 
 export function webpage(path: string, name: string, description: string, kind = "WebPage"): Json {
-  return { "@type": kind, "@id": `${DOMAIN}${path}#webpage`, url: DOMAIN + path, name, description, isPartOf: { "@id": `${DOMAIN}/#website` }, about: { "@id": ORG_ID }, inLanguage: "en" };
+  const norm = path === "/" ? "/" : (path.endsWith("/") ? path : path + "/");
+  return { "@type": kind, "@id": `${DOMAIN}${norm}#webpage`, url: DOMAIN + norm, name, description, isPartOf: { "@id": `${DOMAIN}/#website` }, about: { "@id": ORG_ID }, inLanguage: "en" };
 }
 
 export function breadcrumb(items: [string, string][]): Json {
-  return { "@type": "BreadcrumbList", itemListElement: items.map(([name, path], i) => ({ "@type": "ListItem", position: i + 1, name, item: DOMAIN + path })) };
+  return { "@type": "BreadcrumbList", itemListElement: items.map(([name, path], i) => ({ "@type": "ListItem", position: i + 1, name, item: DOMAIN + (path === "/" ? "/" : (path.endsWith("/") ? path : path + "/")) })) };
 }
 
 export function faqPage(faqs: { q: string; a: string }[]): Json {

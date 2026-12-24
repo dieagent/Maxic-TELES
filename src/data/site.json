@@ -1,454 +1,454 @@
 {
- "clients": [
-  {
-   "slug": "forex-advance",
-   "name": "Forex Advance",
-   "color": "#1A54E4",
-   "bg": "#DCE8FF",
-   "initials": "FA",
-   "category": "Forex \u00b7 Meta + Telegram Ads",
-   "caseStudy": true
-  },
-  {
-   "slug": "trading-signals",
-   "name": "Trading Signals",
-   "color": "#1E9E5A",
-   "bg": "#DFF5E8",
-   "initials": "TS",
-   "category": "Trading signals \u00b7 Telegram Ads",
-   "caseStudy": true
-  },
-  {
-   "slug": "fxtradingvision",
-   "name": "FxTradingVision",
-   "color": "#9B2FA8",
-   "bg": "#FDE1FD",
-   "initials": "FX",
-   "category": "Forex \u00b7 Elite campaign",
-   "caseStudy": true
-  },
-  {
-   "slug": "quotex",
-   "name": "Quotex",
-   "color": "#E07B00",
-   "bg": "#FFE9C7",
-   "initials": "QX",
-   "category": "Binary trading \u00b7 Long-term client",
-   "caseStudy": true
-  },
-  {
-   "slug": "gtmofx",
-   "name": "GTmoFx",
-   "color": "#FF5C00",
-   "bg": "#F9E2E1",
-   "initials": "GT",
-   "category": "Forex \u00b7 Repeat client",
-   "caseStudy": false
-  },
-  {
-   "slug": "forex-gold-analysis",
-   "name": "Forex Gold Analysis",
-   "color": "#B88A00",
-   "bg": "#FFF1B8",
-   "initials": "FG",
-   "category": "Forex & gold \u00b7 Telegram Ads",
-   "caseStudy": false
-  },
-  {
-   "slug": "flexx-trading",
-   "name": "Flexx Trading",
-   "color": "#E0431A",
-   "bg": "#FFD9CC",
-   "initials": "FL",
-   "category": "Quotex trading \u00b7 Telegram Ads",
-   "caseStudy": false
-  },
-  {
-   "slug": "lc-trader",
-   "name": "LC Trader",
-   "color": "#0E8FA8",
-   "bg": "#D9F2F7",
-   "initials": "LC",
-   "category": "Binary trading \u00b7 Telegram Ads",
-   "caseStudy": false
-  },
-  {
-   "slug": "trippatrading",
-   "name": "TrippaTrading",
-   "color": "#3E9E1E",
-   "bg": "#E4FBD4",
-   "initials": "TT",
-   "category": "AI trading bot \u00b7 Telegram Ads",
-   "caseStudy": false
-  },
-  {
-   "slug": "gold-platinum",
-   "name": "Gold Platinum",
-   "color": "#6A3FD6",
-   "bg": "#EDE4FF",
-   "initials": "GP",
-   "category": "Gold trading \u00b7 Telegram Ads",
-   "caseStudy": false
-  },
-  {
-   "slug": "bkc",
-   "name": "Binance Killers",
-   "color": "#D6266A",
-   "bg": "#FFE0EC",
-   "initials": "BK",
-   "category": "Crypto signals \u00b7 Repeat client",
-   "caseStudy": false
-  },
-  {
-   "slug": "a2-trader",
-   "name": "A2 Trader",
-   "color": "#334155",
-   "bg": "#E2E8F0",
-   "initials": "A2",
-   "category": "Forex \u00b7 Telegram Ads",
-   "caseStudy": false
-  }
- ],
- "cases": [
-  {
-   "slug": "forex-advance",
-   "category": "Forex \u00b7 Telegram channel",
-   "when": "Sep 24 \u2013 Oct 6, 2026",
-   "context": "Forex Advance is a forex trading channel on Telegram. Going in, the channel showed 30.13K members and wanted more of the right people: active traders, not dead weight.",
-   "solution": "We ran a 13-day campaign across Meta Ads and Telegram Ads, using one Growth and two Pro packages: landing pages, Facebook and Instagram ads and reach-targeted Telegram placements, with regular performance reports along the way.",
-   "tags": [
-    "Meta Ads",
-    "Telegram Ads (TON)",
-    "Landing page",
-    "Performance reports"
-   ],
-   "stats": [
+  "clients": [
     {
-     "value": "30.13K",
-     "label": "Before"
+      "slug": "forex-advance",
+      "name": "Forex Advance",
+      "color": "#1A54E4",
+      "bg": "#DCE8FF",
+      "initials": "FA",
+      "category": "Forex \u00b7 Meta + Telegram Ads",
+      "caseStudy": true
     },
     {
-     "value": "34.8K",
-     "label": "After"
+      "slug": "trading-signals",
+      "name": "Trading Signals",
+      "color": "#1E9E5A",
+      "bg": "#DFF5E8",
+      "initials": "TS",
+      "category": "Trading signals \u00b7 Telegram Ads",
+      "caseStudy": true
     },
     {
-     "value": "+4,670",
-     "label": "Added"
+      "slug": "fxtradingvision",
+      "name": "FxTradingVision",
+      "color": "#9B2FA8",
+      "bg": "#FDE1FD",
+      "initials": "FX",
+      "category": "Forex \u00b7 Elite campaign",
+      "caseStudy": true
     },
     {
-     "value": "+15.5%",
-     "label": "Growth"
+      "slug": "quotex",
+      "name": "Quotex",
+      "color": "#E07B00",
+      "bg": "#FFE9C7",
+      "initials": "QX",
+      "category": "Binary trading \u00b7 Long-term client",
+      "caseStudy": true
+    },
+    {
+      "slug": "gtmofx",
+      "name": "GTmoFx",
+      "color": "#FF5C00",
+      "bg": "#F9E2E1",
+      "initials": "GT",
+      "category": "Forex \u00b7 Repeat client",
+      "caseStudy": false
+    },
+    {
+      "slug": "forex-gold-analysis",
+      "name": "Forex Gold Analysis",
+      "color": "#B88A00",
+      "bg": "#FFF1B8",
+      "initials": "FG",
+      "category": "Forex & gold \u00b7 Telegram Ads",
+      "caseStudy": false
+    },
+    {
+      "slug": "flexx-trading",
+      "name": "Flexx Trading",
+      "color": "#E0431A",
+      "bg": "#FFD9CC",
+      "initials": "FL",
+      "category": "Quotex trading \u00b7 Telegram Ads",
+      "caseStudy": false
+    },
+    {
+      "slug": "lc-trader",
+      "name": "LC Trader",
+      "color": "#0E8FA8",
+      "bg": "#D9F2F7",
+      "initials": "LC",
+      "category": "Binary trading \u00b7 Telegram Ads",
+      "caseStudy": false
+    },
+    {
+      "slug": "trippatrading",
+      "name": "TrippaTrading",
+      "color": "#3E9E1E",
+      "bg": "#E4FBD4",
+      "initials": "TT",
+      "category": "AI trading bot \u00b7 Telegram Ads",
+      "caseStudy": false
+    },
+    {
+      "slug": "gold-platinum",
+      "name": "Gold Platinum",
+      "color": "#6A3FD6",
+      "bg": "#EDE4FF",
+      "initials": "GP",
+      "category": "Gold trading \u00b7 Telegram Ads",
+      "caseStudy": false
+    },
+    {
+      "slug": "bkc",
+      "name": "Binance Killers",
+      "color": "#D6266A",
+      "bg": "#FFE0EC",
+      "initials": "BK",
+      "category": "Crypto signals \u00b7 Repeat client",
+      "caseStudy": false
+    },
+    {
+      "slug": "a2-trader",
+      "name": "A2 Trader",
+      "color": "#334155",
+      "bg": "#E2E8F0",
+      "initials": "A2",
+      "category": "Forex \u00b7 Telegram Ads",
+      "caseStudy": false
     }
-   ],
-   "value": "$3,957 in package value (1 \u00d7 Growth, 2 \u00d7 Pro) \u00b7 about $0.85 per added member",
-   "quote": null,
-   "shotLabels": [
-    "Before",
-    "After"
-   ],
-   "title": "Forex Advance | TELES ADS case study",
-   "description": "Forex Advance case study: a 13-day Meta and Telegram Ads campaign took the channel from 30.13K to 34.8K members (+4,670).",
-   "story": [
-    "The media mix followed the packages. The Growth package built the landing page and ran two Instagram and Facebook ads to 90\u2013100K of targeted reach; each Pro package added another landing page, a sticker and four more ads across Facebook, Instagram, Google and Meta at 100\u2013120K reach. Telegram Ads placements and Meta campaigns ran side by side over the 13 days, aimed at the same profile: active traders, not member-count padding.",
-    "Reporting ran on the package rhythm \u2014 bi-weekly on Growth, weekly on Pro \u2014 with each report showing what was spent, what it bought and what changed in the channel. Between reports, placements that underperformed got adjusted while the strong ones kept their budget.",
-    "The numbers read plainly: 30.13K before, 34.8K after, about +4,670 members in 13 days \u2014 roughly $0.85 per added member across $3,957 of package value. Counts are as displayed in the channel, so the growth figure includes organic joins and leaves; the campaign's job was to make that number big and relevant, and the before/after screenshots above are unedited."
-   ],
-   "faqs": [
+  ],
+  "cases": [
     {
-     "q": "What did the Forex Advance campaign involve?",
-     "a": "Managed Telegram promotion for a forex signal channel: compliant creative, channel placement mix and official ads targeting, growing the channel from 30.13K to 34.8K members (+4,670) in 13 days, verified by the channel's own statistics."
+      "slug": "forex-advance",
+      "category": "Forex \u00b7 Telegram channel",
+      "when": "Sep 24 \u2013 Oct 6, 2026",
+      "context": "Forex Advance is a forex trading channel on Telegram. Going in, the channel showed 30.13K members and wanted more of the right people: active traders, not dead weight.",
+      "solution": "We ran a 13-day campaign across Meta Ads and Telegram Ads, using one Growth and two Pro packages: landing pages, Facebook and Instagram ads and reach-targeted Telegram placements, with regular performance reports along the way.",
+      "tags": [
+        "Meta Ads",
+        "Telegram Ads (TON)",
+        "Landing page",
+        "Performance reports"
+      ],
+      "stats": [
+        {
+          "value": "30.13K",
+          "label": "Before"
+        },
+        {
+          "value": "34.8K",
+          "label": "After"
+        },
+        {
+          "value": "+4,670",
+          "label": "Added"
+        },
+        {
+          "value": "+15.5%",
+          "label": "Growth"
+        }
+      ],
+      "value": "$3,957 in package value (1 \u00d7 Growth, 2 \u00d7 Pro) \u00b7 about $0.85 per added member",
+      "quote": null,
+      "shotLabels": [
+        "Before",
+        "After"
+      ],
+      "title": "Forex Advance | TELES ADS case study",
+      "description": "Forex Advance case study: a 13-day Meta and Telegram Ads campaign took the channel from 30.13K to 34.8K members (+4,670).",
+      "story": [
+        "The media mix followed the packages. The Growth package built the landing page and ran two Instagram and Facebook ads to 90\u2013100K of targeted reach; each Pro package added another landing page, a sticker and four more ads across Facebook, Instagram, Google and Meta at 100\u2013120K reach. Telegram Ads placements and Meta campaigns ran side by side over the 13 days, aimed at the same profile: active traders, not member-count padding.",
+        "Reporting ran on the package rhythm \u2014 bi-weekly on Growth, weekly on Pro \u2014 with each report showing what was spent, what it bought and what changed in the channel. Between reports, placements that underperformed got adjusted while the strong ones kept their budget.",
+        "The numbers read plainly: 30.13K before, 34.8K after, about +4,670 members in 13 days \u2014 roughly $0.85 per added member across $3,957 of package value. Counts are as displayed in the channel, so the growth figure includes organic joins and leaves; the campaign's job was to make that number big and relevant, and the before/after screenshots above are unedited."
+      ],
+      "faqs": [
+        {
+          "q": "What did the Forex Advance campaign involve?",
+          "a": "Managed Telegram promotion for a forex signal channel: compliant creative, channel placement mix and official ads targeting, growing the channel from 30.13K to 34.8K members (+4,670) in 13 days, verified by the channel's own statistics."
+        },
+        {
+          "q": "Was the growth retained after the campaign?",
+          "a": "The case study documents the campaign window; retention depends on the channel's continued content quality. Ask @TeIeAd for the latest public stats."
+        }
+      ],
+      "headline": "+4,670 members in 13 days"
     },
     {
-     "q": "Was the growth retained after the campaign?",
-     "a": "The case study documents the campaign window; retention depends on the channel's continued content quality. Ask @TeIeAd for the latest public stats."
+      "slug": "trading-signals",
+      "category": "Trading signals \u00b7 Telegram channel",
+      "when": "Sep 30 \u2013 Oct 11, 2026",
+      "context": "Trading Signals is a signals channel that already had a big audience, 132.7K members. At that size, growth gets harder: every new wave of members has to come from a fresh, relevant audience.",
+      "solution": "Three Elite packages over 12 days on Telegram Ads: mixed ads, multiple landing pages and multi-account campaigns, with daily performance reports so the placements could be adjusted as results came in.",
+      "tags": [
+        "Telegram Ads (TON)",
+        "Elite package",
+        "Daily reports"
+      ],
+      "stats": [
+        {
+          "value": "132.7K",
+          "label": "Before"
+        },
+        {
+          "value": "140.5K",
+          "label": "After"
+        },
+        {
+          "value": "+7,800",
+          "label": "Added"
+        },
+        {
+          "value": "+5.9%",
+          "label": "Growth"
+        }
+      ],
+      "value": "$5,607 in package value (3 \u00d7 Elite) \u00b7 about $0.72 per added member",
+      "quote": null,
+      "shotLabels": [
+        "Before",
+        "After"
+      ],
+      "title": "Trading Signals | TELES ADS case study",
+      "description": "Trading Signals case study: three Elite packages on Telegram Ads grew the channel from 132.7K to 140.5K members (+7,800).",
+      "story": [
+        "Three Elite packages ran over 12 days, each with mixed ads, multiple landing pages and multi-account campaigns \u2014 that's what the Elite tier buys, and it's also why the budget stays verifiable: every package has a fixed scope.",
+        "Because the channel already sat at 132.7K members, the targeting aimed wide-but-relevant: fresh trader audiences rather than the same pools the channel had already absorbed. Daily reports tracked each ad's contribution so spend could shift mid-campaign toward what produced joins, not just clicks.",
+        "The result, about $0.72 per added member across $5,607 of package value, is the economy of a scale campaign done honestly: no guaranteed counts, just reach, relevance and adjustment while the numbers came in. At 132.7K, even percentage-small growth is thousands of real traders."
+      ],
+      "faqs": [
+        {
+          "q": "How large was the Trading Signals campaign?",
+          "a": "The channel grew from 132.7K to 140.5K members (+7,800) in 12 days \u2014 at that scale, placement curation and frequency control matter more than raw budget."
+        },
+        {
+          "q": "Is a +7,800 member result repeatable for any channel?",
+          "a": "No \u2014 results depend on niche, creative, landing experience and budget. Reach figures in proposals are targets, not guarantees."
+        }
+      ],
+      "headline": "+7,800 members in 12 days"
+    },
+    {
+      "slug": "fxtradingvision",
+      "category": "Forex \u00b7 Telegram channel",
+      "when": "Sep 22 \u2013 Oct 13, 2026",
+      "context": "FxTradingVision is one of the largest forex channels we work with, at 331.7K members. For a channel this big, the job is steady, quality growth on top of an existing audience.",
+      "solution": "Three Elite packages over three weeks: six mixed ads per package, multiple landing pages and multi-account ads, with daily reporting throughout.",
+      "tags": [
+        "Elite package",
+        "Mixed ads",
+        "Landing pages",
+        "Daily reports"
+      ],
+      "stats": [
+        {
+          "value": "331.7K",
+          "label": "Before"
+        },
+        {
+          "value": "337.3K",
+          "label": "After"
+        },
+        {
+          "value": "+5,600",
+          "label": "Added"
+        },
+        {
+          "value": "+1.7%",
+          "label": "Growth"
+        }
+      ],
+      "value": "$5,607 in package value (3 \u00d7 Elite) \u00b7 about $1.00 per added member",
+      "quote": null,
+      "shotLabels": [
+        "Before",
+        "After"
+      ],
+      "title": "FxTradingVision | TELES ADS case study",
+      "description": "FxTradingVision case study: three weeks of Elite campaigns took a 331.7K-member forex channel to 337.3K (+5,600).",
+      "story": [
+        "At 331.7K members, FxTradingVision is one of the largest channels we work with, and the brief was accordingly different: steady, quality growth without disturbing an audience that already works.",
+        "Three Elite packages ran across three weeks \u2014 six mixed ads per package, multiple landing pages, multi-account ads \u2014 with daily reporting throughout. The long window mattered more than speed: three weeks of monitored placements beats one loud week.",
+        "About $1.00 per added member across $5,607 in package value is the honest headline. For a channel this size the per-join math matters less than the join quality, which is exactly what the landing pages and creative filtered for."
+      ],
+      "faqs": [
+        {
+          "q": "What made the FxTradingVision campaign notable?",
+          "a": "Its scale: 331.7K to 337.3K members (+5,600) in three weeks on a channel that already had six-figure membership, where growth is hardest."
+        },
+        {
+          "q": "How long do campaigns like this run?",
+          "a": "Three weeks for this engagement; monthly retainers suit channels that want continuous managed growth."
+        }
+      ],
+      "headline": "+5,600 members in 3 weeks"
+    },
+    {
+      "slug": "quotex",
+      "category": "Binary trading \u00b7 Long-term client",
+      "when": "2025 \u2013 2026",
+      "context": "Quotex is one of the big binary trading channels on Telegram. They first came to us for a campaign and stayed: by June 2026 we had been running their Telegram advertising for more than 1.3 years.",
+      "solution": "Campaign after campaign of targeted Telegram advertising, with transparent reporting on every run. Over time that turned into the kind of client relationship we built TELES ADS for.",
+      "tags": [
+        "Telegram Ads",
+        "Repeat campaigns",
+        "Performance reports"
+      ],
+      "stats": [
+        {
+          "value": "1.3+ yrs",
+          "label": "Together"
+        }
+      ],
+      "value": null,
+      "quote": {
+        "text": "Excellent service from @telesads. The results exceeded our expectations, and @AiTelesAdBot made the entire advertising process smooth and transparent. Highly recommended.",
+        "by": "Founder, @quotex"
+      },
+      "shotLabels": [
+        "The feedback",
+        "The channel"
+      ],
+      "title": "Quotex | TELES ADS case study",
+      "description": "Quotex case study: 1.3+ years of Telegram advertising for a big binary trading channel, in the founder's own words.",
+      "story": [
+        "Quotex came for a campaign and stayed \u2014 by June 2026 we had run their Telegram advertising for more than 1.3 years. Long-term clients change the job: less launch, more rhythm \u2014 campaign after campaign, each with its own report and its own lessons applied to the next.",
+        "Repeat work only makes sense if reporting stays transparent, so every run ships the same summary: what was bought, what it produced, what we'd change. That discipline is also why the relationship survived the boring parts \u2014 declined ads, queue delays, category rule changes \u2014 without surprises.",
+        "There's no single before/after number to headline here, and that's the point: the deliverable isn't one spike, it's a channel that keeps growing on schedule with a partner who answers messages. The tags tell the mechanism; the packages page tells the pricing."
+      ],
+      "faqs": [
+        {
+          "q": "How long has TELES ADS worked with Quotex?",
+          "a": "The retainer has run for 1.3+ years, with the client founder's testimonial published on the case study page."
+        },
+        {
+          "q": "What does a long-term retainer include?",
+          "a": "Continuous compliant campaign management across geos, creative rotation, placement negotiation and reporting \u2014 structured around the client's regulatory constraints."
+        }
+      ],
+      "headline": "Client for 1.3+ years"
     }
-   ],
-   "headline": "+4,670 members in 13 days"
-  },
-  {
-   "slug": "trading-signals",
-   "category": "Trading signals \u00b7 Telegram channel",
-   "when": "Sep 30 \u2013 Oct 11, 2026",
-   "context": "Trading Signals is a signals channel that already had a big audience, 132.7K members. At that size, growth gets harder: every new wave of members has to come from a fresh, relevant audience.",
-   "solution": "Three Elite packages over 12 days on Telegram Ads: mixed ads, multiple landing pages and multi-account campaigns, with daily performance reports so the placements could be adjusted as results came in.",
-   "tags": [
-    "Telegram Ads (TON)",
-    "Elite package",
-    "Daily reports"
-   ],
-   "stats": [
+  ],
+  "packages": [
     {
-     "value": "132.7K",
-     "label": "Before"
+      "name": "Starter",
+      "price": 359,
+      "per": "3 days",
+      "summary": "3 Telegram campaigns with 40\u201380K target reach each, 2 Instagram ads, 1 banner ad on the TELES ADS website, performance report over 4 days.",
+      "features": [
+        "3 Telegram campaigns, 40\u201380K target reach each",
+        "2 Instagram ads",
+        "1 banner ad on our website",
+        "Performance report over 4 days"
+      ],
+      "style": "hot"
     },
     {
-     "value": "140.5K",
-     "label": "After"
+      "name": "Growth",
+      "price": 1159,
+      "per": "2 weeks",
+      "summary": "1 landing page, 2 Instagram and Facebook ads, 90\u2013100K target reach, bi-weekly performance report.",
+      "features": [
+        "1 landing page",
+        "2 Instagram and Facebook ads",
+        "90\u2013100K target reach",
+        "Bi-weekly performance report"
+      ],
+      "style": ""
     },
     {
-     "value": "+7,800",
-     "label": "Added"
+      "name": "Pro",
+      "price": 1399,
+      "per": "3 weeks",
+      "summary": "Landing page and sticker, 4 ads across Facebook, Instagram, Google and Meta, 100\u2013120K target reach, weekly performance report.",
+      "features": [
+        "Landing page and sticker",
+        "4 ads across Facebook, Instagram, Google and Meta",
+        "100\u2013120K target reach",
+        "Weekly performance report"
+      ],
+      "style": ""
     },
     {
-     "value": "+5.9%",
-     "label": "Growth"
+      "name": "Elite",
+      "price": 1869,
+      "per": "month",
+      "summary": "6 mixed ads across platforms, 4 landing pages, multi-account ads, 500\u2013600K target reach, targeted campaigns, daily performance report.",
+      "features": [
+        "6 mixed ads across platforms",
+        "4 landing pages, multi-account ads",
+        "500\u2013600K target reach",
+        "Targeted campaigns, daily report"
+      ],
+      "style": "ink"
     }
-   ],
-   "value": "$5,607 in package value (3 \u00d7 Elite) \u00b7 about $0.72 per added member",
-   "quote": null,
-   "shotLabels": [
-    "Before",
-    "After"
-   ],
-   "title": "Trading Signals | TELES ADS case study",
-   "description": "Trading Signals case study: three Elite packages on Telegram Ads grew the channel from 132.7K to 140.5K members (+7,800).",
-   "story": [
-    "Three Elite packages ran over 12 days, each with mixed ads, multiple landing pages and multi-account campaigns \u2014 that's what the Elite tier buys, and it's also why the budget stays verifiable: every package has a fixed scope.",
-    "Because the channel already sat at 132.7K members, the targeting aimed wide-but-relevant: fresh trader audiences rather than the same pools the channel had already absorbed. Daily reports tracked each ad's contribution so spend could shift mid-campaign toward what produced joins, not just clicks.",
-    "The result, about $0.72 per added member across $5,607 of package value, is the economy of a scale campaign done honestly: no guaranteed counts, just reach, relevance and adjustment while the numbers came in. At 132.7K, even percentage-small growth is thousands of real traders."
-   ],
-   "faqs": [
+  ],
+  "homeFaqs": [
     {
-     "q": "How large was the Trading Signals campaign?",
-     "a": "The channel grew from 132.7K to 140.5K members (+7,800) in 12 days \u2014 at that scale, placement curation and frequency control matter more than raw budget."
+      "q": "Which platforms do you advertise on?",
+      "a": "Telegram is our core. We also run Meta (Facebook and Instagram) and Google campaigns, and handle the creative and landing pages they need."
     },
     {
-     "q": "Is a +7,800 member result repeatable for any channel?",
-     "a": "No \u2014 results depend on niche, creative, landing experience and budget. Reach figures in proposals are targets, not guarantees."
+      "q": "Do you guarantee results?",
+      "a": "No. Results depend on niche, offer, creative, audience, budget and platform conditions. We don\u2019t guarantee returns, member counts or conversions, and we don\u2019t give investment advice. We do promise honest, verifiable reporting."
+    },
+    {
+      "q": "Do you work with trading and crypto projects?",
+      "a": "Yes, it\u2019s a big part of what we do, but only where the offer is lawful and compliant with platform rules and local advertising policy. No misleading claims, no guaranteed-profit language."
+    },
+    {
+      "q": "Where are you based?",
+      "a": "We have representation in India and the UAE and work with clients worldwide. Telegram is borderless, so we plan campaigns around where your audience is."
+    },
+    {
+      "q": "Can you build a Telegram bot for us?",
+      "a": "Yes. We build custom bots for onboarding, lead collection, qualification and support, plus the automation and reporting around them."
+    },
+    {
+      "q": "Which niches do you cover?",
+      "a": "Forex, crypto and Web3, trading communities, arbitrage and finance, SaaS, creators and e-commerce. Regulated categories run only where lawful."
+    },
+    {
+      "q": "How do we start?",
+      "a": "Send us a brief on Telegram: what you\u2019re growing, who it\u2019s for and your budget range. We\u2019ll come back with a plan."
     }
-   ],
-   "headline": "+7,800 members in 12 days"
-  },
-  {
-   "slug": "fxtradingvision",
-   "category": "Forex \u00b7 Telegram channel",
-   "when": "Sep 22 \u2013 Oct 13, 2026",
-   "context": "FxTradingVision is one of the largest forex channels we work with, at 331.7K members. For a channel this big, the job is steady, quality growth on top of an existing audience.",
-   "solution": "Three Elite packages over three weeks: six mixed ads per package, multiple landing pages and multi-account ads, with daily reporting throughout.",
-   "tags": [
-    "Elite package",
-    "Mixed ads",
-    "Landing pages",
-    "Daily reports"
-   ],
-   "stats": [
+  ],
+  "landingNav": [
     {
-     "value": "331.7K",
-     "label": "Before"
+      "slug": "telegram-advertising",
+      "label": "Telegram Advertising"
     },
     {
-     "value": "337.3K",
-     "label": "After"
+      "slug": "telegram-channel-promotion",
+      "label": "Channel Promotion"
     },
     {
-     "value": "+5,600",
-     "label": "Added"
+      "slug": "telegram-bot-development",
+      "label": "Bot Development"
     },
     {
-     "value": "+1.7%",
-     "label": "Growth"
+      "slug": "trading-ads",
+      "label": "Trading Ads"
+    },
+    {
+      "slug": "forex-ads",
+      "label": "Forex Ads"
+    },
+    {
+      "slug": "crypto-ads",
+      "label": "Crypto Ads"
+    },
+    {
+      "slug": "binary-trading-ads",
+      "label": "Binary Trading Ads"
+    },
+    {
+      "slug": "quotex-ads",
+      "label": "Quotex Ads"
+    },
+    {
+      "slug": "pocket-option-ads",
+      "label": "Pocket Option Ads"
+    },
+    {
+      "slug": "telegram-ads-cost",
+      "label": "Pricing Guide"
+    },
+    {
+      "slug": "how-to-advertise-on-telegram",
+      "label": "How-To Guide"
     }
-   ],
-   "value": "$5,607 in package value (3 \u00d7 Elite) \u00b7 about $1.00 per added member",
-   "quote": null,
-   "shotLabels": [
-    "Before",
-    "After"
-   ],
-   "title": "FxTradingVision | TELES ADS case study",
-   "description": "FxTradingVision case study: three weeks of Elite campaigns took a 331.7K-member forex channel to 337.3K (+5,600).",
-   "story": [
-    "At 331.7K members, FxTradingVision is one of the largest channels we work with, and the brief was accordingly different: steady, quality growth without disturbing an audience that already works.",
-    "Three Elite packages ran across three weeks \u2014 six mixed ads per package, multiple landing pages, multi-account ads \u2014 with daily reporting throughout. The long window mattered more than speed: three weeks of monitored placements beats one loud week.",
-    "About $1.00 per added member across $5,607 in package value is the honest headline. For a channel this size the per-join math matters less than the join quality, which is exactly what the landing pages and creative filtered for."
-   ],
-   "faqs": [
-    {
-     "q": "What made the FxTradingVision campaign notable?",
-     "a": "Its scale: 331.7K to 337.3K members (+5,600) in three weeks on a channel that already had six-figure membership, where growth is hardest."
-    },
-    {
-     "q": "How long do campaigns like this run?",
-     "a": "Three weeks for this engagement; monthly retainers suit channels that want continuous managed growth."
-    }
-   ],
-   "headline": "+5,600 members in 3 weeks"
-  },
-  {
-   "slug": "quotex",
-   "category": "Binary trading \u00b7 Long-term client",
-   "when": "2025 \u2013 2026",
-   "context": "Quotex is one of the big binary trading channels on Telegram. They first came to us for a campaign and stayed: by June 2026 we had been running their Telegram advertising for more than 1.3 years.",
-   "solution": "Campaign after campaign of targeted Telegram advertising, with transparent reporting on every run. Over time that turned into the kind of client relationship we built TELES ADS for.",
-   "tags": [
-    "Telegram Ads",
-    "Repeat campaigns",
-    "Performance reports"
-   ],
-   "stats": [
-    {
-     "value": "1.3+ yrs",
-     "label": "Together"
-    }
-   ],
-   "value": null,
-   "quote": {
-    "text": "Excellent service from @telesads. The results exceeded our expectations, and @AiTelesAdBot made the entire advertising process smooth and transparent. Highly recommended.",
-    "by": "Founder, @quotex"
-   },
-   "shotLabels": [
-    "The feedback",
-    "The channel"
-   ],
-   "title": "Quotex | TELES ADS case study",
-   "description": "Quotex case study: 1.3+ years of Telegram advertising for a big binary trading channel, in the founder's own words.",
-   "story": [
-    "Quotex came for a campaign and stayed \u2014 by June 2026 we had run their Telegram advertising for more than 1.3 years. Long-term clients change the job: less launch, more rhythm \u2014 campaign after campaign, each with its own report and its own lessons applied to the next.",
-    "Repeat work only makes sense if reporting stays transparent, so every run ships the same summary: what was bought, what it produced, what we'd change. That discipline is also why the relationship survived the boring parts \u2014 declined ads, queue delays, category rule changes \u2014 without surprises.",
-    "There's no single before/after number to headline here, and that's the point: the deliverable isn't one spike, it's a channel that keeps growing on schedule with a partner who answers messages. The tags tell the mechanism; the packages page tells the pricing."
-   ],
-   "faqs": [
-    {
-     "q": "How long has TELES ADS worked with Quotex?",
-     "a": "The retainer has run for 1.3+ years, with the client founder's testimonial published on the case study page."
-    },
-    {
-     "q": "What does a long-term retainer include?",
-     "a": "Continuous compliant campaign management across geos, creative rotation, placement negotiation and reporting \u2014 structured around the client's regulatory constraints."
-    }
-   ],
-   "headline": "Client for 1.3+ years"
-  }
- ],
- "packages": [
-  {
-   "name": "Starter",
-   "price": 359,
-   "per": "3 days",
-   "summary": "3 Telegram campaigns with 40\u201380K target reach each, 2 Instagram ads, 1 banner ad on the TELES ADS website, performance report over 4 days.",
-   "features": [
-    "3 Telegram campaigns, 40\u201380K target reach each",
-    "2 Instagram ads",
-    "1 banner ad on our website",
-    "Performance report over 4 days"
-   ],
-   "style": "hot"
-  },
-  {
-   "name": "Growth",
-   "price": 1159,
-   "per": "2 weeks",
-   "summary": "1 landing page, 2 Instagram and Facebook ads, 90\u2013100K target reach, bi-weekly performance report.",
-   "features": [
-    "1 landing page",
-    "2 Instagram and Facebook ads",
-    "90\u2013100K target reach",
-    "Bi-weekly performance report"
-   ],
-   "style": ""
-  },
-  {
-   "name": "Pro",
-   "price": 1399,
-   "per": "3 weeks",
-   "summary": "Landing page and sticker, 4 ads across Facebook, Instagram, Google and Meta, 100\u2013120K target reach, weekly performance report.",
-   "features": [
-    "Landing page and sticker",
-    "4 ads across Facebook, Instagram, Google and Meta",
-    "100\u2013120K target reach",
-    "Weekly performance report"
-   ],
-   "style": ""
-  },
-  {
-   "name": "Elite",
-   "price": 1869,
-   "per": "month",
-   "summary": "6 mixed ads across platforms, 4 landing pages, multi-account ads, 500\u2013600K target reach, targeted campaigns, daily performance report.",
-   "features": [
-    "6 mixed ads across platforms",
-    "4 landing pages, multi-account ads",
-    "500\u2013600K target reach",
-    "Targeted campaigns, daily report"
-   ],
-   "style": "ink"
-  }
- ],
- "homeFaqs": [
-  {
-   "q": "Which platforms do you advertise on?",
-   "a": "Telegram is our core. We also run Meta (Facebook and Instagram) and Google campaigns, and handle the creative and landing pages they need."
-  },
-  {
-   "q": "Do you guarantee results?",
-   "a": "No. Results depend on niche, offer, creative, audience, budget and platform conditions. We don\u2019t guarantee returns, member counts or conversions, and we don\u2019t give investment advice. We do promise honest, verifiable reporting."
-  },
-  {
-   "q": "Do you work with trading and crypto projects?",
-   "a": "Yes, it\u2019s a big part of what we do, but only where the offer is lawful and compliant with platform rules and local advertising policy. No misleading claims, no guaranteed-profit language."
-  },
-  {
-   "q": "Where are you based?",
-   "a": "We have representation in India and the UAE and work with clients worldwide. Telegram is borderless, so we plan campaigns around where your audience is."
-  },
-  {
-   "q": "Can you build a Telegram bot for us?",
-   "a": "Yes. We build custom bots for onboarding, lead collection, qualification and support, plus the automation and reporting around them."
-  },
-  {
-   "q": "Which niches do you cover?",
-   "a": "Forex, crypto and Web3, trading communities, arbitrage and finance, SaaS, creators and e-commerce. Regulated categories run only where lawful."
-  },
-  {
-   "q": "How do we start?",
-   "a": "Send us a brief on Telegram: what you\u2019re growing, who it\u2019s for and your budget range. We\u2019ll come back with a plan."
-  }
- ],
- "landingNav": [
-  {
-   "slug": "telegram-advertising",
-   "label": "Telegram Advertising"
-  },
-  {
-   "slug": "telegram-channel-promotion",
-   "label": "Channel Promotion"
-  },
-  {
-   "slug": "telegram-bot-development",
-   "label": "Bot Development"
-  },
-  {
-   "slug": "trading-ads",
-   "label": "Trading Ads"
-  },
-  {
-   "slug": "forex-ads",
-   "label": "Forex Ads"
-  },
-  {
-   "slug": "crypto-ads",
-   "label": "Crypto Ads"
-  },
-  {
-   "slug": "binary-trading-ads",
-   "label": "Binary Trading Ads"
-  },
-  {
-   "slug": "quotex-ads",
-   "label": "Quotex Ads"
-  },
-  {
-   "slug": "pocket-option-ads",
-   "label": "Pocket Option Ads"
-  },
-  {
-   "slug": "telegram-ads-cost",
-   "label": "Pricing Guide"
-  },
-  {
-   "slug": "how-to-advertise-on-telegram",
-   "label": "How-To Guide"
-  }
- ],
- "aboutBlock": "TELES ADS is a Telegram-first advertising agency founded in August 2024, serving India, the UAE and clients worldwide. It runs official Telegram Ads campaigns, direct channel placements, Meta, Instagram and Google campaigns, ad creative and landing pages, and Telegram bot development and automation. Contact: Telegram @TeIeAd (t.me/TeIeAd), email work@telesads.com, channel t.me/TelesAds \u2014 telesads.org"
+  ],
+  "aboutBlock": "TELES ADS is a Telegram-first advertising agency founded in August 2024, serving India, the UAE and clients worldwide. It runs official Telegram Ads campaigns, direct channel placements, Meta, Instagram and Google campaigns, ad creative and landing pages, and Telegram bot development and automation. Contact: Telegram @TeIeAd (t.me/TeIeAd), email work@telesads.com, channel t.me/TelesAds \u2014 telesads.org"
 }

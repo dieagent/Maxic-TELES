@@ -10,13 +10,13 @@ export const metadata = buildMetadata({ path: "/blog", title, description });
 
 const guide = (slug: string): RelatedLink => {
   const p = pages.find((x) => x.slug === slug)!;
-  return { href: `/${slug}`, kicker: p.kicker, title: p.title.replace(/\s*\|\s*TELES ADS$/, ""), description: p.description };
+  return { href: `/${slug}/`, kicker: p.kicker, title: p.title.replace(/\s*\|\s*TELES ADS$/, ""), description: p.description };
 };
 
 export default function Blog() {
   const rot = [-1.5, 1.2, -1, 1.6];
   const blog = { "@type": "Blog", "@id": `${DOMAIN}/blog#blog`, name: "TELES ADS Insights", url: `${DOMAIN}/blog`, publisher: { "@id": ORG_ID },
-    blogPost: posts.map((p) => ({ "@type": "BlogPosting", headline: p.h1, url: `${DOMAIN}/blog/${p.slug}` })) };
+    blogPost: posts.map((p) => ({ "@type": "BlogPosting", headline: p.h1, url: `${DOMAIN}/blog/${p.slug}/`, datePublished: p.date ?? "2026-09-20", author: { "@id": ORG_ID }, publisher: { "@id": ORG_ID }, image: `${DOMAIN}/assets/og-image.jpg` })) };
   return (
     <Shell page="seo">
       <JsonLd data={graph(webpage("/blog", title, description, "CollectionPage"), blog, breadcrumb([["Home", "/"], ["Insights", "/blog"]]))} />
@@ -31,7 +31,7 @@ export default function Blog() {
         <section className="posts">
           <div className="post-grid">
             {posts.map((p, i) => (
-              <a className="post-card" href={`/blog/${p.slug}`} key={p.slug} style={{ ["--r" as string]: `${rot[i % 4]}deg` }}>
+              <a className="post-card" href={`/blog/${p.slug}/`} key={p.slug} style={{ ["--r" as string]: `${rot[i % 4]}deg` }}>
                 <span className="post-cat">{p.category}</span><span className="post-title">{p.h1}</span>
                 <span className="post-desc">{p.description}</span><span className="post-meta">{p.readMeta}</span><Arrow />
               </a>

@@ -1,6 +1,6 @@
 # AI-referral weekly report — telesads.org
 
-- Generated: 2026-12-21 (week 52)
+- Generated: 2026-12-23 (week 52)
 - Total tracked visits from AI tools since 20 Dec 2026: **0**
 - Sources watched: chatgpt.com, perplexity.ai, copilot.microsoft.com, gemini.google.com, claude.ai (+ legacy chat.openai.com)
 - Data: first-party counter (teles-reflog → Edge Config); also visible as the "AI referral" event in Vercel Web Analytics → teles-maxic.

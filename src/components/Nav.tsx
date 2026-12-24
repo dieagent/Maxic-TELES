@@ -5,9 +5,9 @@ export default function Nav({ current }: { current?: string }) {
     <>
     <header className="nav">
     <div className="nav-left">
-      <a href="/services" className="nav-pill" aria-current={current === "/services" ? "page" : undefined}>Services</a>
-      <a href="/work" className="nav-pill" aria-current={current === "/work" ? "page" : undefined}>Work</a>
-      <a href="/about" className="nav-pill" aria-current={current === "/about" ? "page" : undefined}>About us</a>
+      <a href="/services/" className="nav-pill" aria-current={current === "/services" ? "page" : undefined}>Services</a>
+      <a href="/work/" className="nav-pill" aria-current={current === "/work" ? "page" : undefined}>Work</a>
+      <a href="/about/" className="nav-pill" aria-current={current === "/about" ? "page" : undefined}>About us</a>
     </div>
     <a href="/" className="nav-logo" aria-label="TELES ADS home"><svg className="logo-svg"><use href="#logo" /></svg></a>
     <div className="nav-right">
@@ -24,12 +24,12 @@ export default function Nav({ current }: { current?: string }) {
   </header>
     <div className="menu" id="menu" hidden>
     <nav className="menu-links" aria-label="Mobile">
-      <a href="/services">Services</a>
-      <a href="/work">Work</a>
-      <a href="/about">About us</a>
-      <a href="/telegram-ads-cost">Pricing</a>
-      <a href="/blog">Insights</a>
-      <a href="/contact">Contact</a>
+      <a href="/services/">Services</a>
+      <a href="/work/">Work</a>
+      <a href="/about/">About us</a>
+      <a href="/telegram-ads-cost/">Pricing</a>
+      <a href="/blog/">Insights</a>
+      <a href="/contact/">Contact</a>
     </nav>
     <button className="talk cta-btn" type="button"><span className="talk-fill"></span><span className="talk-text">Let’s Talk</span><span className="talk-dot"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7" /></svg></span></button>
   </div>

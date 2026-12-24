@@ -31,7 +31,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Params) {
   const { slug } = await params;
   const cs = findCase(slug);
-  if (cs) return buildMetadata({ path: `/${slug}`, title: `${clientBySlug(cs.slug).name} case study: ${(cs as { headline?: string }).headline ?? "Telegram growth"} | TELES ADS`, description: cs.description, type: "article" });
+  if (cs) return buildMetadata({ path: `/${slug}`, title: `${clientBySlug(cs.slug).name}: ${(cs as { headline?: string }).headline ?? "Telegram growth"} | TELES ADS`, description: cs.description, type: "article" });
   const p = findPage(slug);
   return p ? buildMetadata({ path: `/${slug}`, title: p.title, description: p.description }) : {};
 }

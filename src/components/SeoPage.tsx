@@ -68,7 +68,7 @@ export default function SeoPage({ page }: { page: ContentPage }) {
         <Swirl />
         <nav className="sp-crumbs" aria-label="Breadcrumb">
           <a href="/">Home</a><span>/</span>
-          {post && (<><a href="/blog">Insights</a><span>/</span></>)}
+          {post && (<><a href="/blog/">Insights</a><span>/</span></>)}
           <span aria-current="page">{page.kicker || page.h1}</span>
         </nav>
         {page.kicker && !post && <span className="pill pill--ink sp-kicker">{page.kicker}</span>}

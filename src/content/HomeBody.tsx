@@ -137,7 +137,7 @@ export default function HomeBody() {
         <span className="pill pill--ink pe-pill" style={{"--r": "-6deg", "left": "8%", "top": "22%"}}>Forex</span>
         <span className="pill pill--ink pe-pill" style={{"--r": "8deg", "left": "74%", "top": "18%"}}>Binary</span>
         <span className="pill pill--ink pe-pill" style={{"--r": "-4deg", "left": "66%", "top": "52%"}}>Crypto</span>
-        <a className="talk talk--sm" href="/case-studies"><span className="talk-fill"></span><span className="talk-text">Client works, our results</span><span className="talk-dot"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7" /></svg></span></a>
+        <a className="talk talk--sm" href="/case-studies/"><span className="talk-fill"></span><span className="talk-text">Client works, our results</span><span className="talk-dot"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7" /></svg></span></a>
       </div>
     </section>
 
@@ -175,10 +175,10 @@ export default function HomeBody() {
       <p className="plans-note">Reach figures are campaign targets, not guarantees. Member growth depends on your niche, offer, creative and budget.</p>
       <p className="plans-note" style={{ marginTop: "1.2rem" }}>
         Planning deeper:{" "}
-        <a href="/telegram-ads-cpm">Telegram Ads CPM in 2026</a> ·{" "}
-        <a href="/telegram-advertising-agency-india">Telegram advertising in India</a> ·{" "}
-        <a href="/telegram-advertising-agency-uae">Telegram advertising in the UAE</a> ·{" "}
-        <a href="/best-telegram-ads-agencies">agencies compared honestly</a>
+        <a href="/telegram-ads-cpm/">Telegram Ads CPM in 2026</a> ·{" "}
+        <a href="/telegram-advertising-agency-india/">Telegram advertising in India</a> ·{" "}
+        <a href="/telegram-advertising-agency-uae/">Telegram advertising in the UAE</a> ·{" "}
+        <a href="/best-telegram-ads-agencies/">agencies compared honestly</a>
       </p>
     </section>
 
@@ -236,10 +236,10 @@ export default function HomeBody() {
       <p className="kicker" style={{margin: "0 0 8px"}}>Results</p>
       <h2 className="sp-h2" style={{fontSize: "clamp(1.8rem,3vw,2.6rem)", margin: "0 0 28px"}}>Campaign results, published plainly</h2>
       <div className="sp-stats" style={{display: "flex", flexWrap: "wrap", gap: "18px"}}>
-        <a className="sp-stat" style={{"--r": "-2deg", textDecoration: "none", color: "inherit"} as React.CSSProperties} href="/work-forex-advance"><b>+4,670</b><span>Forex Advance members in 13 days (30.13K to 34.8K)</span></a>
-        <a className="sp-stat" style={{"--r": "2deg", textDecoration: "none", color: "inherit"} as React.CSSProperties} href="/work-trading-signals"><b>+7,800</b><span>Trading Signals members in 12 days (132.7K to 140.5K)</span></a>
-        <a className="sp-stat" style={{"--r": "-3deg", textDecoration: "none", color: "inherit"} as React.CSSProperties} href="/work-fxtradingvision"><b>+5,600</b><span>FxTradingVision members in three weeks at 331.7K scale</span></a>
-        <a className="sp-stat" style={{"--r": "3deg", textDecoration: "none", color: "inherit"} as React.CSSProperties} href="/work-quotex"><b>1.3+ yrs</b><span>Quotex retainer, ongoing</span></a>
+        <a className="sp-stat" style={{"--r": "-2deg", textDecoration: "none", color: "inherit"} as React.CSSProperties} href="/work-forex-advance/"><b>+4,670</b><span>Forex Advance members in 13 days (30.13K to 34.8K)</span></a>
+        <a className="sp-stat" style={{"--r": "2deg", textDecoration: "none", color: "inherit"} as React.CSSProperties} href="/work-trading-signals/"><b>+7,800</b><span>Trading Signals members in 12 days (132.7K to 140.5K)</span></a>
+        <a className="sp-stat" style={{"--r": "-3deg", textDecoration: "none", color: "inherit"} as React.CSSProperties} href="/work-fxtradingvision/"><b>+5,600</b><span>FxTradingVision members in three weeks at 331.7K scale</span></a>
+        <a className="sp-stat" style={{"--r": "3deg", textDecoration: "none", color: "inherit"} as React.CSSProperties} href="/work-quotex/"><b>1.3+ yrs</b><span>Quotex retainer, ongoing</span></a>
       </div>
       <p style={{marginTop: "22px", maxWidth: "640px", fontSize: "15px", lineHeight: 1.55, color: "#333"}}>
         TELES ADS is a Telegram-first advertising agency founded in August 2024, with representation in India and the UAE
