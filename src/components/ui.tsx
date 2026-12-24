@@ -31,7 +31,7 @@ export const clientBySlug = (slug: string): Client => {
 /** Work card: clip-reveal on scroll, brush + second image on hover. Non-case clients open a before/after lightbox. */
 export function ProjectCardInner({ slug }: { slug: string }) {
   const c = clientBySlug(slug);
-  const href = c.caseStudy ? `/work-${c.slug}` : `/assets/clients/${c.slug}-after.jpg`;
+  const href = c.caseStudy ? `/work-${c.slug}/` : `/assets/clients/${c.slug}-after.jpg`;
   const lightbox = c.caseStudy ? {} : { "data-lightbox": c.slug, "data-name": c.name };
   return (
     <a className="project" href={href} style={{ ["--c" as string]: c.color }} {...lightbox}>
