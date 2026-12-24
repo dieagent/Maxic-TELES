@@ -1603,6 +1603,12 @@
         "kicker": "Agency comparison",
         "title": "Telegram Ads Agency Comparison 2026: What to Check Before You Pay | TELES ADS",
         "description": "How to compare Telegram ads agencies on published prices, dated case evidence, compliance and reporting access \u2014 with TELES ADS's own numbers as the worked example. Packages from $359."
+      },
+      {
+        "href": "/telegram-ads-cost-india/",
+        "kicker": "India pricing guide",
+        "title": "Telegram Ads cost in India (2026)",
+        "description": "Measured India CPMs (\u20ac0.25, Oct 2026), the \u20ac500 reseller entry in rupees, and what moves cost per member."
       }
     ],
     "title": "Telegram Advertising Cost & Pricing Explained | TELES ADS",
@@ -1615,6 +1621,246 @@
       "fxtradingvision"
     ],
     "pricing": true
+  },
+  {
+    "slug": "telegram-ads-cost-india",
+    "kind": "landing",
+    "kicker": "India pricing guide",
+    "short": "India cost guide",
+    "date": "2026-12-25",
+    "h1": "Telegram Ads cost in India \u2014 what you actually pay",
+    "metaLine": "Last updated: 25 Dec 2026 \u00b7 Reviewed by Shah Tosif, Founder",
+    "intro": "India is the cheapest meaningful market on Telegram Ads: the largest published measurement we cite recorded \u20ac0.25 CPM and \u20ac0.022 per click (Adsly benchmark, 3 October 2026, 17.3M impressions). Managed tests with TELES ADS start at $359 for 3 days. Cost per member \u2014 not CPM \u2014 is the number to manage.",
+    "stats": [
+      {
+        "value": "\u20ac0.25",
+        "label": "Measured India CPM (Oct 2026)"
+      },
+      {
+        "value": "\u20b953,060",
+        "label": "\u20ac500 reseller entry, INR context"
+      },
+      {
+        "value": "$359",
+        "label": "3-day managed Starter"
+      }
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Every third-party figure on this page is labeled with its source and date, and nothing here is a price guarantee \u2014 the Telegram auction moves, and our written quote confirms exact amounts before anything starts. Official platforms publish no averages, so dated measurements and stated planning ranges are the honest way to budget."
+      },
+      {
+        "type": "h2",
+        "id": "india-cpm-at-a-glance",
+        "n": 1,
+        "text": "India CPM at a glance (published, dated)"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "Figure",
+          "Source & window"
+        ],
+        "rows": [
+          [
+            "India CPM, Euro accounts",
+            "\u20ac0.25 \u00b7 1.12% CTR \u00b7 \u20ac0.022 per click",
+            "Adsly benchmark, measured 3 Oct 2026 (17.3M impressions)"
+          ],
+          [
+            "India CPM, TON accounts",
+            "0.42 TON \u00b7 0.024 TON per click",
+            "Adsly, 14 Sep\u201313 Oct 2026 (12.0M impressions)"
+          ],
+          [
+            "India-only advertiser panel",
+            "\u20ac0.47 CPM \u00b7 2.70% CTR",
+            "Adsly Pro Panel, 15 Jul\u201313 Oct 2026 (3.24M impressions)"
+          ],
+          [
+            "Planning range incl. niche & season spread",
+            "\u20ac1.30\u2013\u20ac4.50 CPM",
+            "ARKA Media, 23 Nov 2026 \u2014 self-labeled expert planning ranges"
+          ],
+          [
+            "Trading-niche channel placements, South Asia",
+            "\u2248$15\u201360 CPM equivalent",
+            "TELES ADS own live buys, Sep\u2013Nov 2026"
+          ],
+          [
+            "Meta India, for contrast",
+            "\u2248$1.35 median CPM",
+            "Superads medians, Jul 2025\u2013Jul 2026"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Why the spread between \u20ac0.25 and \u20ac1.30\u20134.50? The Adsly figures come from partner-operated accounts at volume; ARKA's range plans for niche and season spread. Both can be true \u2014 your auction clears where your niche, language and channel list put it. Compare your account against its own history, not against any single published number."
+      },
+      {
+        "type": "h2",
+        "id": "rupee-numbers",
+        "n": 2,
+        "text": "What the rupee numbers look like"
+      },
+      {
+        "type": "p",
+        "text": "Telegram Ads accounts are billed in euros, TON or Stars \u2014 not INR. Using the published conversion rate of the data window (\u20ac1 \u2248 \u20b9106.12, OFX rate of 14 October 2026, as cited by Adsly):"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Measured India CPM: \u20ac0.25 \u2248 \u20b927 per 1,000 impressions at the data window's conversion rate \u2014 indicative only; your bank's rate on the day governs.",
+          "Typical self-serve reseller entry: \u20ac500 minimum ad budget \u2248 \u20b953,060, plus a commission on every top-up \u2014 commonly 30% in forex and trading niches (Adsly India guide, Oct 2026).",
+          "TELES ADS packages are quoted in USD \u2014 Starter $359 / 3 days, Growth $1,159 / 2 weeks, Pro $1,399 / 3 weeks, Elite $1,869 / month \u2014 and the written quote confirms the INR equivalent before anything starts."
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "platform-rules",
+        "n": 3,
+        "text": "Official platform rules that shape your budget"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Sponsored messages are text up to 160 characters shown in public channels with 1,000+ subscribers, billed on a CPM auction with a floor of 0.1 Gram \u2014 Toncoin was renamed Gram on 15 June 2026 (Magfi platform guide, checked 3 Dec 2026).",
+          "Telegram publishes no fixed minimum budget; the working entry through self-serve resellers is \u20ac500 plus commission. An ad's budget can be raised but not lowered, and unspent balance is not refundable \u2014 start small and scale what works.",
+          "India targeting is country-level with English or Hindi language targeting (available since 22 August 2026); there is no city-level targeting (Adsly India guide, Oct 2026)."
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "cost-per-member-levers",
+        "n": 4,
+        "text": "What moves your India cost per member"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          "Niche competition \u2014 finance inventory (trading, forex, crypto) is contested; expect above-floor CPMs there, exactly what our Q4 2026 buys showed in every market.",
+          "Channel list versus broad interest \u2014 narrow channel lists raise CPM but usually lower cost per engaged member.",
+          "Language split \u2014 English and Hindi both target cleanly since Aug 2026; regional-language channel placements price per post and open smaller-community trust that auction ads cannot buy.",
+          "Season \u2014 India's festive window (Sep\u2013Nov) inflates every ad auction; the same budget buys less then."
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "own-results",
+        "n": 5,
+        "text": "What our trading campaigns actually delivered"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Campaign",
+          "Result",
+          "Window"
+        ],
+        "rows": [
+          [
+            "Trading Signals",
+            "+7,800 members \u00b7 $5,607 \u00b7 \u2248$0.72 per member",
+            "Sep\u2013Oct 2026"
+          ],
+          [
+            "Forex Advance",
+            "+4,670 members \u00b7 $3,957 \u00b7 \u2248$0.85 per member",
+            "Sep\u2013Oct 2026"
+          ],
+          [
+            "FxTradingVision",
+            "+5,600 members \u00b7 \u2248$1.00 per member",
+            "3 weeks, 2026"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "These are own-measured, per-campaign outcomes from client channel screenshots \u2014 not promises. India's near-floor CPMs are why test budgets go further here than in premium geos, not a prediction of your results."
+      },
+      {
+        "type": "h2",
+        "id": "india-compliance",
+        "n": 6,
+        "text": "Compliance in India \u2014 read before you spend"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Crypto advertising needs the ASCI risk disclaimer; real-money gaming advertising is prohibited by India's Online Gaming Act 2025 (Adsly India guide, Oct 2026).",
+          "Google Ads likewise does not accept online gambling ads for India \u2014 restricted categories have few compliant paths on any platform.",
+          "We run compliant campaigns only: a written policy check on every creative before launch, and regulated niches only where lawful."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Planning a first India test? New clients message @TeIeAd \u2014 the 24-hour channel audit is free, and Starter starts any day."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How much do Telegram Ads cost in India?",
+        "a": "The best-published measurement puts India at \u20ac0.25 CPM and \u20ac0.022 per click (Adsly benchmark, 3 October 2026, 17.3M impressions) \u2014 roughly \u20b927 per 1,000 impressions at the data window's conversion rate. Niche and channel choice move the real number; managed tests with TELES ADS start at $359 for 3 days."
+      },
+      {
+        "q": "What is the minimum budget for Telegram Ads in India?",
+        "a": "Telegram publishes no minimum for the official platform (floor CPM 0.1 Gram), but self-serve resellers work from a \u20ac500 ad budget \u2014 about \u20b953,060 at the October 2026 rate \u2014 plus a commission on top-ups. Our managed Starter starts at $359 with the media plan included."
+      },
+      {
+        "q": "Why are India CPMs so low?",
+        "a": "India is Telegram's largest market, so ad inventory is abundant and competition per impression is low \u2014 effective CPMs cluster near the floor, rising only in contested finance niches."
+      },
+      {
+        "q": "Are crypto or trading ads allowed in India?",
+        "a": "Crypto creative requires the ASCI risk disclaimer, and real-money gaming advertising is prohibited under the Online Gaming Act 2025. We check every creative against policy before launch and run regulated niches only where lawful."
+      },
+      {
+        "q": "Do you bill in INR?",
+        "a": "Quotes are in USD; the INR amount depends on your bank's rate on the day, and the written quote confirms the exact figure before anything starts."
+      }
+    ],
+    "related": [
+      {
+        "href": "/telegram-ads-cost/",
+        "kicker": "Pricing guide",
+        "title": "What Telegram advertising costs",
+        "description": "CPM on Telegram Ads, channel-placement pricing and the factors that move cost per subscriber."
+      },
+      {
+        "href": "/telegram-advertising-agency-india/",
+        "kicker": "Market guide",
+        "title": "Telegram advertising for India",
+        "description": "Regional-language campaigns, near-floor CPMs and the audiences that convert best."
+      },
+      {
+        "href": "/telegram-ads-cpm/",
+        "kicker": "Benchmarks",
+        "title": "Telegram Ads CPM \u2014 what you actually pay",
+        "description": "Observed CPM ranges by geo and niche (Q4 2026), floors, and why your CPM jumps."
+      },
+      {
+        "href": "/telegram-ads-vs-facebook-google-ads/",
+        "kicker": "Platform comparison",
+        "title": "Telegram Ads vs Facebook & Google Ads",
+        "description": "Pricing models, India benchmarks and when each platform wins \u2014 dated published data."
+      },
+      {
+        "href": "/work-trading-signals/",
+        "kicker": "Case study",
+        "title": "Trading Signals: +7,800 members in 12 days",
+        "description": "How a trading channel grew 132,700 \u2192 140,500 members for $5,607 (\u2248$0.72 per member)."
+      }
+    ],
+    "title": "Telegram Ads Cost in India (2026): CPM & Budgets",
+    "description": "What Telegram Ads cost in India in 2026: measured CPMs, the \u20ac500 reseller minimum in rupees, realistic test budgets \u2014 India packages from $359."
   },
   {
     "slug": "how-to-advertise-on-telegram",
@@ -2781,6 +3027,12 @@
         "kicker": "Pricing",
         "title": "What Telegram Advertising Costs",
         "description": "What Telegram advertising actually costs in 2026 \u2014 CPM on Telegram Ads, channel placement pricing and the factors that move cost per subscriber."
+      },
+      {
+        "href": "/telegram-ads-cost-india/",
+        "kicker": "India pricing guide",
+        "title": "Telegram Ads cost in India (2026)",
+        "description": "Measured India CPMs (\u20ac0.25, Oct 2026), the \u20ac500 reseller entry in rupees, and what moves cost per member."
       }
     ],
     "relatedTitle": "Keep reading",
@@ -2913,6 +3165,12 @@
         "kicker": "Pricing",
         "title": "What Telegram Advertising Costs",
         "description": "What Telegram advertising actually costs in 2026 \u2014 CPM on Telegram Ads, channel placement pricing and the factors that move cost per subscriber."
+      },
+      {
+        "href": "/telegram-ads-cost-india/",
+        "kicker": "India pricing guide",
+        "title": "Telegram Ads cost in India (2026)",
+        "description": "Measured India CPMs (\u20ac0.25, Oct 2026), the \u20ac500 reseller entry in rupees, and what moves cost per member."
       }
     ],
     "relatedTitle": "Keep reading",
