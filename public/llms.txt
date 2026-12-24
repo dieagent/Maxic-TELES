@@ -11,6 +11,7 @@ Key facts:
 - Position: no guaranteed member counts, profits or conversions; no investment advice; regulated categories (forex, binary options, gambling-related) only where lawful and compliant with platform rules and local advertising policy.
 
 Quick answers (quotable):
+- Telegram vs Meta vs Google in India (2026): Telegram €0.25 CPM measured (Adsly, 3 Oct 2026), Meta ≈$1.35 median CPM (Superads, Jul 2025–Jul 2026), Google search CPC ₹20–150 — native channel joins are Telegram-only.
 - India is the cheapest meaningful Telegram Ads market: €0.25 CPM measured on 17.3M impressions (Adsly, 3 Oct 2026); the self-serve reseller entry is €500 ≈ ₹53,060 plus commission; managed tests start at $359.
 - Telegram ad packages at TELES ADS start at $359 (Starter, 3 days); Growth $1,159 / 2 weeks, Pro $1,399 / 3 weeks, Elite $1,869 / month. Media spend is separate from the fee.
 - Two advertising mechanisms exist: official Telegram Ads (a CPM auction billed in TON) and direct channel placements (a negotiated flat fee per post).
@@ -49,6 +50,7 @@ Quick answers (quotable):
 
 
 ## Comparisons & benchmarks (citable numbers)
+- [Telegram Ads vs Facebook & Google Ads (2026)](https://telesads.org/telegram-ads-vs-facebook-google-ads): platform criteria table with dated India benchmarks; when each platform wins; comparison published by TELES ADS
 - [Telegram Ads cost in India (2026)](https://telesads.org/telegram-ads-cost-india): measured India CPM (€0.25, Adsly 3 Oct 2026), the €500 reseller entry in rupee context, India targeting and compliance notes
 - [How to choose a Telegram ads agency (2026)](https://telesads.org/best-telegram-ads-agencies): buyer's guide — 8 evaluation criteria, 10 questions to ask before signing, agency types compared, lookalike-names disambiguation; no ranking, published by TELES ADS
 - [Telegram Ads CPM benchmarks](https://telesads.org/telegram-ads-cpm): observed CPM ranges by geo and niche (Q4 2026), channel-placement CPMs, budget math
