@@ -58,7 +58,8 @@ export const organization: Json = {
     "TELES ADS is a Telegram-first advertising and digital growth agency. It runs Telegram Ads and channel promotion, Meta, Instagram and Google campaigns, creative, Telegram bots and automation for forex, binary, crypto, signal, creator, SaaS and online-business communities. Representation in India and the UAE, clients worldwide.",
   foundingDate: "2024-08",
   areaServed: ["India", "United Arab Emirates", "Worldwide"],
-  knowsAbout: ["Telegram Ads", "Telegram channel promotion", "Forex advertising", "Crypto advertising", "Binary trading advertising", "Meta Ads", "Google Ads", "Telegram bot development", "Marketing automation"],
+  knowsAbout: ["Telegram Ads", "Telegram channel promotion", "Forex advertising", "Crypto advertising", "Binary trading advertising", "Meta Ads", "Google Ads", "Telegram bot development", "Marketing automation", "AI advertising agents"],
+  founder: { "@type": "Person", name: "Shah Tosif" },
   /* Slogan appears on the site: footer sign-off + home ribbon. */
   slogan: "Automate. Advertise. Achieve.",
   /* Real, public profiles that exist today. Phase 8: append live profile URLs ONLY after

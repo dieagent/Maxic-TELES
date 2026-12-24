@@ -21,15 +21,27 @@ export type ContentPage = {
 
 const STICKER_R = [-5, 4, -3, 6];
 
+const URL_RE = /(https?:\/\/[^\s<")]+(?:\/[A-Za-z0-9._~\-\/#?=&%]*[^\s<").,;])?)/g;
+function Linked({ text }: { text: string }) {
+  const parts = text.split(URL_RE);
+  return (<>{parts.map((part, i) => {
+    if (/^https?:\/\//.test(part)) {
+      const ext = !part.startsWith("https://telesads.org");
+      return <a key={i} href={part} {...(ext ? { target: "_blank", rel: "noopener" } : {})}>{part}</a>;
+    }
+    return part;
+  })}</>);
+}
+
 function BodyBlock({ b }: { b: Block }) {
   switch (b.type) {
     case "h2": return <h2 className="sp-h2" id={b.id}><span className="sp-n">{String(b.n).padStart(2, "0")}</span>{b.text}</h2>;
     case "h3": return <h3 className="sp-h3">{b.text}</h3>;
-    case "p": return <p className="sp-p">{b.text}</p>;
+    case "p": return <p className="sp-p"><Linked text={b.text} /></p>;
     case "label": return <p className="sp-label">{b.text}</p>;
     case "pills": return <ul className="sp-pills">{b.items.map((i) => <li key={i}>{i}</li>)}</ul>;
     case "list": {
-      const items = b.items.map((i) => <li key={i}>{i}</li>);
+      const items = b.items.map((i, k) => <li key={k}><Linked text={i} /></li>);
       return b.ordered ? <ol className="sp-list">{items}</ol> : <ul className="sp-list">{items}</ul>;
     }
     case "quote": return <blockquote className="sp-quote"><p>{b.text}</p></blockquote>;

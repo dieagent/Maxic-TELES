@@ -402,6 +402,10 @@
     {
       "q": "How do we start?",
       "a": "Send us a brief on Telegram: what you\u2019re growing, who it\u2019s for and your budget range. We\u2019ll come back with a plan."
+    },
+    {
+      "q": "Do you have a tool I can use without the agency?",
+      "a": "Yes. Ton'y Ai (tonyads.app) is our AI ads agent inside Telegram. It plans a Telegram ad campaign with you and launches it only after you approve the preview."
     }
   ],
   "landingNav": [

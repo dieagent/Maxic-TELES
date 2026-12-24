@@ -28,6 +28,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry("/about/", 0.5, "monthly"),
     entry("/work/", 0.7, "monthly"),
     entry("/case-studies/", 0.6, "monthly"),
+    entry("/tony-ai/", 0.6, "monthly"),
     entry("/blog/", 0.8, "weekly"),
     entry("/contact/", 0.9, "monthly"),
   ];

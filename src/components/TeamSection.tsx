@@ -1,6 +1,6 @@
 import raw from "@/data/team.json";
 
-type Member = { name: string; role: string; file: string; line: string; founder?: boolean; link?: string; soon?: boolean };
+type Member = { name: string; role: string; file: string; line: string; founder?: boolean; link?: string; page?: string; soon?: boolean };
 const team = raw as { groups: { label: string; members: Member[] }[]; ai: Member[] };
 
 const Avatar = ({ m, big = false }: { m: Member; big?: boolean }) => (
@@ -21,7 +21,7 @@ const Card = ({ m, big = false }: { m: Member; big?: boolean }) => (
     <h3 className="team-name">{m.name}{m.soon && <span className="team-soon">Coming soon</span>}</h3>
     <p className="team-role">{m.role}</p>
     <p className="team-line">{m.line}</p>
-    {m.link && <a className="team-link" href={`https://t.me/${m.link}`} target="_blank" rel="noopener">Open @{m.link} ↗</a>}
+    {m.page ? <a className="team-link" href={m.page}>Meet Ton'y Ai</a> : m.link && <a className="team-link" href={`https://t.me/${m.link}`} target="_blank" rel="noopener">Open @{m.link} ↗</a>}
   </article>
 );
 

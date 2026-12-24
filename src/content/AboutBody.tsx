@@ -83,6 +83,7 @@ export default function AboutBody() {
             <p className="story-label">Where we are now</p>
             <h2 className="story-title">Trusted by channels across borders.</h2>
             <p className="story-text">Today we run campaigns for forex, binary, crypto and signal channels, from India and the UAE to clients in Russia, Turkey and beyond. Some, like Quotex, have been with us for more than a year. Telegram is borderless, so we plan around where your audience is.</p>
+            <p className="story-text">In December 2026 we launched <a href="/tony-ai/">Ton'y Ai</a>, an AI agent for people who want to plan their own Telegram ads.</p>
           </div>
           <svg className="story-art" viewBox="0 0 420 380" aria-hidden="true">
             <circle cx="210" cy="200" r="150" fill="var(--card)" stroke="var(--ink)" strokeWidth="8" />

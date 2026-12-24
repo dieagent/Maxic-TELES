@@ -3,6 +3,7 @@ import ProofStrip from "@/components/ProofStrip";
 import ProjectCard from "@/components/ProjectCard";
 import Plans from "@/components/Plans";
 import { TeamPreview } from "@/components/TeamSection";
+import { Talk } from "@/components/ui";
 
 export default function HomeBody() {
   return (
@@ -162,6 +163,16 @@ export default function HomeBody() {
           <li className="service"><a className="service-link" href="/services/#automation-ai"><div className="service-block"><span className="sw">Automation</span><span className="service-svg"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="22" fill="#fff" /><circle cx="32" cy="32" r="9" fill="var(--orange)" /><path d="M32 4 V14 M32 50 V60 M4 32 H14 M50 32 H60" strokeWidth="6" /></svg></span><span className="sw">& AI</span></div><p className="service-para">Dashboards, automated reports and assistants that remove manual campaign work.</p></a></li>
         </ol>
       </div>
+    </section>
+
+
+    <section className="pricing" id="tony-ai">
+      <div className="sec-head">
+        <p className="kicker">Our own AI agent</p>
+        <h2 className="sec-title dual" data-split>Prefer to<br />run it yourself?</h2>
+      </div>
+      <p className="plans-note">Ton'y Ai is the Telegram ads agent we built. Tell it what you want to promote, check the preview and approve — it launches only after you do.</p>
+      <p style={{ textAlign: "center", marginTop: 28 }}><Talk label="See how Ton'y works" href="/tony-ai/" /></p>
     </section>
 
 

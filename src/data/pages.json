@@ -1513,6 +1513,16 @@
             "Monthly"
           ]
         ]
+      },
+      {
+        "type": "h2",
+        "id": "below-agency-budget",
+        "n": 5,
+        "text": "What if my budget is below an agency package?"
+      },
+      {
+        "type": "p",
+        "text": "You can run Telegram Ads yourself. Ton'y Ai (https://tonyads.app/pricing), our AI ads agent, charges credits for its messages and keeps your ad budget separate in TON. You do more of the work yourself, and you decide every launch."
       }
     ],
     "faqs": [
@@ -2217,6 +2227,10 @@
       {
         "type": "p",
         "text": "Use tracked links, record joins against each placement, and calculate cost per join per source. Without per-source attribution you cannot tell which placement worked, and you will keep funding the ones that did not."
+      },
+      {
+        "type": "p",
+        "text": "Want help with these steps? Ton'y Ai (https://tonyads.app/) goes through targeting, ad text and budget with you in a chat. If you would rather hand the work over, ask our team (https://telesads.org/contact/)."
       }
     ],
     "faqs": [
@@ -3884,6 +3898,10 @@
       },
       {
         "type": "p",
+        "text": "Looking to plan your own ads? That is a different product: Ton'y Ai (https://telesads.org/tony-ai/)."
+      },
+      {
+        "type": "p",
         "text": "Capabilities describe product direction. Availability of any individual feature is confirmed with our team before you rely on it."
       },
       {
@@ -4158,30 +4176,44 @@
             "name": "Teles Agent",
             "handle": "TelesAgentBot",
             "desc": "Our intake agent \u2014 qualifies leads and takes briefs, 24/7.",
-            "demo": "https://t.me/TelesAgentBot",
+            "demo": "TelesAgentBot",
             "img": "/bots/teles-agent.jpg"
           },
           {
             "name": "GGSh\u00f8t",
             "handle": "GGShot_Bot",
             "desc": "Live trading-community bot operated by our team.",
-            "demo": "https://t.me/GGShot_Bot",
+            "demo": "GGShot_Bot",
             "img": "/bots/ggshot.jpg"
           },
           {
             "name": "Trading Mentor",
             "handle": "tradingmentorsIgnaIs_bot",
             "desc": "Mentor-style assistant bot we run and maintain.",
-            "demo": "https://t.me/tradingmentorsIgnaIs_bot",
+            "demo": "tradingmentorsIgnaIs_bot",
             "img": "/bots/tradingmentor.jpg"
           },
           {
             "name": "AI GPT5 Trading",
             "handle": "AIGPT5Trading_bot",
             "desc": "AI trading-assistant bot we operate.",
-            "demo": "https://t.me/AIGPT5Trading_bot"
+            "demo": "AIGPT5Trading_bot"
+          },
+          {
+            "name": "Ton'y Ai",
+            "handle": "TonyadAi",
+            "desc": "Our AI ads agent \u2014 plans Telegram campaigns by chat, with your approval before every launch.",
+            "demo": "TonyadAi"
           }
         ]
+      },
+      {
+        "type": "h3",
+        "text": "Ton'y Ai \u2014 our own AI ads agent"
+      },
+      {
+        "type": "p",
+        "text": "Ton'y Ai (https://tonyads.app/) is the product we built for people who want to run their own Telegram ads by chat. It plans the campaign, shows one preview card and launches only after you approve it. The ad budget stays yours, paid in TON."
       },
       {
         "type": "h2",
