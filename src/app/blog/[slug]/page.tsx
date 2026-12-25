@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import Shell from "@/components/Shell";
 import SeoPage, { type ContentPage } from "@/components/SeoPage";
 import { JsonLd } from "@/components/ui";
-import { buildMetadata, graph, webpage, breadcrumb, article, faqPage } from "@/lib/seo";
+import { buildMetadata, lastChanged, graph, webpage, breadcrumb, article, faqPage } from "@/lib/seo";
 import posts from "@/data/posts.json";
 
 type Params = { params: Promise<{ slug: string }> };
@@ -23,14 +23,14 @@ export default async function Post({ params }: Params) {
   const p = find((await params).slug);
   if (!p) notFound();
   const path = `/blog/${p.slug}`;
-  const published = p.date ?? "2026-12-01";
+  const published = p.date ?? "2026-09-20";
   return (
     <Shell page="seo">
       {/* React 19 hoists these into <head> */}
       <meta name="author" content="TELES ADS Editorial" />
       <meta property="article:published_time" content={published} />
-      <meta property="article:modified_time" content="2026-12-15" />
-      <JsonLd data={graph(webpage(path, p.title, p.description), article(path, p.h1, p.description, "/assets/og-image.jpg", p.date ?? "2026-09-20", "BlogPosting", { articleSection: p.category }),
+      <meta property="article:modified_time" content={lastChanged(path)} />
+      <JsonLd data={graph(webpage(path, p.title, p.description), article(path, p.h1, p.description, `/assets/og/og-${p.slug}.jpg`, published, "BlogPosting", { articleSection: p.category }),
         breadcrumb([["Home", "/"], ["Insights", "/blog"], [p.h1, path]]), ...(p.faqs?.length ? [faqPage(p.faqs)] : []))} />
       <SeoPage page={p} />
     </Shell>

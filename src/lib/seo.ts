@@ -111,7 +111,7 @@ export function article(path: string, headline: string, description: string, ima
   const norm = path === "/" ? "/" : (path.endsWith("/") ? path : path + "/");
   return {
     "@type": type, "@id": `${DOMAIN}${norm}#article`, headline, description, url: DOMAIN + norm, image: DOMAIN + image,
-    datePublished: published, dateModified: lastChanged(path), author: { "@id": ORG_ID }, publisher: { "@id": ORG_ID }, inLanguage: "en", mainEntityOfPage: DOMAIN + path, ...extra,
+    datePublished: published, dateModified: lastChanged(path), author: { "@id": ORG_ID }, publisher: { "@id": ORG_ID }, inLanguage: "en", mainEntityOfPage: DOMAIN + norm, ...extra,
   };
 }
 
