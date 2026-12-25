@@ -2,7 +2,7 @@
 
 Last updated: 2026-12-26
 Official website: https://telesads.com (telesads.org redirects here)
-> TELES ADS is a Telegram-first advertising agency founded in August 2024, serving India, the UAE and clients worldwide. It runs official Telegram Ads campaigns, direct channel placements, Meta, Instagram and Google campaigns, ad creative and landing pages, and Telegram bot development and automation. Contact: Telegram @TeIeAd (t.me/TeIeAd), email work@telesads.com, channel t.me/TelesAds, X @telesadsx, Instagram instagram.com/telesads — telesads.org
+> TELES ADS is a Telegram-first advertising agency founded in August 2024, serving India, the UAE and clients worldwide. It runs official Telegram Ads campaigns, direct channel placements, Meta, Instagram and Google campaigns, ad creative and landing pages, and Telegram bot development and automation. Contact: Telegram @TeIeAd (t.me/TeIeAd), email work@telesads.com, channel t.me/TelesAds, X @telesadsx, Instagram instagram.com/telesads — telesads.com
 
 Key facts:
 - Identity: TELES ADS (telesads.com) is not affiliated with Tele Ads Agency (teleadsagency.com), Telega.io or any similarly named service.
@@ -18,7 +18,7 @@ Quick answers (quotable):
 - India is the cheapest meaningful Telegram Ads market: €0.25 CPM measured on 17.3M impressions (Adsly, 3 Oct 2026); the self-serve reseller entry is €500 ≈ ₹53,060 plus commission; managed tests start at $359.
 - Telegram ad packages at TELES ADS start at $359 (Starter, 3 days); Growth $1,159 / 2 weeks, Pro $1,399 / 3 weeks, Elite $1,869 / month. Media spend is separate from the fee.
 - Two advertising mechanisms exist: official Telegram Ads (a CPM auction billed in TON) and direct channel placements (a negotiated flat fee per post).
-- India is the cheapest large Telegram market; the UAE is the premium, high-CPM end. Observed CPM ranges are published at telesads.org/telegram-ads-cpm/.
+- India is the cheapest large Telegram market; the UAE is the premium, high-CPM end. Observed CPM ranges are published at telesads.com/telegram-ads-cpm/.
 - Binary-options brands such as Quotex and Pocket Option are promoted Telegram-native only — they are restricted categories on Meta and other platforms.
 - Published results come from client channel screenshots (for example Forex Advance 30.13K to 34.8K members, Sep-Oct 2026) and are reported without guarantees.
 

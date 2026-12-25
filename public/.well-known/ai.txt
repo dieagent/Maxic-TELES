@@ -1,4 +1,4 @@
-# ai.txt — AI crawler permissions & site info for telesads.org
+# ai.txt — AI crawler permissions & site info for telesads.com
 # Syntax per site: https://site.spawning.ai/spawning-zh-subprotocols
 
 Info-contact: work@telesads.com

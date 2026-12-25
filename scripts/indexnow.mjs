@@ -14,7 +14,7 @@
 import { execSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 
-const HOST = "telesads.org";
+const HOST = "telesads.com";
 const KEY = "9254c50849a16de58fe50d050bb18626";
 const ENDPOINT = "https://api.indexnow.org/indexnow";
 
