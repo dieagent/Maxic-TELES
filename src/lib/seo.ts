@@ -55,10 +55,10 @@ export const organization: Json = {
   image: `${DOMAIN}/assets/og-image.jpg`,
   email: "work@telesads.com",
   description:
-    "TELES ADS is a Telegram-first advertising and digital growth agency. It runs Telegram Ads and channel promotion, Meta, Instagram and Google campaigns, creative, Telegram bots and automation for forex, binary, crypto, signal, creator, SaaS and online-business communities. Representation in India and the UAE, clients worldwide.",
+    "TELES ADS is a Telegram-first advertising and digital growth agency. It runs Telegram Ads and channel promotion, Meta, Instagram and Google campaigns, creative, Telegram bots and automation for forex, binary, crypto, signal, creator, SaaS and online-business communities. Clients worldwide, with representation in the UAE and India.",
   foundingDate: "2024-08",
   founder: { "@type": "Person", name: "Shah Tosif", url: `${DOMAIN}/about/` },
-  areaServed: ["India", "United Arab Emirates", "Worldwide"],
+  areaServed: ["Worldwide", "United Arab Emirates", "India"],
   knowsAbout: ["Telegram Ads", "Telegram channel promotion", "Forex advertising", "Crypto advertising", "Binary trading advertising", "Meta Ads", "Google Ads", "Telegram bot development", "Marketing automation", "AI advertising agents"],
 
   /* Slogan appears on the site: footer sign-off + home ribbon. */
@@ -111,7 +111,7 @@ export function article(path: string, headline: string, description: string, ima
   const norm = path === "/" ? "/" : (path.endsWith("/") ? path : path + "/");
   return {
     "@type": type, "@id": `${DOMAIN}${norm}#article`, headline, description, url: DOMAIN + norm, image: DOMAIN + image,
-    datePublished: published, dateModified: lastChanged(path), author: { "@id": ORG_ID }, publisher: { "@id": ORG_ID }, inLanguage: "en", mainEntityOfPage: DOMAIN + path, ...extra,
+    datePublished: published, dateModified: lastChanged(path), author: { "@id": ORG_ID }, publisher: { "@id": ORG_ID }, inLanguage: "en", mainEntityOfPage: DOMAIN + norm, ...extra,
   };
 }
 
@@ -120,7 +120,7 @@ export const tonyApp: Json = {
   "@type": "SoftwareApplication", "@id": "https://tonyads.app/#app", name: "Ton'y Ai", alternateName: "TonyadAi", url: "https://tonyads.app/",
   sameAs: ["https://t.me/TonyadAi"], image: `${DOMAIN}/brand/tony/tony-app-512.png`,
   description: "An AI ads agent for Telegram Ads that works inside Telegram. It suggests targeting, writes the ad, plans the budget and launches only after the user approves the preview.",
-  applicationCategory: "BusinessApplication", operatingSystem: "Telegram", inLanguage: ["en", "hi"], publisher: { "@id": ORG_ID },
+  applicationCategory: "BusinessApplication", operatingSystem: "Telegram", inLanguage: ["en", "hi", "es", "de", "ar"], publisher: { "@id": ORG_ID },
 };
 
 export function graph(...nodes: Json[]): Json {

@@ -219,6 +219,25 @@
       {
         "type": "p",
         "text": "Once a member arrives, automation does the work that manual posting cannot: a welcome sequence that sets expectations, a pinned index of what the channel offers, and optional bot flows that segment members by what they actually want."
+      },
+      {
+        "type": "h2",
+        "id": "promote-it-yourself",
+        "n": 4,
+        "text": "Can I promote my channel myself?"
+      },
+      {
+        "type": "p",
+        "text": "Yes, if you want one Telegram Ads campaign and like to stay in control. Our own product, Ton'y Ai, reads your public channel, suggests who to target and writes several versions of the ad. You pick one, set the budget and approve it. Channel placements and retention flows are still agency work."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "/tony-ai/",
+            "text": "See how Ton'y Ai works"
+          }
+        ]
       }
     ],
     "faqs": [
@@ -267,6 +286,12 @@
         "kicker": "Pricing Guide",
         "title": "Telegram Advertising Cost & Pricing Explained",
         "description": "What Telegram advertising actually costs in 2026 \u2014 CPM on Telegram Ads, channel placement pricing, and the factors that move cost per subscriber."
+      },
+      {
+        "href": "/tony-ai/",
+        "kicker": "Our product",
+        "title": "Ton'y Ai: the Telegram ads agent we built",
+        "description": "Plan a Telegram Ads campaign by chat. Nothing launches until you approve the preview."
       }
     ],
     "title": "Telegram Channel Promotion & Growth | TELES ADS",
@@ -535,6 +560,25 @@
       {
         "type": "p",
         "text": "Trading is not one audience. Forex, crypto, binary and platform-specific communities each have different cost profiles, different compliance sensitivity and different creative that works. We treat them separately."
+      },
+      {
+        "type": "h2",
+        "id": "trading-yourself",
+        "n": 4,
+        "text": "Running a trading campaign yourself"
+      },
+      {
+        "type": "p",
+        "text": "A small first test does not always need an agency. Ton'y Ai, the ads agent we built, plans a Telegram Ads campaign by chat and shows the full preview before anything is spent. Telegram still reviews every ad, and trading offers are checked closely, so keep profit claims out of the text."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "/tony-ai/",
+            "text": "See how Ton'y Ai works"
+          }
+        ]
       }
     ],
     "faqs": [
@@ -595,6 +639,12 @@
         "kicker": "Insights",
         "title": "Advertising trading channels without breaking compliance",
         "description": "How to promote trading offers without policy rejections or fake promises."
+      },
+      {
+        "href": "/tony-ai/",
+        "kicker": "Our product",
+        "title": "Ton'y Ai: the Telegram ads agent we built",
+        "description": "Plan a Telegram Ads campaign by chat. Nothing launches until you approve the preview."
       }
     ],
     "title": "Trading Ads Agency | Trading Advertising | TELES ADS",
@@ -705,6 +755,25 @@
       {
         "type": "p",
         "text": "Broker promotion carries additional regulatory weight depending on jurisdiction. We check the target geography against the offer before committing spend, and we disclose affiliate relationships in the creative where required."
+      },
+      {
+        "type": "h2",
+        "id": "forex-small-test",
+        "n": 5,
+        "text": "Testing forex ads on a small budget"
+      },
+      {
+        "type": "p",
+        "text": "If you want to test one message before you commit to a package, you can do it with Ton'y Ai, our ads agent inside Telegram. It suggests channels, topics and search keywords for your forex audience, and you decide which ones stay. Eligibility rules for forex offers apply there too."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "/tony-ai/",
+            "text": "See how Ton'y Ai works"
+          }
+        ]
       }
     ],
     "faqs": [
@@ -759,6 +828,12 @@
         "kicker": "Comparison",
         "title": "Telegram vs Facebook ads for trading",
         "description": "Where trading ads actually work: intent, policy reality and how to split budget."
+      },
+      {
+        "href": "/tony-ai/",
+        "kicker": "Our product",
+        "title": "Ton'y Ai: the Telegram ads agent we built",
+        "description": "Plan a Telegram Ads campaign by chat. Nothing launches until you approve the preview."
       }
     ],
     "title": "Forex Ads Agency | Forex Advertising | TELES ADS",
@@ -869,6 +944,25 @@
       {
         "type": "p",
         "text": "We do not imply price appreciation, promise returns, manufacture fake community activity, or produce content designed to create artificial urgency around a token sale. These tactics work briefly and damage the project permanently."
+      },
+      {
+        "type": "h2",
+        "id": "crypto-agency-or-agent",
+        "n": 5,
+        "text": "Agency or AI agent for a crypto project?"
+      },
+      {
+        "type": "p",
+        "text": "A launch usually needs people: moderation, landing pages and several platforms at once. For a steady Telegram Ads campaign around one channel or bot, Ton'y Ai can be enough. It is our own product, it works by chat, and the ad budget is paid in TON."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "/tony-ai/",
+            "text": "See how Ton'y Ai works"
+          }
+        ]
       }
     ],
     "faqs": [
@@ -917,6 +1011,12 @@
         "kicker": "Channel Promotion",
         "title": "Telegram Channel Promotion & Growth",
         "description": "Promote and grow a Telegram channel with paid placements, targeted Telegram Ads and retention automation. Real subscribers, transparent cost per join."
+      },
+      {
+        "href": "/tony-ai/",
+        "kicker": "Our product",
+        "title": "Ton'y Ai: the Telegram ads agent we built",
+        "description": "Plan a Telegram Ads campaign by chat. Nothing launches until you approve the preview."
       }
     ],
     "title": "Crypto Advertising Agency | Web3 Ads | TELES ADS",
@@ -2094,6 +2194,25 @@
             "Own measured"
           ]
         ]
+      },
+      {
+        "type": "h2",
+        "id": "test-telegram",
+        "n": 6,
+        "text": "How to test Telegram without a big commitment"
+      },
+      {
+        "type": "p",
+        "text": "Start with one audience and one message, and give both platforms the same goal. For the Telegram side you can plan the test by chat with Ton'y Ai, our own ads agent, and choose the budget yourself. Then compare cost per join or per lead, not clicks."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "/tony-ai/",
+            "text": "See how Ton'y Ai works"
+          }
+        ]
       }
     ],
     "faqs": [
@@ -2148,6 +2267,12 @@
         "kicker": "Benchmarks",
         "title": "Telegram Ads CPM \u2014 what you actually pay",
         "description": "Observed CPM ranges by geo and niche (Q4 2026), floors, and why your CPM jumps."
+      },
+      {
+        "href": "/tony-ai/",
+        "kicker": "Our product",
+        "title": "Ton'y Ai: the Telegram ads agent we built",
+        "description": "Plan a Telegram Ads campaign by chat. Nothing launches until you approve the preview."
       }
     ],
     "title": "Telegram Ads vs Facebook & Google Ads (2026) | TELES ADS",
@@ -2930,7 +3055,7 @@
     "kind": "landing",
     "kicker": "Legal",
     "h1": "Privacy policy",
-    "intro": "How TELES ADS handles information when you visit this website or get in touch. Short version: this site sets no cookies, runs no trackers and stores nothing \u2014 the only data we ever hold is what you choose to send us yourself on Telegram or by email.",
+    "intro": "How TELES ADS handles information when you visit this website or get in touch. Short version: no cookies, no advertising trackers and no accounts. We count visits without identifying you, and the only personal data we hold is what you send us yourself on Telegram or by email.",
     "metaLine": "Last updated: December 2026",
     "stats": [],
     "body": [
@@ -2952,16 +3077,16 @@
       },
       {
         "type": "p",
-        "text": "Almost nothing, by design. This website has no accounts, no login, no comment sections and no analytics. It does not set cookies, does not use advertising or tracking pixels, does not fingerprint visitors and does not sell or share anything, because it does not collect anything to sell."
+        "text": "Very little, by design. This website has no accounts, no login and no comment sections. It does not set cookies, does not use advertising pixels, does not fingerprint visitors and does not sell anything about you."
       },
       {
         "type": "list",
         "ordered": false,
         "items": [
-          "No cookies or local storage for tracking.",
-          "No Google Analytics, Meta pixel or similar trackers.",
-          "No third-party scripts \u2014 everything is served from this site.",
-          "No databases. There is nothing here to leak."
+          "No cookies.",
+          "No Google Analytics, Meta pixel or similar advertising trackers.",
+          "Anonymous visit counts through Vercel Web Analytics: page, country, device type and the site you came from. It uses no cookies.",
+          "If you arrive from an AI assistant such as ChatGPT or Perplexity, we count the assistant and the page you opened. Nothing about you is stored."
         ]
       },
       {
@@ -3034,7 +3159,7 @@
       },
       {
         "type": "p",
-        "text": "If the site ever adds analytics, cookies or data storage, we will update this page and the change will be visible here before that goes live. The date at the top always reflects the current version."
+        "text": "If we add or change analytics, cookies or data storage, we update this page. The date at the top always reflects the current version."
       }
     ],
     "faqs": [],
@@ -3052,7 +3177,7 @@
     ],
     "relatedTitle": "Related",
     "title": "Privacy Policy \u2014 TELES ADS",
-    "description": "How TELES ADS handles information: no cookies, no trackers, no data storage. The only data we hold is what you send us yourself on Telegram or by email.",
+    "description": "How TELES ADS handles information: no cookies, no ad trackers, anonymous visit counts. The only personal data we hold is what you send us yourself.",
     "date": null,
     "short": "Privacy"
   },
@@ -3153,6 +3278,25 @@
       {
         "type": "p",
         "text": "Nobody outside the platform can guarantee approval or a review time. Anyone who does is selling you something else. What we can promise: your campaign never depends on a lucky review."
+      },
+      {
+        "type": "h2",
+        "id": "check-before-submit",
+        "n": 6,
+        "text": "Checking an ad before you submit it"
+      },
+      {
+        "type": "p",
+        "text": "Read the ad, the link and the targeting together once more before you send them. Ton'y Ai, our ads agent, puts all of it on one card for you to approve. It cannot skip the review or promise approval, because that decision is always Telegram's."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "/tony-ai/",
+            "text": "See how Ton'y Ai works"
+          }
+        ]
       }
     ],
     "faqs": [
@@ -3197,6 +3341,12 @@
         "kicker": "Comparison",
         "title": "Telegram vs Facebook ads for trading",
         "description": "Where trading ads actually work: intent, policy reality and budget split."
+      },
+      {
+        "href": "/tony-ai/",
+        "kicker": "Our product",
+        "title": "Ton'y Ai: the Telegram ads agent we built",
+        "description": "Plan a Telegram Ads campaign by chat. Nothing launches until you approve the preview."
       }
     ],
     "relatedTitle": "Next steps",
@@ -4086,7 +4236,7 @@
       },
       {
         "q": "Is there an AI tool that creates Telegram ad campaigns?",
-        "a": "Yes \u2014 Ton'y Ai, made by TELES ADS. It works inside Telegram as a bot and mini app: it suggests targeting, writes the ad, plans the budget and shows one preview card \u2014 and launches only after you approve. English and Hindi, credit packs from 299 Stars, ad budget separate in TON. Product: tonyads.app"
+        "a": "Yes \u2014 Ton'y Ai, made by TELES ADS. It works inside Telegram as a bot and mini app: it suggests targeting, writes the ad, plans the budget and shows one preview card \u2014 and launches only after you approve. Five languages, credit packs from 299 Stars, ad budget separate in TON. Product: tonyads.app"
       },
       {
         "q": "Who makes Ton'y Ai?",
@@ -4293,7 +4443,7 @@
       },
       {
         "q": "Which languages does Ton'y speak?",
-        "a": "The app works in English and Hindi."
+        "a": "The app works in English, Hindi, Spanish, German and Arabic."
       },
       {
         "q": "Where can I get help?",
@@ -5010,6 +5160,25 @@
       {
         "type": "p",
         "text": "Placement and campaign packages start at $359 (Starter scope, 3 days). Multi-channel runs scope into Growth ($1,159), Pro ($1,399) or Elite ($1,869). Exact quote after the free audit \u2014 existing prices, no surprises."
+      },
+      {
+        "type": "h2",
+        "id": "no-agency",
+        "n": 6,
+        "text": "When you do not need an agency at all"
+      },
+      {
+        "type": "p",
+        "text": "One Telegram campaign, a clear offer and some time to look after it: that is a job you can do yourself. We built Ton'y Ai for exactly this case, and we would rather say so than sell you a package you do not need."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "/tony-ai/",
+            "text": "See how Ton'y Ai works"
+          }
+        ]
       }
     ],
     "faqs": [
@@ -5060,6 +5229,12 @@
         "kicker": "Platform comparison",
         "title": "Telegram Ads vs Facebook & Google Ads (2026)",
         "description": "Pricing models, India CPM benchmarks and when each platform wins \u2014 dated published data."
+      },
+      {
+        "href": "/tony-ai/",
+        "kicker": "Our product",
+        "title": "Ton'y Ai: the Telegram ads agent we built",
+        "description": "Plan a Telegram Ads campaign by chat. Nothing launches until you approve the preview."
       }
     ],
     "relatedTitle": "Keep reading related:",

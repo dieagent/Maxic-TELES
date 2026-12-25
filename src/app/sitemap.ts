@@ -13,10 +13,14 @@ type Entry = MetadataRoute.Sitemap[number];
 const FALLBACK = process.env.SITEMAP_FALLBACK_DATE ?? "2026-12-20";
 const lastmod = (path: string): string => (dates as Record<string, string>)[path] ?? FALLBACK;
 
+/* The share image of a page, the same file its og:image points to. */
+const ogName = (path: string): string => path === "/" ? "home" : path.replace(/^\/|\/$/g, "").replace(/^blog\//, "").replace(/^work-/, "cs-");
+
 const entry = (path: string, priority: number, freq: "weekly" | "monthly"): Entry => ({
   url: `https://telesads.com${path}`,
   lastModified: lastmod(path),
   changeFrequency: freq,
+  images: [`https://telesads.com/assets/og/og-${ogName(path)}.jpg`],
   priority,
 });
 

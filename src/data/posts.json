@@ -64,6 +64,25 @@
    {
     "type": "p",
     "text": "Compare on cost per join, per source, not on clicks or impressions. That requires tracked links and join attribution set up before launch \u2014 retrofitting it after the fact is guesswork. Without per-source data you cannot tell which mechanism worked, and the temptation is to credit whichever one you already preferred."
+   },
+   {
+    "type": "h2",
+    "id": "run-it-yourself",
+    "n": 5,
+    "text": "Which one can you run yourself?"
+   },
+   {
+    "type": "p",
+    "text": "Telegram Ads are the easier half to run alone, because targeting, budget and results sit in one system. Ton'y Ai, the agent we built, plans that part with you by chat. Placements need negotiation with channel owners, and no tool replaces that."
+   },
+   {
+    "type": "links",
+    "items": [
+     {
+      "href": "/tony-ai/",
+      "text": "See how Ton'y Ai works"
+     }
+    ]
    }
   ],
   "faqs": [],
@@ -103,6 +122,12 @@
     "kicker": "Buyer's guide",
     "title": "How to choose a Telegram ads agency",
     "description": "Six questions, five red flags, one math \u2014 before you pay an agency."
+   },
+   {
+    "href": "/tony-ai/",
+    "kicker": "Our product",
+    "title": "Ton'y Ai: the Telegram ads agent we built",
+    "description": "Plan a Telegram Ads campaign by chat. Nothing launches until you approve the preview."
    }
   ],
   "title": "Telegram Ads vs Channel Placements: Which to Use | TELES ADS",
@@ -557,6 +582,25 @@
    {
     "type": "p",
     "text": "Our honest default for trading clients: run both in sequence where policy allows \u2014 Meta for finding hooks, Telegram for converting the traders those hooks describe. If eligibility paperwork is a wall, go Telegram-first and spend the energy on placements vetted properly."
+   },
+   {
+    "type": "h2",
+    "id": "try-telegram",
+    "n": 6,
+    "text": "A simple way to try the Telegram side"
+   },
+   {
+    "type": "p",
+    "text": "Take the message that already works for you and test it on Telegram with one audience. You can plan it with Ton'y Ai, our ads agent inside Telegram, and you see the ad, the targeting and the budget before you approve."
+   },
+   {
+    "type": "links",
+    "items": [
+     {
+      "href": "/tony-ai/",
+      "text": "See how Ton'y Ai works"
+     }
+    ]
    }
   ],
   "faqs": [
@@ -599,6 +643,12 @@
     "kicker": "Pricing",
     "title": "What Telegram advertising costs",
     "description": "The five factors that move your cost per join."
+   },
+   {
+    "href": "/tony-ai/",
+    "kicker": "Our product",
+    "title": "Ton'y Ai: the Telegram ads agent we built",
+    "description": "Plan a Telegram Ads campaign by chat. Nothing launches until you approve the preview."
    }
   ],
   "title": "Telegram vs Facebook Ads for Trading | TELES ADS",
@@ -701,6 +751,25 @@
    {
     "type": "p",
     "text": "Fixed-scope packages with published starting prices, reports on every run, before/after screenshots on our work page, and a hard no on guarantees we don't control \u2014 approval, members or returns. If you take nothing else from this page: hire whoever shows you unedited screenshots, whichever agency that is."
+   },
+   {
+    "type": "h2",
+    "id": "skip-the-agency",
+    "n": 6,
+    "text": "Or skip the agency"
+   },
+   {
+    "type": "p",
+    "text": "If you only need Telegram Ads and want to approve every step yourself, look at Ton'y Ai, our own ads agent. Credit packs start at 299 Stars and the ad budget is separate. For several platforms, landing pages or bots, an agency is the better fit."
+   },
+   {
+    "type": "links",
+    "items": [
+     {
+      "href": "/tony-ai/",
+      "text": "See how Ton'y Ai works"
+     }
+    ]
    }
   ],
   "faqs": [
@@ -743,6 +812,12 @@
     "kicker": "Insights",
     "title": "Telegram Ads vs channel placements",
     "description": "The two routes compared before you spend."
+   },
+   {
+    "href": "/tony-ai/",
+    "kicker": "Our product",
+    "title": "Ton'y Ai: the Telegram ads agent we built",
+    "description": "Plan a Telegram Ads campaign by chat. Nothing launches until you approve the preview."
    }
   ],
   "title": "How to Choose a Telegram Ads Agency | TELES ADS",

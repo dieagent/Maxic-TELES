@@ -47,21 +47,12 @@ export function initSite(page) {
   var hasGSAP = true;
   var animated = hasGSAP && !reduce;
   var lenis = null;
-  var loaderDone = false;
   page = page || "home";
 
   function $(s, c) { return (c || document).querySelector(s); }
   function $$(s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); }
   function isMobile() { return window.innerWidth < 768; }
-  function finishLoading() {
-    if (loaderDone) return;
-    loaderDone = true;
-    html.classList.remove("is-loading");
-    document.dispatchEvent(new Event("loader:done"));
-  }
-  function onLoaderDone(fn) {
-    if (loaderDone) fn(); else document.addEventListener("loader:done", fn, { once: true });
-  }
+  function showDecorations() { html.classList.remove("pre-motion"); }
 
   html.classList.add("js");
   var yearEl = $("[data-year]");
@@ -79,7 +70,7 @@ export function initSite(page) {
   window.addEventListener("resize", debounce(function () { placeServices(); if (hasGSAP) ScrollTrigger.refresh(); }, 200), SIG);
 
   if (!animated) {
-    finishLoading();
+    showDecorations();
     initMenu(false);
     initContact(false);
     initFaq(false);
@@ -106,7 +97,7 @@ export function initSite(page) {
     gsap.ticker.add(function (t) { lenis.raf(t * 1000); });
     gsap.ticker.lagSmoothing(0);
   }
-  if (lenis) lenis.stop(); // released when this page's loader exits
+  if (lenis) lenis.start();
 
   var fontsReady = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
   Promise.race([fontsReady, new Promise(function (r) { setTimeout(r, 2500); })]).then(function () {
@@ -116,7 +107,8 @@ export function initSite(page) {
     } else if ($(".ab-hero")) {
       setupAboutHero();
     }
-    runLoader();
+    showDecorations();
+    ScrollTrigger.refresh();
     initDualHeadings();
     initSplitHeadings();
     if (page === "home") {
@@ -153,58 +145,10 @@ export function initSite(page) {
   });
 
   /* =========================================================
-     LOADER — trail draws, letters pop, pink then orange strokes
-     slither out of the viewport to reveal the page
-     ========================================================= */
-  function runLoader() {
-    var loader = $(".loader");
-    var exited = false;
-    function exit() {
-      if (exited) return; exited = true;
-      finishLoading();
-      if (lenis) lenis.start();
-      ScrollTrigger.refresh();
-    }
-    setTimeout(exit, 6000);   // hard safety: never lock the visitor out
-
-    // Mark internal page-to-page navigation so the next page skips the loader.
-    $$('a[href^="/"]:not([href^="//"])').forEach(function (a) {
-      a.addEventListener("click", function () { try { sessionStorage.setItem("teles-nav", "1"); } catch (e) {} });
-    });
-    var internal = false;
-    try { internal = sessionStorage.getItem("teles-nav") === "1"; sessionStorage.removeItem("teles-nav"); } catch (e) {}
-    var navType = (performance.getEntriesByType && performance.getEntriesByType("navigation")[0] || {}).type;
-    if (internal && navType !== "reload") {
-      gsap.to(loader, { opacity: 0, duration: 0.3, onComplete: function () { gsap.set(loader, { clearProps: "opacity" }); } });
-      exit();
-      return;
-    }
-
-    var tMark = $$(".lg-0", loader);
-    var letters = $$(".lg:not(.lg-0)", loader);
-    var pink = $(".wipe-pink", loader), orange = $(".wipe-orange", loader);
-
-    gsap.set([pink, orange], { drawSVG: "0% 100%" });
-    gsap.set(tMark.concat(letters), { drawSVG: "0%" });
-
-    var tl = gsap.timeline();
-    tl.to(tMark, { drawSVG: "100%", duration: 0.9, ease: "power2.inOut", stagger: 0.25 })
-      .to(letters, { drawSVG: "100%", duration: 0.45, ease: "power2.out", stagger: 0.06 }, "-=0.3")
-      .fromTo(".loader-mark", { scale: 0.96 }, { scale: 1, duration: 0.6, ease: "back.out(3)" }, "-=0.2")
-      .add("wipe", "+=0.25")
-      .to(pink, { drawSVG: "100% 100%", duration: 0.85, ease: "power3.inOut" }, "wipe")
-      .to(".loader-logo", { opacity: 0, duration: 0.25 }, "wipe+=0.2")
-      .to(orange, { drawSVG: "100% 100%", duration: 0.85, ease: "power3.inOut" }, "wipe+=0.22")
-      .add(exit, "wipe+=0.55");
-  }
-
-  /* =========================================================
      HERO — lines rise, pills pop with masked text, swirls draw,
      illustration pops in then floats
      ========================================================= */
   function setupHero() {
-    var lines = $$(".hero-line");
-    var splits = lines.map(function (l) { return SplitText.create(l, { type: "lines", mask: "lines" }); });
     var pills = $$(".hero-pills .pill");
     pills.forEach(wrapPillText);
     var swirls = $$(".hero-swirl path");
@@ -212,7 +156,6 @@ export function initSite(page) {
     var trail = $(".art-trail");
     var sparks = $$(".spark");
 
-    splits.forEach(function (s) { gsap.set(s.lines, { yPercent: 105 }); });
     pills.forEach(function (p) { gsap.set(p, { rotation: readRot(p), scale: 0, y: 30 }); gsap.set($(".pill-mask > span", p), { yPercent: 105 }); });
     gsap.set(swirls, { drawSVG: "0%", strokeWidth: 0 });
     gsap.set(arts, { scale: 0, transformOrigin: "50% 100%", transformBox: "fill-box" });
@@ -220,9 +163,6 @@ export function initSite(page) {
     gsap.set(sparks, { scale: 0, transformOrigin: "50% 50%", transformBox: "fill-box" });
 
     var tl = gsap.timeline({ paused: true });
-    splits.forEach(function (s, i) {
-      tl.to(s.lines, { yPercent: 0, duration: 1.1, ease: "power4.out" }, i * 0.12);
-    });
     pills.forEach(function (p, i) {
       var t = 0.45 + i * 0.12;
       tl.to(p, { scale: 1, y: 0, duration: 0.75, ease: "back.out(2.2)" }, t)
@@ -243,7 +183,7 @@ export function initSite(page) {
       gsap.to(trail, { strokeDashoffset: -44, duration: 1.2, ease: "none", repeat: -1 });
       gsap.to(sparks, { scale: 0.6, rotation: 45, duration: 1.2, ease: "sine.inOut", yoyo: true, repeat: -1, stagger: 0.3 });
     }
-    onLoaderDone(function () { tl.play(); });
+    tl.play();
   }
 
   /* =========================================================
@@ -905,26 +845,17 @@ export function initSite(page) {
 
   /* Hero: letters bounce up, pills pop, swirl draws, illustration pops, intro rises line by line */
   function setupAboutHero() {
-    var lines = $$(".ab-line");
-    var chars = [];
-    lines.forEach(function (l) { chars = chars.concat(SplitText.create(l, { type: "words,chars", charsClass: "ch", wordsClass: "wd", mask: "chars" }).chars); });
     var pills = $$(".ab-pill");
     pills.forEach(function (p) { wrapPillText(p); gsap.set(p, { rotation: readRot(p), scale: 0, y: 30 }); gsap.set($(".pill-mask > span", p), { yPercent: 105 }); });
     var swirl = $(".ab-swirl path");
     var arts = $$(".ab-art .aa");
-    var intro = $(".ab-intro");
-    var introLines = intro ? SplitText.create(intro, { type: "lines", mask: "lines", linesClass: "ln" }).lines : [];
 
-    gsap.set(chars, { yPercent: 110 });
     gsap.set(swirl, { drawSVG: "0%", strokeWidth: 0 });
     gsap.set(arts, { scale: 0, rotation: -15 });
-    gsap.set(introLines, { yPercent: 110 });
 
     var tl = gsap.timeline({ paused: true });
-    tl.to(chars, { yPercent: 0, duration: 0.9, ease: "back.out(1.7)", stagger: 0.022 })
-      .to(swirl, { drawSVG: "100%", strokeWidth: isMobile() ? 22 : 28, duration: 1.4, ease: "power2.inOut" }, 0.2)
-      .to(arts, { scale: 1, rotation: 0, duration: 0.9, ease: "back.out(1.8)", stagger: 0.1 }, 0.45)
-      .to(introLines, { yPercent: 0, duration: 0.9, ease: "back.out(1.4)", stagger: 0.08 }, 0.7);
+    tl.to(swirl, { drawSVG: "100%", strokeWidth: isMobile() ? 22 : 28, duration: 1.4, ease: "power2.inOut" }, 0.2)
+      .to(arts, { scale: 1, rotation: 0, duration: 0.9, ease: "back.out(1.8)", stagger: 0.1 }, 0.45);
     pills.forEach(function (p, i) {
       var t = 0.6 + i * 0.15;
       tl.to(p, { scale: 1, y: 0, duration: 0.75, ease: "back.out(2.2)" }, t)
@@ -936,7 +867,7 @@ export function initSite(page) {
       gsap.to(".aa-burst", { scale: 1.08, duration: 0.6, ease: "sine.inOut", yoyo: true, repeat: -1 });
       gsap.to(".aa-blob", { rotation: 20, duration: 3, ease: "sine.inOut", yoyo: true, repeat: -1 });
     }, 1.8);
-    onLoaderDone(function () { tl.play(); });
+    tl.play();
   }
 
   /* Story: a thick orange line draws through the story, then its stroke
@@ -1138,16 +1069,11 @@ export function initSite(page) {
   /* Case study: hero image scales down into place, title letters bounce,
      text rises line by line, stats count up, gallery shots pop in */
   function initCase() {
-    var img = $(".cs-hero-img"), title = $(".cs-title"), back = $(".cs-back");
-    var chars = SplitText.create(title, { type: "words,chars", charsClass: "ch", mask: "chars" }).chars;
-    gsap.set(img, { scale: 1.25 });
-    gsap.set(chars, { yPercent: 110 });
+    var img = $(".cs-hero-img"), back = $(".cs-back");
     gsap.set(back, { scale: 0 });
     var tl = gsap.timeline({ paused: true })
-      .to(img, { scale: 1, duration: 1.6, ease: "power3.out" }, 0)
-      .to(chars, { yPercent: 0, duration: 0.9, ease: "back.out(1.7)", stagger: 0.03 }, 0.2)
       .to(back, { scale: 1, duration: 0.6, ease: "back.out(2.5)" }, 0.5);
-    onLoaderDone(function () { tl.play(); });
+    tl.play();
     gsap.to(img, { yPercent: 12, ease: "none", scrollTrigger: { trigger: ".cs-hero", start: "top top", end: "bottom top", scrub: 0.4 } });
 
     $$(".cs-h, .cs-p").forEach(function (el) {
@@ -1224,23 +1150,14 @@ export function initSite(page) {
      contact): hero builds in, text rises, stickers and cards pop
      ========================================================= */
   function initSeoPage() {
-    var title = $(".sp-title"), intro = $(".sp-intro");
-    var tLines = title ? SplitText.create(title, { type: "lines", mask: "lines", linesClass: "ln" }).lines : [];
-    var iLines = intro ? SplitText.create(intro, { type: "lines", mask: "lines", linesClass: "ln" }).lines : [];
-    var stats = $$(".sp-stat"), swirl = $(".sp-swirl path"), top = $$(".sp-crumbs, .sp-kicker, .sp-meta");
+    var stats = $$(".sp-stat"), swirl = $(".sp-swirl path");
     stats.forEach(function (st) { gsap.set(st, { rotation: readRot(st) }); });
-    gsap.set(tLines, { yPercent: 110 });
-    gsap.set(iLines, { yPercent: 110 });
     gsap.set(stats, { scale: 0, y: 40 });
-    gsap.set(top, { opacity: 0, y: 16 });
     if (swirl) gsap.set(swirl, { drawSVG: "0%", strokeWidth: 0 });
     var tl = gsap.timeline({ paused: true })
-      .to(top, { opacity: 1, y: 0, duration: 0.5, stagger: 0.08 }, 0)
-      .to(tLines, { yPercent: 0, duration: 1, ease: "back.out(1.5)", stagger: 0.1 }, 0.1)
-      .to(iLines, { yPercent: 0, duration: 0.8, ease: "power3.out", stagger: 0.06 }, 0.45)
       .to(stats, { scale: 1, y: 0, duration: 0.7, ease: "back.out(2.2)", stagger: 0.1 }, 0.6);
     if (swirl) tl.to(swirl, { drawSVG: "100%", strokeWidth: isMobile() ? 22 : 28, duration: 1.4, ease: "power2.inOut" }, 0.2);
-    onLoaderDone(function () { tl.play(); });
+    tl.play();
 
     $$(".sp-h2").forEach(function (h) {
       gsap.from(h, { y: 40, opacity: 0, duration: 0.8, ease: "back.out(1.6)", scrollTrigger: { trigger: h, start: "top 88%", once: true } });

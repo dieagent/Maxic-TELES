@@ -14,7 +14,7 @@ export default function About() {
       <JsonLd data={graph(webpage("/about", title, description, "AboutPage"), breadcrumb([["Home", "/"], ["About", "/about"]]), faqPage(pageFaqs.about),
         { "@type": "Person", "@id": "https://telesads.com/#shah-tosif", name: "Shah Tosif", jobTitle: "Founder", url: "https://telesads.com/about/", sameAs: ["https://t.me/irugy"], worksFor: { "@id": "https://telesads.com/#organization" },
           image: "https://telesads.com/team/teles-team-shah-tosif-founder-512.webp",
-          description: "Founder of TELES ADS, a Telegram-first advertising agency serving India, the UAE and clients worldwide." })} />
+          description: "Founder of TELES ADS, a Telegram-first advertising agency with clients worldwide." })} />
       <AboutBody />
       <Faq faqs={pageFaqs.about} />
     </Shell>

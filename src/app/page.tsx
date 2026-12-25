@@ -5,7 +5,7 @@ import { buildMetadata, graph, webpage, faqPage, organization, offers, DOMAIN, O
 import site from "@/data/site.json";
 
 const title = "TELES ADS | Telegram Advertising & Growth Agency";
-const description = "Teles Ads is a Telegram-first ad agency running Forex, crypto and trading-channel campaigns in India, the UAE and worldwide, from $359.";
+const description = "Teles Ads is a Telegram-first ad agency. We run Forex, crypto and trading-channel campaigns for clients worldwide, from $359.";
 export const metadata = buildMetadata({ path: "/", title, description });
 
 /* Service + Offer nodes (Phase 4 GEO graph, matches ai/service.json) */

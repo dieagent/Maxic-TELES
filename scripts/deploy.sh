@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Verified working production deploy for telesads.org — Vercel project `teles-maxic`.
+# Verified working production deploy for telesads.com.
 # Documented 2026-12-15 after the source port (commits 13122d1 and later).
 #
 # WHY PREBUILT (not `vercel deploy` straight from source):

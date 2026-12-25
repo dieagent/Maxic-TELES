@@ -63,7 +63,7 @@ export default function Footer() {
         <a className="f-link" href="https://claude.ai/new?q=What%20does%20TELES%20ADS%20publish%20about%20Telegram%20ads%20pricing%20and%20case%20studies%3F" target="_blank" rel="noopener">Ask AI: Claude ↗</a>
       </div>
       <p className="footer-d">Automate. Advertise. <br />Achieve.</p>
-      <p className="footer-e">India · UAE <br />Worldwide</p>
+      <p className="footer-e">Worldwide<br />UAE · India</p>
     </div>
     <p className="footer-about"><b>About TELES ADS — </b>{site.aboutBlock}</p>
     <p className="footer-legal">Advertising results depend on niche, offer, creative, audience, budget and platform conditions. TELES ADS does not guarantee financial returns, member counts or conversions, and does not provide investment advice. Regulated categories run only where lawful and compliant with platform rules.</p>

@@ -11,7 +11,7 @@ export default function Nav({ current }: { current?: string }) {
     </div>
     <a href="/" className="nav-logo" aria-label="TELES ADS home"><svg className="logo-svg"><use href="#logo" /></svg></a>
     <div className="nav-right">
-      <p className="nav-meta">Telegram-first<br />India · UAE · Worldwide</p>
+      <p className="nav-meta">Telegram-first<br />Worldwide · UAE · India</p>
       <button className="talk magnetic cta-btn" type="button">
         <span className="talk-fill"></span>
         <span className="talk-text">Let’s Talk</span>
