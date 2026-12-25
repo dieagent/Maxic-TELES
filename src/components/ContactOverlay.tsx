@@ -9,7 +9,7 @@ export default function ContactOverlay() {
     <div className="contact-inner">
       <div className="contact-top"><span className="contact-logo" role="img" aria-label="TELES ADS"><svg className="logo-svg"><use href="#logo" /></svg></span><button className="contact-close" type="button"><span>Close</span> ✕</button></div>
       <div className="contact-left">
-        <h2 id="contact-title" className="contact-title">Let’s grow<br />something</h2>
+        <h2 id="contact-title" className="contact-title">Let’s grow <br />something</h2>
         <p className="contact-copy">The fastest way to reach us is Telegram. Tell us what you’re growing, who it’s for and your budget range.</p>
       </div>
       <div className="contact-right">

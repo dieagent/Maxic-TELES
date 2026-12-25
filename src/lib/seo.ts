@@ -71,8 +71,7 @@ export const organization: Json = {
 };
 
 export const website: Json = {
-  "@type": "WebSite", "@id": `${DOMAIN}/#website`, url: `${DOMAIN}/`, name: "TELES ADS", publisher: { "@id": ORG_ID }, inLanguage: "en",
-  potentialAction: { "@type": "SearchAction", target: { "@type": "EntryPoint", urlTemplate: `${DOMAIN}/?s={search_term_string}` }, "query-input": "required name=search_term_string" },
+  "@type": "WebSite", "@id": `${DOMAIN}/#website`, url: `${DOMAIN}/`, name: "TELES ADS", publisher: { "@id": ORG_ID }, inLanguage: "en" "query-input": "required name=search_term_string" },
 };
 
 export const offers: Json = {
@@ -84,7 +83,7 @@ export const offers: Json = {
     price: String(p.price),
     priceCurrency: "USD",
     description: `${p.summary} Duration: ${p.per === "month" ? "1 month" : p.per}. Reach figures are targets, not guarantees.`,
-    url: `${DOMAIN}/telegram-ads-cost`,
+    url: `${DOMAIN}/telegram-ads-cost/`,
   })),
 };
 
@@ -102,14 +101,16 @@ export function faqPage(faqs: { q: string; a: string }[]): Json {
 }
 
 export function service(path: string, name: string, serviceType: string, description: string, withOffers = false): Json {
-  const s: Json = { "@type": "Service", "@id": `${DOMAIN}${path}#service`, name, serviceType, description, url: DOMAIN + path, provider: { "@id": ORG_ID }, areaServed: organization.areaServed };
+  const norm = path === "/" ? "/" : (path.endsWith("/") ? path : path + "/");
+  const s: Json = { "@type": "Service", "@id": `${DOMAIN}${norm}#service`, name, serviceType, description, url: DOMAIN + norm, provider: { "@id": ORG_ID }, areaServed: organization.areaServed };
   if (withOffers) s.offers = (offers as { itemListElement: Json[] }).itemListElement;
   return s;
 }
 
 export function article(path: string, headline: string, description: string, image: string, published: string, type = "Article", extra: Json = {}): Json {
+  const norm = path === "/" ? "/" : (path.endsWith("/") ? path : path + "/");
   return {
-    "@type": type, "@id": `${DOMAIN}${path}#article`, headline, description, url: DOMAIN + path, image: DOMAIN + image,
+    "@type": type, "@id": `${DOMAIN}${norm}#article`, headline, description, url: DOMAIN + norm, image: DOMAIN + image,
     datePublished: published, dateModified: lastChanged(path), author: { "@id": ORG_ID }, publisher: { "@id": ORG_ID }, inLanguage: "en", mainEntityOfPage: DOMAIN + path, ...extra,
   };
 }

@@ -36,7 +36,7 @@ function Linked({ text }: { text: string }) {
 
 function BodyBlock({ b }: { b: Block }) {
   switch (b.type) {
-    case "h2": return <h2 className="sp-h2" id={b.id}><span className="sp-n">{String(b.n).padStart(2, "0")}</span>{b.text}</h2>;
+    case "h2": return <h2 className="sp-h2" id={b.id}><span className="sp-n">{String(b.n).padStart(2, "0")}</span>{" "}{b.text}</h2>;
     case "h3": return <h3 className="sp-h3">{b.text}</h3>;
     case "p": return <p className="sp-p"><Linked text={b.text} /></p>;
     case "label": return <p className="sp-label">{b.text}</p>;

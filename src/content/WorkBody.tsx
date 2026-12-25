@@ -7,8 +7,8 @@ export default function WorkBody() {
     <main id="main" className="page-work">
     <section className="ab-hero work-hero" id="top">
       <h1 className="ab-title" aria-label="A few channels we helped grow">
-        <span className="ab-line ab-line--1" aria-hidden="true">A few channels</span>
-        <span className="ab-line ab-line--2" aria-hidden="true">we helped grow</span>
+        <span className="ab-line ab-line--1">A few channels</span>{" "}
+        <span className="ab-line ab-line--2">we helped grow</span>
       </h1>
       <span className="pill pill--ink ab-pill" style={{"--r": "4deg", "left": "60%", "top": "21%"}}>real screenshots</span>
       <span className="pill pill--ink ab-pill" style={{"--r": "-6deg", "left": "5%", "top": "43%"}}>Telegram Ads</span>
@@ -35,7 +35,7 @@ export default function WorkBody() {
     <section className="work work--page" id="work">
       <div className="sec-head">
         <p className="kicker">All work</p>
-        <h2 className="sec-title dual" data-split>Before,<br />after, proof</h2>
+        <h2 className="sec-title dual" data-split>Before, <br />after, proof</h2>
       </div>
       <div className="projects">{site.clients.map((c) => <ProjectCard key={c.slug} slug={c.slug} />)}      </div>
     </section>

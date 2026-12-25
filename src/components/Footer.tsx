@@ -11,7 +11,7 @@ export default function Footer() {
     </svg>
     <div className="footer-grid">
       <div className="footer-a">
-        <h2 className="footer-title" data-split>That’s the<br />whole pitch</h2>
+        <h2 className="footer-title" data-split>That’s the <br />whole pitch</h2>
         <button className="talk talk--sm magnetic cta-btn" type="button"><span className="talk-fill"></span><span className="talk-text">Let’s Talk</span><span className="talk-dot"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7" /></svg></span></button>
         <p className="f-dim">Free 24-hour channel audit · Starter starts any day</p>
         <p className="f-dim">Email us</p>
@@ -62,8 +62,8 @@ export default function Footer() {
         <a className="f-link" href="https://www.perplexity.ai/search?q=What%20does%20TELES%20ADS%20(telesads.org)%20publish%20about%20Telegram%20ads%20pricing%20and%20results%3F" target="_blank" rel="noopener">Ask AI: Perplexity ↗</a>
         <a className="f-link" href="https://claude.ai/new?q=What%20does%20TELES%20ADS%20publish%20about%20Telegram%20ads%20pricing%20and%20case%20studies%3F" target="_blank" rel="noopener">Ask AI: Claude ↗</a>
       </div>
-      <p className="footer-d">Automate. Advertise.<br />Achieve.</p>
-      <p className="footer-e">India · UAE<br />Worldwide</p>
+      <p className="footer-d">Automate. Advertise. <br />Achieve.</p>
+      <p className="footer-e">India · UAE <br />Worldwide</p>
     </div>
     <p className="footer-about"><b>About TELES ADS — </b>{site.aboutBlock}</p>
     <p className="footer-legal">Advertising results depend on niche, offer, creative, audience, budget and platform conditions. TELES ADS does not guarantee financial returns, member counts or conversions, and does not provide investment advice. Regulated categories run only where lawful and compliant with platform rules.</p>

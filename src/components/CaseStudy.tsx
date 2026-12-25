@@ -49,7 +49,7 @@ export default function CaseStudy({ data }: { data: Case }) {
       </section>
 
       <section className="work cs-more">
-        <div className="sec-head"><p className="kicker">Featured work</p><h2 className="sec-title dual" data-split="">More<br />work</h2></div>
+        <div className="sec-head"><p className="kicker">Featured work</p><h2 className="sec-title dual" data-split="">More <br />work</h2></div>
         <div className="projects">{more.map((m) => <ProjectCardInner key={m.slug} slug={m.slug} />)}</div>
       </section>
     </main>

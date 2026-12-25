@@ -15,9 +15,9 @@ export default function HomeBody() {
       <svg className="hero-swirl hero-swirl--r" viewBox="0 0 300 700" aria-hidden="true"><path d="M360 20 C 200 40, 80 180, 110 300 C 140 420, 300 420, 280 300 C 260 180, 120 220, 70 340 C 30 440, 150 560, 360 560" /></svg>
 
       <h1 className="hero-title" aria-label="Telegram Ads Agency for Forex, Crypto and Trading Channels">
-        <span className="hero-line" aria-hidden="true">Telegram Ads Agency</span>
-        <span className="hero-line hero-line--big" aria-hidden="true">for Forex, Crypto and Trading Channels</span>
-        <span className="hero-line hero-tagline" style={{display: "block", fontSize: "clamp(1rem,1.6vw,1.25rem)", letterSpacing: ".14em", textTransform: "uppercase", opacity: .72, marginTop: "1.2rem", fontWeight: 600}}>Built to be seen</span>
+        <span className="hero-line">Telegram Ads Agency</span>{" "}
+        <span className="hero-line hero-line--big">for Forex, Crypto and Trading Channels</span>{" "}
+        <span className="hero-line hero-tagline" aria-hidden={undefined} style={{display: "block", fontSize: "clamp(1rem,1.6vw,1.25rem)", letterSpacing: ".14em", textTransform: "uppercase", opacity: .72, marginTop: "1.2rem", fontWeight: 600}}>Built to be seen</span>
       </h1>
       <a className="hero-offer hero-offer--tony" href="https://tonyads.app/" target="_blank" rel="noopener">
         <TonyMascot /><span>Ton&apos;y Ai is live: plan Telegram ads by chat <span className="hero-offer-dot">→</span> tonyads.app</span>
@@ -130,12 +130,12 @@ export default function HomeBody() {
     <section className="work" id="work">
       <div className="sec-head">
         <p className="kicker">Selected work</p>
-        <h2 className="sec-title dual" data-split>Channels<br />we grew</h2>
+        <h2 className="sec-title dual" data-split>Channels <br />we grew</h2>
       </div>
       <div className="projects">{["forex-advance", "trading-signals", "fxtradingvision", "quotex", "gtmofx", "forex-gold-analysis"].map((s) => <ProjectCard key={s} slug={s} />)}      </div>
 
       <div className="projects-end">
-        <h3 className="projects-end-title">There’s more where<br />that came from</h3>
+        <h3 className="projects-end-title">There’s more where <br />that came from</h3>
         <span className="pill pill--ink pe-pill" style={{"--r": "-6deg", "left": "8%", "top": "22%"}}>Forex</span>
         <span className="pill pill--ink pe-pill" style={{"--r": "8deg", "left": "74%", "top": "18%"}}>Binary</span>
         <span className="pill pill--ink pe-pill" style={{"--r": "-4deg", "left": "66%", "top": "52%"}}>Crypto</span>
@@ -147,7 +147,7 @@ export default function HomeBody() {
     <section className="services" id="services">
       <div className="sec-head sec-head--services">
         <p className="kicker">Our services</p>
-        <h2 className="sec-title dual" data-split>This is<br />what we do</h2>
+        <h2 className="sec-title dual" data-split>This is <br />what we do</h2>
       </div>
       <div className="services-stage">
         <svg className="services-path" viewBox="0 0 1000 2400" preserveAspectRatio="none" aria-hidden="true">
@@ -170,7 +170,7 @@ export default function HomeBody() {
     <section className="pricing" id="tony-ai">
       <div className="sec-head">
         <p className="kicker">Our own AI agent</p>
-        <h2 className="sec-title dual" data-split>Prefer to<br />run it yourself?</h2>
+        <h2 className="sec-title dual" data-split>Prefer to <br />run it yourself?</h2>
       </div>
       <p className="plans-note">Ton'y Ai is the Telegram ads agent we built. Tell it what you want to promote, check the preview and approve — it launches only after you do.</p>
       <p style={{ textAlign: "center", marginTop: 28 }}><Talk label="See how Ton'y works" href="/tony-ai/" /></p>
@@ -181,7 +181,7 @@ export default function HomeBody() {
     <section className="pricing" id="pricing">
       <div className="sec-head">
         <p className="kicker">Packages</p>
-        <h2 className="sec-title dual" data-split>Pick your<br />push</h2>
+        <h2 className="sec-title dual" data-split>Pick your <br />push</h2>
       </div>
       <Plans variant="features" />
       <p className="plans-note">Reach figures are campaign targets, not guarantees. Member growth depends on your niche, offer, creative and budget.</p>
@@ -198,7 +198,7 @@ export default function HomeBody() {
     <section className="principles" id="principles">
       <div className="sec-head sec-head--center">
         <p className="kicker">How we think</p>
-        <h2 className="sec-title dual" data-split>Four rules,<br />no exceptions</h2>
+        <h2 className="sec-title dual" data-split>Four rules, <br />no exceptions</h2>
       </div>
       <div className="deck-panel">
         <button className="deck-next" type="button" aria-label="Next card"><svg viewBox="0 0 16 16"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5" /></svg></button>
@@ -218,7 +218,7 @@ export default function HomeBody() {
     <section className="faq" id="faq">
       <div className="faq-left">
         <p className="kicker">Frequently asked questions</p>
-        <h2 className="sec-title dual" data-split>Questions<br />we get a lot</h2>
+        <h2 className="sec-title dual" data-split>Questions <br />we get a lot</h2>
         <svg className="faq-art" viewBox="0 0 420 300" aria-hidden="true">
           <g className="faq-bot">
             <path d="M210 70 V40" /><circle cx="210" cy="32" r="10" fill="var(--orange)" />

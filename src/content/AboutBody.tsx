@@ -10,8 +10,8 @@ export default function AboutBody() {
     
     <section className="ab-hero" id="top">
       <h1 className="ab-title" aria-label="Small team, big Telegram energy">
-        <span className="ab-line ab-line--1" aria-hidden="true">Small team,</span>
-        <span className="ab-line ab-line--2" aria-hidden="true">big Telegram energy</span>
+        <span className="ab-line ab-line--1">Small team,</span>{" "}
+        <span className="ab-line ab-line--2">big Telegram energy</span>
       </h1>
       <span className="pill pill--ink ab-pill" style={{"--r": "3deg", "left": "64%", "top": "22%"}}>growth agency</span>
       <span className="pill pill--ink ab-pill" style={{"--r": "-6deg", "left": "5%", "top": "43%"}}>Telegram-first</span>
@@ -98,7 +98,7 @@ export default function AboutBody() {
       <section className="about-fact" id="about-block">
         <div className="sec-head">
           <p className="kicker">About TELES ADS</p>
-          <h2 className="sec-title dual" data-split>The facts,<br />in one place</h2>
+          <h2 className="sec-title dual" data-split>The facts, <br />in one place</h2>
         </div>
         <p className="story-text" style={{ maxWidth: "70ch" }}>{site.aboutBlock}</p>
       </section>
@@ -106,7 +106,7 @@ export default function AboutBody() {
       <section className="team" id="team">
         <div className="sec-head">
           <p className="kicker">The team</p>
-          <h2 className="sec-title" data-split>The people<br />behind the channels</h2>
+          <h2 className="sec-title" data-split>The people <br />behind the channels</h2>
         </div>
         <div className="team-grid">
           <article className="member" data-bio="Owner of TELES ADS.|For new campaigns and partnerships, message the team at @TeIeAd on Telegram.">
@@ -129,7 +129,7 @@ export default function AboutBody() {
     <section className="moodboard">
       <div className="sec-head">
         <p className="kicker">Off the clock</p>
-        <h2 className="sec-title dual" data-split>Behind<br />the work</h2>
+        <h2 className="sec-title dual" data-split>Behind <br />the work</h2>
       </div>
       <div className="slider mood-row" data-speed="1" data-dir="-1" data-hover-slow>
         <div className="slider-track">
@@ -187,7 +187,7 @@ export default function AboutBody() {
     <section className="caps">
       <div className="sec-head">
         <p className="kicker">Capabilities</p>
-        <h2 className="sec-title dual" data-split>We’ve got<br />range</h2>
+        <h2 className="sec-title dual" data-split>We’ve got <br />range</h2>
       </div>
       <ul className="cap-list">
         <li>Telegram Channel Promotion</li><li>Audience Acquisition</li><li>Channel Discovery</li><li>Competitor Research</li>
