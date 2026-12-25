@@ -19,7 +19,7 @@ const Avatar = ({ m, big = false }: { m: Member; big?: boolean }) => (
 const Card = ({ m, big = false }: { m: Member; big?: boolean }) => (
   <article className={`team-card${big ? " team-card--big" : ""}${m.tony ? " team-card--tony" : ""}`} data-team>
     {m.tony ? <TonyMascot live className="team-avatar" label="Ton'y Ai mascot, a white star with two eyes" /> : <Avatar m={m} big={big} />}
-    <h3 className="team-name">{m.name}{m.badge && <span className="team-soon">{m.badge}</span>}</h3>
+    <h3 className="team-name">{m.name}{" "}{m.badge && <span className="team-soon">{m.badge}</span>}</h3>
     <p className="team-role">{m.role}</p>
     <p className="team-line">{m.line}</p>
     {m.link && (
@@ -37,7 +37,7 @@ export function TeamSection() {
     <section className="meet-team" id="meet-the-team">
       <div className="sec-head">
         <p className="kicker">Meet the team</p>
-        <h2 className="sec-title dual" data-split>The people<br />and the bots</h2>
+        <h2 className="sec-title dual" data-split>The people <br />and the bots</h2>
         <p className="meet-team-note">Illustrated avatars of our team.</p>
       </div>
       <div className="team-grid">

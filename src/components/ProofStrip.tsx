@@ -13,7 +13,7 @@ export default function ProofStrip() {
     <section className="proof" id="proof">
       <div className="sec-head">
         <p className="kicker">The proof</p>
-        <h2 className="sec-title dual" data-split>Facts you<br />can check</h2>
+        <h2 className="sec-title dual" data-split>Facts you <br />can check</h2>
         <p className="proof-sub">We don’t paste invented quotes. Everything here is verifiable: case studies with per-join math, screenshots from the channels, and a public feedback channel you can read yourself.</p>
       </div>
       <div className="proof-grid">

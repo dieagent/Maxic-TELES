@@ -114,7 +114,7 @@ export default function SeoPage({ page, stage }: { page: ContentPage; stage?: Re
 
       {page.pricing && (
         <section className="sp-plans">
-          <div className="sec-head"><p className="kicker">Packages</p><h2 className="sec-title dual" data-split="">Starting<br />prices</h2></div>
+          <div className="sec-head"><p className="kicker">Packages</p><h2 className="sec-title dual" data-split="">Starting <br />prices</h2></div>
           <PlansInner variant="summary" />
           <p className="plans-note">Reach figures are campaign targets, not guarantees. Prices are starting points; a written quote confirms scope and whether ad spend is included.</p>
         </section>

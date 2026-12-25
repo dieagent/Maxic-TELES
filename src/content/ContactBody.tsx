@@ -42,7 +42,7 @@ export default function ContactBody() {
     <section className="sp-body" id="after">
       <aside className="sp-toc"></aside>
       <div className="sp-content">
-        <h2 className="sp-h2" id="after-you-send"><span className="sp-n">01</span>What happens after you send it</h2>
+        <h2 className="sp-h2" id="after-you-send"><span className="sp-n">01</span>{" "}What happens after you send it</h2>
         <ol className="sp-list">
           <li>We read the brief and reply with questions or a plan — usually the same day on Telegram.</li>
           <li>You get a written quote with exact scope and total budget, including whether ad spend is included, before anything is committed.</li>

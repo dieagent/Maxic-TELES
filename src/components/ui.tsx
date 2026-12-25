@@ -117,7 +117,7 @@ export function Cases({ slugs }: { slugs: string[] }) {
   if (!slugs.length) return null;
   return (
     <section className="work sp-cases">
-      <div className="sec-head"><p className="kicker">Proof</p><h2 className="sec-title dual" data-split="">Channels<br />we grew</h2></div>
+      <div className="sec-head"><p className="kicker">Proof</p><h2 className="sec-title dual" data-split="">Channels <br />we grew</h2></div>
       <div className="projects">{slugs.map((s) => <ProjectCardInner key={s} slug={s} />)}</div>
     </section>
   );
