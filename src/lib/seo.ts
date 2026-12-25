@@ -71,7 +71,7 @@ export const organization: Json = {
 };
 
 export const website: Json = {
-  "@type": "WebSite", "@id": `${DOMAIN}/#website`, url: `${DOMAIN}/`, name: "TELES ADS", publisher: { "@id": ORG_ID }, inLanguage: "en" "query-input": "required name=search_term_string" },
+  "@type": "WebSite", "@id": `${DOMAIN}/#website`, url: `${DOMAIN}/`, name: "TELES ADS", publisher: { "@id": ORG_ID }, inLanguage: "en",
 };
 
 export const offers: Json = {
