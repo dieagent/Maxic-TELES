@@ -27,7 +27,7 @@ function Linked({ text }: { text: string }) {
   const parts = text.split(URL_RE);
   return (<>{parts.map((part, i) => {
     if (/^https?:\/\//.test(part)) {
-      const ext = !part.startsWith("https://telesads.org");
+      const ext = !part.startsWith("https://telesads.com");
       return <a key={i} href={part} {...(ext ? { target: "_blank", rel: "noopener" } : {})}>{part}</a>;
     }
     return part;

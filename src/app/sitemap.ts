@@ -14,7 +14,7 @@ const FALLBACK = process.env.SITEMAP_FALLBACK_DATE ?? "2026-12-20";
 const lastmod = (path: string): string => (dates as Record<string, string>)[path] ?? FALLBACK;
 
 const entry = (path: string, priority: number, freq: "weekly" | "monthly"): Entry => ({
-  url: `https://telesads.org${path}`,
+  url: `https://telesads.com${path}`,
   lastModified: lastmod(path),
   changeFrequency: freq,
   priority,

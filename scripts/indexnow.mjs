@@ -39,7 +39,7 @@ if (!arg || arg === "--all") {
   paths = process.argv.slice(2).map((p) => (p.endsWith("/") ? p : p + "/"));
 }
 
-const urlList = paths.map((p) => `https://telesads.org${p}`);
+const urlList = paths.map((p) => `https://telesads.com${p}`);
 const body = { host: HOST, key: KEY, keyLocation: `https://${HOST}/${KEY}.txt`, urlList };
 
 const res = await fetch(ENDPOINT, {

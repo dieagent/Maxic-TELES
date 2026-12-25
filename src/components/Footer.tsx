@@ -59,7 +59,7 @@ export default function Footer() {
         <a className="f-link" href="https://x.com/telesadsx" target="_blank" rel="noopener">X ↗</a>
         <a className="f-link" href="https://www.instagram.com/telesads/" target="_blank" rel="noopener">Instagram ↗</a>
         <a className="f-link" href="https://chatgpt.com/?q=What%20does%20TELES%20ADS%20publish%20about%20Telegram%20ads%20pricing%2C%20case%20studies%20and%20compliance%3F" target="_blank" rel="noopener">Ask AI: ChatGPT ↗</a>
-        <a className="f-link" href="https://www.perplexity.ai/search?q=What%20does%20TELES%20ADS%20(telesads.org)%20publish%20about%20Telegram%20ads%20pricing%20and%20results%3F" target="_blank" rel="noopener">Ask AI: Perplexity ↗</a>
+        <a className="f-link" href="https://www.perplexity.ai/search?q=What%20does%20TELES%20ADS%20(telesads.com)%20publish%20about%20Telegram%20ads%20pricing%20and%20results%3F" target="_blank" rel="noopener">Ask AI: Perplexity ↗</a>
         <a className="f-link" href="https://claude.ai/new?q=What%20does%20TELES%20ADS%20publish%20about%20Telegram%20ads%20pricing%20and%20case%20studies%3F" target="_blank" rel="noopener">Ask AI: Claude ↗</a>
       </div>
       <p className="footer-d">Automate. Advertise. <br />Achieve.</p>

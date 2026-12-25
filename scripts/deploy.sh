@@ -40,7 +40,7 @@ npx vercel deploy --prebuilt --prod --yes --token "$VERCEL_TOKEN"
 echo "==> 5/5 smoke test"
 fail=0
 for p in "" about/ work/ case-studies/ telegram-ads-cpm/ best-telegram-ads-agencies/ ai/summary.json .well-known/ai.txt rss.xml robots.txt; do
-  code=$(curl -s -o /dev/null -w '%{http_code}' -A "Mozilla/5.0 Chrome/126" "https://telesads.org/$p")
+  code=$(curl -s -o /dev/null -w '%{http_code}' -A "Mozilla/5.0 Chrome/126" "https://telesads.com/$p")
   echo "  $code /$p"
   [ "$code" != "200" ] && fail=1
 done

@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 
 /**
- * Phase 6 — AI-referral tracking (telesads.org).
+ * Phase 6 — AI-referral tracking (telesads.com).
  * Classifies the visit referrer against the AI platforms named in the master
  * plan, then (1) fires a Vercel Web Analytics custom event "AI referral" and
  * (2) pings the first-party counter (teles-reflog) that feeds the weekly

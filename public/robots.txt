@@ -61,4 +61,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://telesads.org/sitemap.xml
+Sitemap: https://telesads.com/sitemap.xml

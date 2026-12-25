@@ -55,7 +55,7 @@ for (const dir of pages.sort()) {
   const nodes = graphs.flatMap((g) => (g["@graph"] ? g["@graph"] : [g]));
   checked++;
   const byId = new Map(nodes.filter((n) => n["@id"]).map((n) => [n["@id"], n]));
-  const org = nodes.find((n) => n["@id"] === "https://telesads.org/#organization");
+  const org = nodes.find((n) => n["@id"] === "https://telesads.com/#organization");
   const types = new Set(nodes.map((n) => n["@type"]));
 
   if (org) {

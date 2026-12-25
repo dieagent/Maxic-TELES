@@ -59,6 +59,17 @@
       "source": "/agent/",
       "destination": "/tony-ai/",
       "statusCode": 301
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.telesads.com"
+        }
+      ],
+      "destination": "https://telesads.com/$1",
+      "statusCode": 301
     }
   ]
 }

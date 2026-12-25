@@ -9,7 +9,7 @@
  * audit CLI when available. Saves a dated result file under results/citations/
  * and appends one line to results/citations/history.jsonl for trend tracking.
  *
- * Usage:  node scripts/citation-track.mjs [--url https://telesads.org]
+ * Usage:  node scripts/citation-track.mjs [--url https://telesads.com]
  *         node scripts/citation-track.mjs --from-json <file>
  *             (--from-json merges externally collected search results — e.g.
  *              produced by the session web-search tooling, the same proxy used
@@ -25,7 +25,7 @@ import path from "node:path";
 
 const SITE = process.argv.includes("--url")
   ? process.argv[process.argv.indexOf("--url") + 1].replace(/\/$/, "")
-  : "https://telesads.org";
+  : "https://telesads.com";
 const HOST = SITE.replace(/^https?:\/\//, "");
 
 const PROMPTS = [

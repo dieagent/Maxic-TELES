@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import site from "@/data/site.json";
 import dates from "@/data/dates.json";
 
-export const DOMAIN = "https://telesads.org";
+export const DOMAIN = "https://telesads.com";
 export const ORG_ID = `${DOMAIN}/#organization`;
 
 /* Real last-changed date per URL (generated from git history by scripts/sitemap-dates.mjs). */

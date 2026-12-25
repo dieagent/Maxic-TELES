@@ -2,7 +2,7 @@
 # Syntax per site: https://site.spawning.ai/spawning-zh-subprotocols
 
 Info-contact: work@telesads.com
-Info-urls: https://telesads.org/llms.txt
+Info-urls: https://telesads.com/llms.txt
 
 Permission-Allow: GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-User, Claude-SearchBot, anthropic-ai, PerplexityBot, Perplexity-User, Google-Extended, Applebot-Extended, Bingbot, Googlebot, DuckAssistBot, meta-externalagent, Amazonbot, MistralAI-User, cohere-ai, YouBot, CCBot
 Usage-Consent: y
