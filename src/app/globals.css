@@ -928,3 +928,81 @@ ol.sp-list li::before { content: counter(li); width: 1.6rem; height: 1.6rem; lef
 .sp-table td { padding: 0.7rem 1rem; border: 2px solid var(--ink); font-size: 0.95rem; }
 .sp-table tbody tr:nth-child(even) td { background: var(--cream); }
 @media (prefers-reduced-motion: no-preference) { .sp-tablewrap { scroll-behavior: smooth; } }
+
+/* =========================================================
+   Ton'y Ai: his own colours are used only where he is shown.
+   ========================================================= */
+.tony { --tony: #5a2ee8; display: block; overflow: visible; flex: none; }
+.tony-look { transition: transform 0.18s ease-out; }
+.tony--live { cursor: pointer; }
+.tony-eye { transform-box: fill-box; transform-origin: center; }
+@media (prefers-reduced-motion: no-preference) {
+  .tony-eye { animation: tony-blink 4.8s infinite; }
+  .tony--live .tony-star { animation: tony-float 4s ease-in-out infinite; }
+}
+@keyframes tony-blink { 0%, 94%, 100% { transform: scaleY(1); } 96.5%, 97.5% { transform: scaleY(0.08); } }
+@keyframes tony-float { 50% { transform: translateY(-10px); } }
+
+/* Home button: he replaces the old free-audit bot */
+.hero-offer--tony { position: relative; z-index: 5; padding: 0.4rem 1.3rem 0.4rem 0.45rem; text-align: left; line-height: 1.25; max-width: calc(100vw - 2 * var(--gutter)); }
+.hero-offer--tony .tony { width: 2.1rem; height: 2.1rem; }
+.hero-offer--tony:hover { background: #ede6ff; }
+.hero-offer--tony .hero-offer-dot, .hero-offer--tony:hover .hero-offer-dot { color: #5a2ee8; }
+
+/* About page card */
+.team-card--tony .team-avatar { border-radius: 50%; border: 0; background: none; animation: none; }
+.team-card--tony .team-role { color: #5a2ee8; }
+.team-card--tony .team-soon { background: #5a2ee8; color: #fff; }
+.team-card--tony .team-link { border-color: #5a2ee8; }
+.team-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; }
+
+/* Links inside guide pages */
+.sp-links { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 0 0 1.5rem; }
+.sp-links .talk { color: #fff; font-size: 1rem; }
+
+/* The band on /tony-ai/ */
+.tony-stage { background: var(--cream); padding: 4rem var(--gutter) 0.75rem; }
+.tony-stage-in { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; color: #fff; background: linear-gradient(155deg, #4a20d6, #6a3bea 55%, #8a5bf4); border: 2px solid var(--ink); border-radius: 2rem; padding: 3.5rem; box-shadow: 0.5rem 0.5rem 0 var(--ink); }
+.tony-stage-left { display: flex; flex-direction: column; align-items: flex-start; }
+.tony-stage-mascot { width: 13rem; height: 13rem; margin: -0.5rem 0 1.25rem -0.75rem; }
+.tony-stage-name { font-family: var(--f-display); font-weight: 800; font-stretch: 87.5%; font-size: 4rem; line-height: 1; letter-spacing: -0.03em; }
+.tony-stage-line { margin-top: 0.9rem; font-size: 1.25rem; max-width: 26rem; }
+.tony-stage-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem; }
+.tony-btn { display: inline-flex; align-items: center; min-height: 3rem; padding: 0.6rem 1.5rem; border-radius: 999px; border: 2px solid #fff; background: #fff; color: #3d18bd; font-weight: 700; font-size: 1.0625rem; transition: transform 0.25s ease-out; }
+.tony-btn--ghost { background: transparent; color: #fff; }
+.tony-btn:hover { transform: translateY(-3px); }
+.tony-stage :focus-visible { outline-color: #fff; }
+.tony-demo { display: flex; flex-direction: column; gap: 0.75rem; background: #f4f0ff; color: var(--ink); border-radius: 1.5rem; padding: 1.5rem; }
+.tony-demo-note { font-size: 0.875rem; color: #5b5470; }
+.tony-row { display: flex; align-items: flex-end; gap: 0.6rem; }
+.tony-row-face { width: 2.4rem; height: 2.4rem; }
+.tony-msg { background: #fff; border-radius: 1.1rem 1.1rem 1.1rem 0.3rem; padding: 0.75rem 1rem; font-size: 1.0625rem; max-width: 24rem; }
+.tony-msg--me { align-self: flex-end; background: #5a2ee8; color: #fff; border-radius: 1.1rem 1.1rem 0.3rem 1.1rem; }
+.tony-msg--done { background: #e2f5e6; color: #14532d; margin-left: 3rem; }
+.tony-card { margin-left: 3rem; background: #fff; border-radius: 1.1rem; padding: 1.1rem 1.25rem; }
+.tony-card-title { font-weight: 700; font-size: 1.125rem; }
+.tony-card dl { margin: 0.6rem 0 0; }
+.tony-card dl div { display: flex; justify-content: space-between; gap: 1rem; padding: 0.4rem 0; border-top: 1px solid #e6dfff; }
+.tony-card dt { color: #5b5470; white-space: nowrap; }
+.tony-card dd { margin: 0; font-weight: 600; text-align: right; }
+.tony-card-ok { margin-top: 0.75rem; }
+.tony-card-ok span { display: block; text-align: center; background: #5a2ee8; color: #fff; font-weight: 700; border-radius: 0.8rem; padding: 0.7rem; }
+@media (prefers-reduced-motion: no-preference) {
+  .is-waiting [class*="tony-step-"] { opacity: 0; }
+  .is-playing [class*="tony-step-"] { animation: tony-say 0.5s ease-out both; }
+  .is-playing .tony-step-1 { animation-delay: 0.6s; }
+  .is-playing .tony-step-2 { animation-delay: 1.8s; }
+  .is-playing .tony-step-3 { animation-delay: 3s; }
+  .is-playing .tony-step-4 { animation-delay: 5s; }
+  .is-playing .tony-card-ok span { animation: tony-press 0.5s ease-in-out 4.3s both; }
+}
+@keyframes tony-say { from { opacity: 0; transform: translateY(14px); } }
+@keyframes tony-press { 50% { transform: scale(0.95); background: #3d18bd; } }
+@media (max-width: 991px) {
+  .tony-stage { padding-top: 2.5rem; }
+  .tony-stage-in { grid-template-columns: 1fr; gap: 2rem; padding: 1.75rem 1.25rem 1.25rem; border-radius: 1.5rem; }
+  .tony-stage-mascot { width: 9rem; height: 9rem; }
+  .tony-stage-name { font-size: 3rem; }
+  .tony-demo { padding: 1rem; }
+  .tony-card, .tony-msg--done { margin-left: 0; }
+}

@@ -1,6 +1,7 @@
 import raw from "@/data/team.json";
+import TonyMascot from "./TonyMascot";
 
-type Member = { name: string; role: string; file: string; line: string; founder?: boolean; link?: string; page?: string; soon?: boolean };
+type Member = { name: string; role: string; file: string; line: string; founder?: boolean; link?: string; page?: string; tony?: boolean; badge?: string };
 const team = raw as { groups: { label: string; members: Member[] }[]; ai: Member[] };
 
 const Avatar = ({ m, big = false }: { m: Member; big?: boolean }) => (
@@ -16,12 +17,17 @@ const Avatar = ({ m, big = false }: { m: Member; big?: boolean }) => (
 );
 
 const Card = ({ m, big = false }: { m: Member; big?: boolean }) => (
-  <article className={`team-card${big ? " team-card--big" : ""}${m.soon ? " team-card--soon" : ""}`} data-team>
-    <Avatar m={m} big={big} />
-    <h3 className="team-name">{m.name}{m.soon && <span className="team-soon">Coming soon</span>}</h3>
+  <article className={`team-card${big ? " team-card--big" : ""}${m.tony ? " team-card--tony" : ""}`} data-team>
+    {m.tony ? <TonyMascot live className="team-avatar" label="Ton'y Ai mascot, a white star with two eyes" /> : <Avatar m={m} big={big} />}
+    <h3 className="team-name">{m.name}{m.badge && <span className="team-soon">{m.badge}</span>}</h3>
     <p className="team-role">{m.role}</p>
     <p className="team-line">{m.line}</p>
-    {m.page ? <a className="team-link" href={m.page}>Meet Ton'y Ai</a> : m.link && <a className="team-link" href={`https://t.me/${m.link}`} target="_blank" rel="noopener">Open @{m.link} ↗</a>}
+    {m.link && (
+      <p className="team-links">
+        <a className="team-link" href={`https://t.me/${m.link}`} target="_blank" rel="noopener">Open @{m.link} ↗</a>
+        {m.page && <a className="team-link" href={m.page}>How it works</a>}
+      </p>
+    )}
   </article>
 );
 

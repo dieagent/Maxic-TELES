@@ -3,6 +3,7 @@ import ProofStrip from "@/components/ProofStrip";
 import ProjectCard from "@/components/ProjectCard";
 import Plans from "@/components/Plans";
 import { TeamPreview } from "@/components/TeamSection";
+import TonyMascot from "@/components/TonyMascot";
 import { Talk } from "@/components/ui";
 
 export default function HomeBody() {
@@ -18,8 +19,8 @@ export default function HomeBody() {
         <span className="hero-line hero-line--big" aria-hidden="true">for Forex, Crypto and Trading Channels</span>
         <span className="hero-line hero-tagline" style={{display: "block", fontSize: "clamp(1rem,1.6vw,1.25rem)", letterSpacing: ".14em", textTransform: "uppercase", opacity: .72, marginTop: "1.2rem", fontWeight: 600}}>Built to be seen</span>
       </h1>
-      <a className="hero-offer" href="https://t.me/TelesAgentBot" target="_blank" rel="noopener">
-        Free channel audit in 24 hours <span className="hero-offer-dot">→</span> @TelesAgentBot
+      <a className="hero-offer hero-offer--tony" href="https://tonyads.app/" target="_blank" rel="noopener">
+        <TonyMascot /><span>Ton&apos;y Ai is live: plan Telegram ads by chat <span className="hero-offer-dot">→</span> tonyads.app</span>
       </a>
       <div className="hero-pills" aria-hidden="true">
         <span className="pill pill--ink" style={{"--r": "-9deg", "left": "26%", "top": "30%"}}>Telegram-first</span>
@@ -239,7 +240,7 @@ export default function HomeBody() {
         <div className="faq-item"><button className="faq-q-btn" type="button">Where are you based?</button><div className="faq-a"><p>We have representation in India and the UAE and work with clients worldwide. Telegram is borderless, so we plan campaigns around where your audience is.</p><span className="faq-logo">TA</span></div></div>
         <div className="faq-item"><button className="faq-q-btn" type="button">Can you build a Telegram bot for us?</button><div className="faq-a"><p>Yes. We build custom bots for onboarding, lead collection, qualification and support, plus the automation and reporting around them.</p><span className="faq-logo">TA</span></div></div>
         <div className="faq-item"><button className="faq-q-btn" type="button">Which niches do you cover?</button><div className="faq-a"><p>Forex, crypto and Web3, trading communities, arbitrage and finance, SaaS, creators and e-commerce. Regulated categories run only where lawful.</p><span className="faq-logo">TA</span></div></div>
-        <div className="faq-item"><button className="faq-q-btn" type="button">Do you have a tool I can use without the agency?</button><div className="faq-a"><p>Yes. Ton'y Ai (tonyads.app) is our AI ads agent inside Telegram. It plans a Telegram ad campaign with you and launches it only after you approve the preview.</p><span className="faq-logo">TA</span></div></div>
+        <div className="faq-item"><button className="faq-q-btn" type="button">Do you have a tool I can use without the agency?</button><div className="faq-a"><p>Yes. Ton’y Ai (tonyads.app) is our AI ads agent inside Telegram. It plans a Telegram ad campaign with you and launches it only after you approve the preview.</p><span className="faq-logo">TA</span></div></div>
         <div className="faq-item"><button className="faq-q-btn" type="button">How do we start?</button><div className="faq-a"><p>Send us a brief on Telegram: what you’re growing, who it’s for and your budget range. We’ll come back with a plan.</p><span className="faq-logo">TA</span></div></div>
       </div>
     </section>

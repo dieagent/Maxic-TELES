@@ -10,6 +10,7 @@ export type Block =
   | { type: "label"; text: string }
   | { type: "pills" | "list"; ordered: boolean; items: string[] }
   | { type: "quote"; text: string }
+  | { type: "links"; items: { href: string; text: string }[] }
   | { type: "table"; head: string[]; rows: string[][] };
 
 export type ContentPage = {
@@ -44,6 +45,11 @@ function BodyBlock({ b }: { b: Block }) {
       const items = b.items.map((i, k) => <li key={k}><Linked text={i} /></li>);
       return b.ordered ? <ol className="sp-list">{items}</ol> : <ul className="sp-list">{items}</ul>;
     }
+    case "links": return (
+      <p className="sp-links">
+        {b.items.map((l) => <a key={l.href} className="talk" href={l.href} {...(l.href.startsWith("/") ? {} : { target: "_blank", rel: "noopener" })}><span className="talk-fill"></span><span className="talk-text">{l.text}</span><span className="talk-dot"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7" /></svg></span></a>)}
+      </p>
+    );
     case "quote": return <blockquote className="sp-quote"><p>{b.text}</p></blockquote>;
     case "table": return (
       <figure className="sp-tablewrap">
@@ -59,7 +65,7 @@ function BodyBlock({ b }: { b: Block }) {
           <li key={bot.handle} className="bot-card">
             {bot.img
               ? <img className="bot-avatar" src={bot.img} alt={`${bot.name} Telegram profile photo`} width={96} height={96} loading="lazy" decoding="async" />
-              : <svg className="bot-avatar bot-avatar--ph" viewBox="0 0 96 96" aria-label={`${bot.name} bot (profile photo coming soon)`} role="img"><rect x="8" y="8" width="80" height="80" rx="20" fill="var(--card)" stroke="var(--ink)" strokeWidth="4" /><circle cx="36" cy="42" r="6" fill="var(--ink)" /><circle cx="60" cy="42" r="6" fill="var(--ink)" /><path d="M34 62 Q48 72 62 62" fill="none" stroke="var(--ink)" strokeWidth="4" strokeLinecap="round" /><path d="M40 20 h16 M48 20 v10" stroke="var(--orange)" strokeWidth="5" strokeLinecap="round" /></svg>}
+              : <svg className="bot-avatar bot-avatar--ph" viewBox="0 0 96 96" aria-label={`${bot.name} bot , no profile photo`} role="img"><rect x="8" y="8" width="80" height="80" rx="20" fill="var(--card)" stroke="var(--ink)" strokeWidth="4" /><circle cx="36" cy="42" r="6" fill="var(--ink)" /><circle cx="60" cy="42" r="6" fill="var(--ink)" /><path d="M34 62 Q48 72 62 62" fill="none" stroke="var(--ink)" strokeWidth="4" strokeLinecap="round" /><path d="M40 20 h16 M48 20 v10" stroke="var(--orange)" strokeWidth="5" strokeLinecap="round" /></svg>}
             <h3 className="bot-name">{bot.name}</h3>
             <p className="bot-desc">{bot.desc}</p>
             <a className="bot-demo" href={`https://t.me/${bot.demo}`} target="_blank" rel="noopener">Open @{bot.demo} ↗</a>
@@ -71,7 +77,7 @@ function BodyBlock({ b }: { b: Block }) {
 }
 
 /** Template for landing pages, services, sectors and blog posts. */
-export default function SeoPage({ page }: { page: ContentPage }) {
+export default function SeoPage({ page, stage }: { page: ContentPage; stage?: React.ReactNode }) {
   const post = page.kind === "post";
   const toc = page.body.filter((b): b is Extract<Block, { type: "h2" }> => b.type === "h2");
   return (
@@ -96,6 +102,8 @@ export default function SeoPage({ page }: { page: ContentPage }) {
           </div>
         )}
       </section>
+
+      {stage}
 
       <section className="sp-body">
         <aside className="sp-toc">

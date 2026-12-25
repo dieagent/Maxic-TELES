@@ -29,7 +29,7 @@ The TELES ADS site as a Next.js 15 app (App Router, TypeScript, React 19). Every
 robots.txt and sitemap.xml are static files; security headers are configured
 on the Render static-site service (API `serviceDetails.headers`). Legacy
 `.html` URL redirects were dropped (static host doesn't apply `_redirects`);
-old URLs simply 404 now. Legacy `/agent` URL also 404s — remove if unwanted.
+old URLs simply 404 now. `/agent` redirects to `/tony-ai/` (vercel.json).
 
 ## Scroll stability (user-reported jank, fixed)
 
@@ -143,7 +143,7 @@ public/
   - BlogPosting on articles, Article on case studies.
   - Breadcrumbs throughout.
 - **`robots.txt`:** welcomes search engines and AI crawlers (GPTBot, ClaudeBot, PerplexityBot, Google-Extended and others).
-- **Redirects** in `next.config.mjs`: `/agent` → `/`, and old `.html` addresses go to their clean URLs.
+- **Redirects** in `next.config.mjs`: `/agent` → `/tony-ai/` (in vercel.json), and old `.html` addresses go to their clean URLs.
 
 ## Animations
 

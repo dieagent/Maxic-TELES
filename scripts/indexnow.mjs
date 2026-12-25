@@ -7,7 +7,7 @@
  * submit changed URLs to the shared IndexNow endpoint after each deploy.
  *
  * Usage:
- *   node scripts/indexnow.mjs "/agent/" "/telegram-ads-cpm/"   # explicit paths
+ *   node scripts/indexnow.mjs "/tony-ai/" "/telegram-ads-cpm/"   # explicit paths
  *   node scripts/indexnow.mjs --changed-in-last-commit          # git-driven
  *   node scripts/indexnow.mjs --all                             # every sitemap URL
  */

@@ -1,106 +1,102 @@
 {
-  "groups": [
+ "groups": [
+  {
+   "label": "Founder",
+   "members": [
     {
-      "label": "Founder",
-      "members": [
-        {
-          "name": "Shah Tosif",
-          "role": "Founder",
-          "file": "shah-tosif-founder",
-          "line": "Runs the agency \u2014 strategy, compliance and the first call on every account.",
-          "founder": true
-        }
-      ]
-    },
-    {
-      "label": "Ads",
-      "members": [
-        {
-          "name": "Blaze",
-          "role": "Ads Manager",
-          "file": "blaze-ads-manager",
-          "line": "Plans and runs campaigns day to day: placements, budgets and creative tests."
-        }
-      ]
-    },
-    {
-      "label": "Bot development",
-      "members": [
-        {
-          "name": "Byte",
-          "role": "Bot Developer",
-          "file": "byte-bot-developer",
-          "line": "Builds the bots that onboard, qualify and support your community."
-        },
-        {
-          "name": "Patch",
-          "role": "Bot Developer",
-          "file": "patch-bot-developer",
-          "line": "Builds the bots that onboard, qualify and support your community."
-        },
-        {
-          "name": "Loop",
-          "role": "Bot Developer",
-          "file": "loop-bot-developer",
-          "line": "Builds the bots that onboard, qualify and support your community."
-        }
-      ]
-    },
-    {
-      "label": "Management",
-      "members": [
-        {
-          "name": "Nova",
-          "role": "Manager",
-          "file": "nova-manager",
-          "line": "Your point of contact from brief to launch \u2014 timelines and reports."
-        },
-        {
-          "name": "Sage",
-          "role": "Manager",
-          "file": "sage-manager",
-          "line": "Your point of contact from brief to launch \u2014 timelines and reports."
-        }
-      ]
-    },
-    {
-      "label": "Content",
-      "members": [
-        {
-          "name": "Ink",
-          "role": "Content Manager",
-          "file": "ink-content-manager",
-          "line": "Writes and checks the words: ads, landing pages and channel copy."
-        },
-        {
-          "name": "Echo",
-          "role": "Content Manager",
-          "file": "echo-content-manager",
-          "line": "Writes and checks the words: ads, landing pages and channel copy."
-        },
-        {
-          "name": "Pixel",
-          "role": "Content Manager",
-          "file": "pixel-content-manager",
-          "line": "Writes and checks the words: ads, landing pages and channel copy."
-        }
-      ]
+     "name": "Shah Tosif",
+     "role": "Founder",
+     "file": "shah-tosif-founder",
+     "line": "Runs the agency \u2014 strategy, compliance and the first call on every account.",
+     "founder": true
     }
-  ],
-  "ai": [
+   ]
+  },
+  {
+   "label": "Ads",
+   "members": [
     {
-      "name": "Teles Agent",
-      "role": "Personal AI assistant",
-      "file": "teles-agent",
-      "line": "Our assistant bot \u2014 answers, briefs and the free 24-hour channel audit.",
-      "link": "TelesAgentBot"
+     "name": "Blaze",
+     "role": "Ads Manager",
+     "file": "blaze-ads-manager",
+     "line": "Plans and runs campaigns day to day: placements, budgets and creative tests."
+    }
+   ]
+  },
+  {
+   "label": "Bot development",
+   "members": [
+    {
+     "name": "Byte",
+     "role": "Bot Developer",
+     "file": "byte-bot-developer",
+     "line": "Builds the bots that onboard, qualify and support your community."
     },
     {
-      "name": "Ton'y Ai",
-      "role": "AI ads agent",
-      "file": "tony-ai",
-      "line": "Our AI ads agent, live on Telegram \u2014 plans campaigns by chat and launches only after you approve the preview.",
-      "page": "/tony-ai/"
+     "name": "Patch",
+     "role": "Bot Developer",
+     "file": "patch-bot-developer",
+     "line": "Builds the bots that onboard, qualify and support your community."
+    },
+    {
+     "name": "Loop",
+     "role": "Bot Developer",
+     "file": "loop-bot-developer",
+     "line": "Builds the bots that onboard, qualify and support your community."
     }
-  ]
+   ]
+  },
+  {
+   "label": "Management",
+   "members": [
+    {
+     "name": "Nova",
+     "role": "Manager",
+     "file": "nova-manager",
+     "line": "Your point of contact from brief to launch \u2014 timelines and reports."
+    },
+    {
+     "name": "Sage",
+     "role": "Manager",
+     "file": "sage-manager",
+     "line": "Your point of contact from brief to launch \u2014 timelines and reports."
+    }
+   ]
+  },
+  {
+   "label": "Content",
+   "members": [
+    {
+     "name": "Ink",
+     "role": "Content Manager",
+     "file": "ink-content-manager",
+     "line": "Writes and checks the words: ads, landing pages and channel copy."
+    },
+    {
+     "name": "Echo",
+     "role": "Content Manager",
+     "file": "echo-content-manager",
+     "line": "Writes and checks the words: ads, landing pages and channel copy."
+    },
+    {
+     "name": "Pixel",
+     "role": "Content Manager",
+     "file": "pixel-content-manager",
+     "line": "Writes and checks the words: ads, landing pages and channel copy."
+    }
+   ]
+  }
+ ],
+ "ai": [
+  {
+   "name": "Ton'y Ai",
+   "role": "Our AI ads agent",
+   "file": "tony-ai",
+   "line": "Plans Telegram ad campaigns by chat and launches only after you approve the preview.",
+   "link": "TonyadAi",
+   "page": "/tony-ai/",
+   "tony": true,
+   "badge": "Live now"
+  }
+ ]
 }

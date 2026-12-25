@@ -1,9 +1,10 @@
 import { notFound } from "next/navigation";
 import Shell from "@/components/Shell";
 import SeoPage, { type ContentPage } from "@/components/SeoPage";
+import TonyStage from "@/components/TonyStage";
 import CaseStudy from "@/components/CaseStudy";
 import { Faq, JsonLd, clientBySlug } from "@/components/ui";
-import { buildMetadata, graph, webpage, breadcrumb, service, faqPage, article, ORG_ID } from "@/lib/seo";
+import { buildMetadata, graph, webpage, breadcrumb, service, faqPage, article, tonyApp, ORG_ID } from "@/lib/seo";
 import pages from "@/data/pages.json";
 import site from "@/data/site.json";
 
@@ -13,7 +14,7 @@ type Params = { params: Promise<{ slug: string }> };
 const content = pages as ContentPage[];
 
 /* Service schema only on real service, niche and market pages (Phase 4 step 4).
-   Guides, the pricing page, /agent and privacy-policy stay plain WebPages. */
+   Guides, the pricing page, /tony-ai and privacy-policy stay plain WebPages. */
 const SERVICE_SLUGS = new Set([
   "telegram-advertising", "telegram-channel-promotion", "telegram-bot-development",
   "trading-ads", "forex-ads", "crypto-ads", "binary-trading-ads", "quotex-ads", "pocket-option-ads",
@@ -60,6 +61,7 @@ export default async function Page({ params }: Params) {
     ...(SERVICE_SLUGS.has(slug) ? [service(path, p.h1, p.short ?? p.kicker, p.description)] : []),
     breadcrumb([["Home", "/"], [p.short ?? p.kicker, path]]),
     ...(p.faqs.length ? [faqPage(p.faqs)] : []),
+    ...(slug === "tony-ai" ? [tonyApp] : []),
     ...(slug === "services" ? [{
       "@type": "ItemList", name: "TELES ADS services",
       itemListElement: ["Telegram Advertising", "Meta & Instagram Advertising", "Google Advertising", "Creative Services", "Telegram Growth Consulting", "Telegram Bot Development", "Automation & AI"]
@@ -69,7 +71,7 @@ export default async function Page({ params }: Params) {
   return (
     <Shell page="seo" current={slug === "services" ? "/services" : undefined}>
       <JsonLd data={graph(...nodes)} />
-      <SeoPage page={p} />
+      <SeoPage page={p} stage={slug === "tony-ai" ? <TonyStage /> : undefined} />
     </Shell>
   );
 }

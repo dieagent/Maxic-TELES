@@ -82,8 +82,7 @@ export default function AboutBody() {
           <div className="story-copy">
             <p className="story-label">Where we are now</p>
             <h2 className="story-title">Trusted by channels across borders.</h2>
-            <p className="story-text">Today we run campaigns for forex, binary, crypto and signal channels, from India and the UAE to clients in Russia, Turkey and beyond. Some, like Quotex, have been with us for more than a year. Telegram is borderless, so we plan around where your audience is.</p>
-            <p className="story-text">In December 2026 we launched <a href="/tony-ai/">Ton'y Ai</a>, an AI agent for people who want to plan their own Telegram ads.</p>
+            <p className="story-text">Today we run campaigns for forex, binary, crypto and signal channels, from India and the UAE to clients in Russia, Turkey and beyond. Some, like Quotex, have been with us for more than a year. Telegram is borderless, so we plan around where your audience is. In December 2026 we launched Ton&apos;y Ai, an AI agent for people who want to plan their own Telegram ads.</p>
           </div>
           <svg className="story-art" viewBox="0 0 420 380" aria-hidden="true">
             <circle cx="210" cy="200" r="150" fill="var(--card)" stroke="var(--ink)" strokeWidth="8" />
@@ -118,7 +117,7 @@ export default function AboutBody() {
             <div className="member-photo"><img src="/assets/about/team-manager.jpg" alt="TELES ADS team manager" width="600" height="720" loading="lazy" /></div>
             <h3>@ExpertsAd</h3><p>Manager</p>
           </article>
-          <article className="member" data-bio="Part of the TELES ADS team.|You can also reach the team as @TelesAdAgent and @TelesAgent on Telegram.">
+          <article className="member" data-bio="Part of the TELES ADS team.|Message the team at @TeIeAd on Telegram.">
             <div className="member-photo"><img src="/assets/about/team-member.jpg" alt="TELES ADS team member" width="600" height="720" loading="lazy" /></div>
             <h3>@TelesTeam1</h3><p>Team</p>
           </article>

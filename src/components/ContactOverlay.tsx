@@ -19,7 +19,7 @@ export default function ContactOverlay() {
         <a className="contact-link" href="mailto:work@telesads.com">work@telesads.com</a>
         <div className="contact-pills">
           <a className="pill pill--ink" href="https://t.me/TelesAds" target="_blank" rel="noopener">Channel</a>
-          <a className="pill pill--white" href="https://t.me/TelesAgentBot" target="_blank" rel="noopener">TELES Agent</a>
+          <a className="pill pill--white" href="https://tonyads.app/" target="_blank" rel="noopener">Ton&apos;y Ai</a>
           <a className="pill pill--ink" href="https://t.me/Teles_Feedback" target="_blank" rel="noopener">Feedback</a>
         </div>
       </div>

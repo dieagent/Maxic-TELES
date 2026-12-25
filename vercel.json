@@ -49,6 +49,16 @@
       ],
       "destination": "https://telesads.org/$1",
       "statusCode": 301
+    },
+    {
+      "source": "/agent",
+      "destination": "/tony-ai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/agent/",
+      "destination": "/tony-ai/",
+      "statusCode": 301
     }
   ]
 }

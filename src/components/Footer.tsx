@@ -26,8 +26,7 @@ export default function Footer() {
         <a className="f-link" href="/about/">About us</a>
         <a className="f-link" href="/telegram-ads-cost/">Pricing guide</a>
         <a className="f-link" href="/how-to-advertise-on-telegram/">How-to guide</a>
-        <a className="f-link" href="/agent/">TELES Agent (beta)</a>
-        <a className="f-link" href="/tony-ai/">Ton'y Ai</a>
+        <a className="f-link" href="/tony-ai/">Ton&apos;y Ai, our ads agent</a>
         <a className="f-link" href="/blog/">Insights</a>
         <a className="f-link" href="/contact/">Contact</a>
         <a className="f-link" href="/privacy-policy/">Privacy policy</a>
@@ -56,7 +55,7 @@ export default function Footer() {
       <div className="footer-c">
         <a className="f-link" href="https://t.me/TeIeAd" target="_blank" rel="noopener">Telegram ↗</a>
         <a className="f-link" href="https://t.me/TelesAds" target="_blank" rel="noopener">Channel ↗</a>
-        <a className="f-link" href="https://t.me/TelesAgentBot" target="_blank" rel="noopener">Agent bot ↗</a>
+        <a className="f-link" href="https://tonyads.app/" target="_blank" rel="noopener">Ton&apos;y Ai ↗</a>
         <a className="f-link" href="https://x.com/telesadsx" target="_blank" rel="noopener">X ↗</a>
         <a className="f-link" href="https://www.instagram.com/telesads/" target="_blank" rel="noopener">Instagram ↗</a>
         <a className="f-link" href="https://chatgpt.com/?q=What%20does%20TELES%20ADS%20publish%20about%20Telegram%20ads%20pricing%2C%20case%20studies%20and%20compliance%3F" target="_blank" rel="noopener">Ask AI: ChatGPT ↗</a>

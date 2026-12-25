@@ -273,8 +273,8 @@ Every build is specified against a process you already run manually. If there is
 - Content-delivery bots for gated resources, signals access or course material.
 - Campaign automation that connects ad clicks to a tracked conversation.
 
-## TELES AGENT
-TELES AGENT is our own automation layer — an assistant that handles onboarding questions, campaign assistance, support and reporting. It is the same thinking we apply to client builds, applied to our own operation first.
+## Ton'y Ai, our own product
+Ton'y Ai is an AI ads agent that works inside Telegram as a bot and mini app. It suggests targeting, writes the ad, plans the budget and launches only after the user approves the preview. We build client bots with the same care for approval and clear limits.
 
 ## Handover and ownership
 You own the bot. We deliver the code, the hosting arrangement and the documentation needed for someone else to maintain it. Nothing is locked to us.
