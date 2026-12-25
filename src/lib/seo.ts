@@ -115,7 +115,7 @@ export function article(path: string, headline: string, description: string, ima
   };
 }
 
-/* Ton'y Ai, our own product. It lives on tonyads.app; telesads.org only introduces it. */
+/* Ton'y Ai, our own product. It lives on tonyads.app; telesads.com only introduces it. */
 export const tonyApp: Json = {
   "@type": "SoftwareApplication", "@id": "https://tonyads.app/#app", name: "Ton'y Ai", alternateName: "TonyadAi", url: "https://tonyads.app/",
   sameAs: ["https://t.me/TonyadAi"], image: `${DOMAIN}/brand/tony/tony-app-512.png`,
