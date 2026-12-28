@@ -724,3 +724,55 @@ India is Telegram's largest market by users. TELES ADS runs regional-language ch
 TELEGRAM ADVERTISING AGENCY UAE — telesads.com/telegram-advertising-agency-uae
 ================================================================
 The UAE is a premium Telegram geo with a high-income international audience (expat traders, Arabic/Hindi/Urdu/Russian-language communities). TELES ADS runs Gulf campaigns daily under its UAE representation, compliant with Dubai VARA and Abu Dhabi ADGM frameworks for financial promotion: regulated products only with compliant entities and messaging. Packages from $359/3 days to $1,869/month; reach targets, not guarantees. Contact: @TeIeAd, work@telesads.com.
+
+---
+Source: https://telesads.com/blog/second-campaign-growth
+
+Strategy·28 December 2026·4 min read
+# Second campaign: why growth in percent often gets smaller
+Mostly because fewer new members arrive, not because the channel is bigger. We compared five channels that ran two campaigns with us. Growth in percent fell in three and rose in two. The bigger starting count explains less than a fifth of each fall.
+
+## What five channels did the second time
+Growth in the first and the second campaign
+- Pocket Option Winners: 13.2% first, 27.3% second
+- YouseffTrader: 16.7% first, 3.0% second
+- Crypto Showcase: 6.2% first, 7.8% second
+- Trading Signals: 5.9% first, 2.7% second
+- FxTradingVision: 1.7% first, 1.4% second
+Channel | First campaign | Second campaign
+Pocket Option Winners | +81,000 (13.2%) | +190,031 (27.3%)
+YouseffTrader | +51,885 (16.7%) | +10,953 (3.0%)
+Crypto Showcase | +5,664 (6.2%) | +7,548 (7.8%)
+Trading Signals | +7,800 (5.9%) | +3,826 (2.7%)
+FxTradingVision | +5,600 (1.7%) | +4,654 (1.4%)
+In all five, percent and members moved the same way. Where the percent fell, the channel also added fewer people. So a second campaign is not smaller by some rule. Two of these five were bigger.
+
+## How much the bigger channel explains
+The starting count does push the percent down. YouseffTrader added 51,885 members on a start of 311,146, which is 16.7%. The second campaign started at 363,031. The same 51,885 members would have been 14.3% there. The channel added 10,953, which is 3.0%.
+So the percent fell by 13.7 points, and the bigger start explains 2.4 of them. The rest is fewer new members. The other two channels that fell look alike:
+Channel | If it had added the same number again | What happened
+YouseffTrader | 14.3% | 3.0%
+Trading Signals | 5.6% | 2.7%
+FxTradingVision | 1.65% | 1.37%
+
+## Compare the same number of days
+A total hides how long a campaign ran. The first Trading Signals campaign lasted 12 days, from 30 September to 11 October 2026, and added 7,800 members. That is 650 a day. The second count was posted on 19 October, so that round had nine days at most. It added 3,826, or at least 425 a day.
+The total was 51% lower. Per day it was at most 35% lower. Growth really did slow down, but by less than the total suggests.
+It works the other way too. The second Pocket Option Winners count was posted 51 days after the first, and that second campaign was much larger. More time and more advertising make a second round look strong.
+
+## What these counts can't tell you
+- Who came from an ad. The counts include people who joined by themselves, and people who left.
+- The cost of the second rounds. Those budgets are not public, so we don't compare cost per member here.
+- The reason for a fall. A smaller budget, a tired ad text, a higher price per view or an audience that has already seen the ad would all look the same in a member count.
+
+## Before you pay for the next round
+1. Write down the count on the first and the last day of every campaign, and for one week without ads. That week shows your normal growth.
+2. Compare members added per day and cost per member. Leave percent for comparing channels of a similar size.
+3. Ask for the joins that Telegram itself counts. The statistics of an ad show how many people joined your channel after they saw it. Source, opened 28 December 2026: https://ads.telegram.org/getting-started
+4. Reach new people with a new ad. Telegram does not let you change the targeting of an ad after it is created. You copy the ad and choose other channels for the copy.
+5. Set the goal in members. For Trading Signals, 5.9% again from 140,500 would have meant about 8,260 new members, not 7,800.
+
+## Where the numbers come from
+Every count is from a screenshot of the channel, shown at https://telesads.com/case-studies/ and read again for this page. Telegram rounds some counts, such as 132.7K, so those results are approximate. Five channels are a small group, and they are our own clients, so read this as our experience and not as a market average.
+Two more clients with several rounds are left out, because their second count starts lower than the first one ended. All 58 campaigns are in one table on our data site: https://telesads.org/results/
+Past results don't promise future ones. Trading channels must follow the rules of their readers' country, and nothing here is investment advice.

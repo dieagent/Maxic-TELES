@@ -453,6 +453,12 @@
     "kicker": "Comparison",
     "title": "Telegram vs Facebook ads for trading",
     "description": "Where trading ads actually work: intent, policy reality and budget split."
+   },
+   {
+    "href": "/blog/second-campaign-growth",
+    "kicker": "Strategy",
+    "title": "Second campaign: why growth in percent often gets smaller",
+    "description": "Five channels, two campaigns each: what really changed between the rounds."
    }
   ],
   "title": "Why your Telegram channel loses members after a campaign",
@@ -865,5 +871,231 @@
   "date": "2026-12-25",
   "category": "Strategy",
   "readMeta": "25 December 2026 \u00b7 2 min read"
+ },
+ {
+  "slug": "second-campaign-growth",
+  "kind": "post",
+  "kicker": "",
+  "h1": "Second campaign: why growth in percent often gets smaller",
+  "intro": "Mostly because fewer new members arrive, not because the channel is bigger. We compared five channels that ran two campaigns with us. Growth in percent fell in three and rose in two. The bigger starting count explains less than a fifth of each fall.",
+  "metaLine": "Strategy\u00b728 December 2026\u00b74 min read",
+  "stats": [],
+  "body": [
+   {
+    "type": "h2",
+    "id": "what-five-channels-did-the-second-time",
+    "n": 1,
+    "text": "What five channels did the second time"
+   },
+   {
+    "type": "bars",
+    "title": "Growth in the first and the second campaign",
+    "series": [
+     "First campaign",
+     "Second campaign"
+    ],
+    "unit": "%",
+    "rows": [
+     [
+      "Pocket Option Winners",
+      13.2,
+      27.3
+     ],
+     [
+      "YouseffTrader",
+      16.7,
+      3.0
+     ],
+     [
+      "Crypto Showcase",
+      6.2,
+      7.8
+     ],
+     [
+      "Trading Signals",
+      5.9,
+      2.7
+     ],
+     [
+      "FxTradingVision",
+      1.7,
+      1.4
+     ]
+    ],
+    "caption": "Growth in percent is the members added, divided by the count at the start of that campaign."
+   },
+   {
+    "type": "table",
+    "head": [
+     "Channel",
+     "First campaign",
+     "Second campaign"
+    ],
+    "rows": [
+     [
+      "Pocket Option Winners",
+      "+81,000 (13.2%)",
+      "+190,031 (27.3%)"
+     ],
+     [
+      "YouseffTrader",
+      "+51,885 (16.7%)",
+      "+10,953 (3.0%)"
+     ],
+     [
+      "Crypto Showcase",
+      "+5,664 (6.2%)",
+      "+7,548 (7.8%)"
+     ],
+     [
+      "Trading Signals",
+      "+7,800 (5.9%)",
+      "+3,826 (2.7%)"
+     ],
+     [
+      "FxTradingVision",
+      "+5,600 (1.7%)",
+      "+4,654 (1.4%)"
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "In all five, percent and members moved the same way. Where the percent fell, the channel also added fewer people. So a second campaign is not smaller by some rule. Two of these five were bigger."
+   },
+   {
+    "type": "h2",
+    "id": "how-much-the-bigger-channel-explains",
+    "n": 2,
+    "text": "How much the bigger channel explains"
+   },
+   {
+    "type": "p",
+    "text": "The starting count does push the percent down. YouseffTrader added 51,885 members on a start of 311,146, which is 16.7%. The second campaign started at 363,031. The same 51,885 members would have been 14.3% there. The channel added 10,953, which is 3.0%."
+   },
+   {
+    "type": "p",
+    "text": "So the percent fell by 13.7 points, and the bigger start explains 2.4 of them. The rest is fewer new members. The other two channels that fell look alike:"
+   },
+   {
+    "type": "table",
+    "head": [
+     "Channel",
+     "If it had added the same number again",
+     "What happened"
+    ],
+    "rows": [
+     [
+      "YouseffTrader",
+      "14.3%",
+      "3.0%"
+     ],
+     [
+      "Trading Signals",
+      "5.6%",
+      "2.7%"
+     ],
+     [
+      "FxTradingVision",
+      "1.65%",
+      "1.37%"
+     ]
+    ]
+   },
+   {
+    "type": "h2",
+    "id": "compare-the-same-number-of-days",
+    "n": 3,
+    "text": "Compare the same number of days"
+   },
+   {
+    "type": "p",
+    "text": "A total hides how long a campaign ran. The first Trading Signals campaign lasted 12 days, from 30 September to 11 October 2026, and added 7,800 members. That is 650 a day. The second count was posted on 19 October, so that round had nine days at most. It added 3,826, or at least 425 a day."
+   },
+   {
+    "type": "p",
+    "text": "The total was 51% lower. Per day it was at most 35% lower. Growth really did slow down, but by less than the total suggests."
+   },
+   {
+    "type": "p",
+    "text": "It works the other way too. The second Pocket Option Winners count was posted 51 days after the first, and that second campaign was much larger. More time and more advertising make a second round look strong."
+   },
+   {
+    "type": "h2",
+    "id": "what-these-counts-can-t-tell-you",
+    "n": 4,
+    "text": "What these counts can't tell you"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     "Who came from an ad. The counts include people who joined by themselves, and people who left.",
+     "The cost of the second rounds. Those budgets are not public, so we don't compare cost per member here.",
+     "The reason for a fall. A smaller budget, a tired ad text, a higher price per view or an audience that has already seen the ad would all look the same in a member count."
+    ]
+   },
+   {
+    "type": "h2",
+    "id": "before-you-pay-for-the-next-round",
+    "n": 5,
+    "text": "Before you pay for the next round"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Write down the count on the first and the last day of every campaign, and for one week without ads. That week shows your normal growth.",
+     "Compare members added per day and cost per member. Leave percent for comparing channels of a similar size.",
+     "Ask for the joins that Telegram itself counts. The statistics of an ad show how many people joined your channel after they saw it. Source, opened 28 December 2026: https://ads.telegram.org/getting-started",
+     "Reach new people with a new ad. Telegram does not let you change the targeting of an ad after it is created. You copy the ad and choose other channels for the copy.",
+     "Set the goal in members. For Trading Signals, 5.9% again from 140,500 would have meant about 8,260 new members, not 7,800."
+    ]
+   },
+   {
+    "type": "h2",
+    "id": "where-the-numbers-come-from",
+    "n": 6,
+    "text": "Where the numbers come from"
+   },
+   {
+    "type": "p",
+    "text": "Every count is from a screenshot of the channel, shown at https://telesads.com/case-studies/ and read again for this page. Telegram rounds some counts, such as 132.7K, so those results are approximate. Five channels are a small group, and they are our own clients, so read this as our experience and not as a market average."
+   },
+   {
+    "type": "p",
+    "text": "Two more clients with several rounds are left out, because their second count starts lower than the first one ended. All 58 campaigns are in one table on our data site: https://telesads.org/results/"
+   },
+   {
+    "type": "p",
+    "text": "Past results don't promise future ones. Trading channels must follow the rules of their readers' country, and nothing here is investment advice."
+   }
+  ],
+  "faqs": [],
+  "related": [
+   {
+    "href": "/case-studies/",
+    "kicker": "Proof",
+    "title": "50 channels, before and after",
+    "description": "The screenshots behind every number on this page."
+   },
+   {
+    "href": "/blog/why-your-telegram-channel-loses-members-after-a-campaign",
+    "kicker": "Retention",
+    "title": "Why channels lose members after a campaign",
+    "description": "Weak onboarding loses new members within days. The gaps to close before the next round."
+   },
+   {
+    "href": "/telegram-ads-cost",
+    "kicker": "Pricing Guide",
+    "title": "Telegram Advertising Cost & Pricing Explained",
+    "description": "CPM, placement pricing and the factors that move the cost per subscriber."
+   }
+  ],
+  "title": "Second Telegram campaign: why growth shrinks | TELES ADS",
+  "description": "Five Telegram channels, two campaigns each: three grew slower the second time, two grew faster. What the counts show, and how to compare your own rounds.",
+  "date": "2026-12-28",
+  "category": "Strategy",
+  "readMeta": "28 December 2026 \u00b7 4 min read"
  }
 ]

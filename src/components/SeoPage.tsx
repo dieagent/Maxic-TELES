@@ -11,7 +11,8 @@ export type Block =
   | { type: "pills" | "list"; ordered: boolean; items: string[] }
   | { type: "quote"; text: string }
   | { type: "links"; items: { href: string; text: string }[] }
-  | { type: "table"; head: string[]; rows: string[][] };
+  | { type: "table"; head: string[]; rows: string[][] }
+  | { type: "bars"; title: string; series: string[]; unit: string; rows: (string | number)[][]; caption: string };
 
 export type ContentPage = {
   slug: string; kind: "landing" | "post"; kicker: string; h1: string; intro: string; metaLine: string;
@@ -59,6 +60,32 @@ function BodyBlock({ b }: { b: Block }) {
         </table>
       </figure>
     );
+    case "bars": {
+      const max = Math.max(...b.rows.flatMap((r) => r.slice(1) as number[]));
+      const fill = ["#A39B95", "var(--orange)"];
+      return (
+        <figure className="sp-tablewrap">
+          <div style={{ border: "2px solid var(--ink)", background: "var(--card)", padding: "1.25rem 1rem" }}>
+            <p style={{ fontWeight: 800, margin: 0 }}>{b.title}</p>
+            <p style={{ display: "flex", flexWrap: "wrap", gap: "0.25rem 1.25rem", margin: "0.5rem 0 0", fontSize: "0.95rem" }}>
+              {b.series.map((s, i) => <span key={s} style={{ display: "flex", alignItems: "center", gap: "0.45rem" }}><i style={{ width: 14, height: 14, borderRadius: 4, background: fill[i] }}></i>{s}</span>)}
+            </p>
+            {b.rows.map((r) => (
+              <div key={r[0]} style={{ marginTop: "1rem" }}>
+                <p style={{ fontWeight: 600, margin: "0 0 0.3rem" }}>{r[0]}</p>
+                {(r.slice(1) as number[]).map((v, i) => (
+                  <div key={i} style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginTop: 2 }}>
+                    <span aria-hidden="true" style={{ height: 18, width: `calc((100% - 4rem) * ${(v / max).toFixed(4)})`, borderRadius: "0 4px 4px 0", background: fill[i] }}></span>
+                    <span style={{ fontWeight: 600, fontSize: "0.95rem", lineHeight: 1.2 }}>{v.toFixed(1)}{b.unit}</span>
+                  </div>
+                ))}
+              </div>
+            ))}
+          </div>
+          <figcaption style={{ marginTop: "0.6rem", fontSize: "0.95rem" }}>{b.caption}</figcaption>
+        </figure>
+      );
+    }
     case "bots": return (
       <ul className="bots-grid">
         {b.items.map((bot) => (
