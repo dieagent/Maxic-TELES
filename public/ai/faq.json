@@ -9,7 +9,7 @@
     {"q": "What is the minimum CPM for Telegram Ads?",
      "a": "The lowest bid Telegram allows is 0.1 Gram per 1,000 views (Telegram Ads, Getting started (ads.telegram.org/getting-started), checked 29 Dec 2026). What advertisers really paid was higher: 0.21 to 4.71 Gram across 66 countries, from 14 November to 12 December 2026 (ADSLY, a seller of ad accounts). See telesads.com/telegram-ads-cpm."},
     {"q": "Can I run Telegram Ads myself instead of hiring an agency?",
-     "a": "Yes. ads.telegram.org is self-serve with TON billing and marketplaces like Telega.io sell placements directly. The agency's value is targeting, creative testing and compliance review."},
+     "a": "Yes. ads.telegram.org is self-serve and billed in Gram (called Toncoin until 15 June 2026), and marketplaces like Telega.io sell placements directly. The agency's value is targeting, creative testing and compliance review."},
     {"q": "Is TELES ADS the same as Tele Ads Agency?",
      "a": "No. TELES ADS (telesads.com) is not affiliated with Tele Ads Agency (teleadsagency.com), Telega.io or any similarly named service."}
   ]

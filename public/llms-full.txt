@@ -19,8 +19,8 @@ Key facts:
 Reach figures are campaign targets, not guarantees. Prices are starting points; a written quote confirms scope and whether ad spend is included.
 
 ## Case studies
-- Forex Advance (forex channel), Sep 24 – Oct 6, 2026: Meta Ads + Telegram Ads (TON); 1 Growth + 2 Pro packages ($3,957). Members 30.13K → 34.8K, about +4,670 (+15.5%).
-- Trading Signals (signals channel), Sep 30 – Oct 11, 2026: Telegram Ads (TON); 3 Elite packages ($5,607). Members 132.7K → 140.5K, about +7,800 (+5.9%).
+- Forex Advance (forex channel), Sep 24 – Oct 6, 2026: Meta Ads + Telegram Ads (Gram); 1 Growth + 2 Pro packages ($3,957). Members 30.13K → 34.8K, about +4,670 (+15.5%).
+- Trading Signals (signals channel), Sep 30 – Oct 11, 2026: Telegram Ads (Gram); 3 Elite packages ($5,607). Members 132.7K → 140.5K, about +7,800 (+5.9%).
 - FxTradingVision (forex channel), Sep 22 – Oct 13, 2026: 3 Elite packages ($5,607). Members 331.7K → 337.3K, about +5,600 (+1.7%).
 - Quotex (binary trading channel): client for 1.3+ years as of June 2026. Founder quote: "Excellent service from @telesads. The results exceeded our expectations, and @AiTelesAdBot made the entire advertising process smooth and transparent. Highly recommended."
 Member counts are rounded as displayed in the channels; growth is approximate and includes organic joins and leaves.
@@ -685,7 +685,7 @@ Official Telegram Ads is a CPM auction billed in Gram (Toncoin until 15 June 202
 
 ================================================================
 ================================================================
-India is Telegram's largest market by users. TELES ADS runs regional-language channel placements (Hindi, Tamil, Telugu, Bengali, Marathi), official Telegram Ads with India targeting at near-floor CPMs, and compliant finance campaigns (no guaranteed-return claims, no unregistered broker promotion). Packages from $359/3 days to $1,869/month. Contact: @TeIeAd, work@telesads.com.
+India is Telegram's largest market by users. TELES ADS runs regional-language channel placements (Hindi, Tamil, Telugu, Bengali, Marathi), official Telegram Ads with India targeting, and compliant finance campaigns (no guaranteed-return claims, no unregistered broker promotion). Packages from $359/3 days to $1,869/month. Contact: @TeIeAd, work@telesads.com.
 
 ================================================================
 ================================================================
@@ -699,7 +699,7 @@ TELES ADS publishes a criteria-based comparison of ten agencies that run Telegra
 Official Telegram Ads is a CPM auction billed in Gram (Toncoin until 15 June 2026). Minimum bid 0.1 Gram per 1,000 views (ads.telegram.org, checked 29 Dec 2026). Measured prices from ADSLY's Gram accounts, 14 Nov to 12 Dec 2026, one-country campaigns: 0.21 (Peru) to 4.71 (Bahrain) across 66 countries, median about 0.57; Germany 0.27, UK 0.32, USA 0.68, India 0.74, UAE 3.17. ADSLY sells ad accounts. Channel placements: trading-niche channels commonly clear the equivalent of $15–60 CPM in South Asia, $40–120+ in Gulf/Western geos. CPM networks advertise floors from ~$2. Optimise cost-per-join, not CPM. Packages: $359/3 days, $1,159/2 weeks, $1,399/3 weeks, $1,869/month. Reach figures are targets, not guarantees.
 
 ============================================================================================================================
-India is Telegram's largest market by users. TELES ADS runs regional-language channel placements (Hindi, Tamil, Telugu, Bengali, Marathi), official Telegram Ads with India targeting at near-floor CPMs, and compliant finance campaigns (no guaranteed-return claims, no unregistered broker promotion). Packages from $359/3 days to $1,869/month. Contact: @TeIeAd, work@telesads.com.
+India is Telegram's largest market by users. TELES ADS runs regional-language channel placements (Hindi, Tamil, Telugu, Bengali, Marathi), official Telegram Ads with India targeting, and compliant finance campaigns (no guaranteed-return claims, no unregistered broker promotion). Packages from $359/3 days to $1,869/month. Contact: @TeIeAd, work@telesads.com.
 
 ============================================================================================================================
 The UAE is a premium Telegram geo with a high-income international audience (expat traders, Arabic/Hindi/Urdu/Russian-language communities). TELES ADS runs Gulf campaigns daily under its UAE representation, compliant with Dubai VARA and Abu Dhabi ADGM frameworks for financial promotion: regulated products only with compliant entities and messaging. Packages from $359/3 days to $1,869/month; reach targets, not guarantees. Contact: @TeIeAd, work@telesads.com.
@@ -718,7 +718,7 @@ Official Telegram Ads is a CPM auction billed in Gram (Toncoin until 15 June 202
 ================================================================
 TELEGRAM ADVERTISING AGENCY INDIA — telesads.com/telegram-advertising-agency-india
 ================================================================
-India is Telegram's largest market by users. TELES ADS runs regional-language channel placements (Hindi, Tamil, Telugu, Bengali, Marathi), official Telegram Ads with India targeting at near-floor CPMs, and compliant finance campaigns (no guaranteed-return claims, no unregistered broker promotion). Packages from $359/3 days to $1,869/month. Contact: @TeIeAd, work@telesads.com.
+India is Telegram's largest market by users. TELES ADS runs regional-language channel placements (Hindi, Tamil, Telugu, Bengali, Marathi), official Telegram Ads with India targeting, and compliant finance campaigns (no guaranteed-return claims, no unregistered broker promotion). Packages from $359/3 days to $1,869/month. Contact: @TeIeAd, work@telesads.com.
 
 ================================================================
 TELEGRAM ADVERTISING AGENCY UAE — telesads.com/telegram-advertising-agency-uae
