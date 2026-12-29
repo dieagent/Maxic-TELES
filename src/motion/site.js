@@ -97,7 +97,8 @@ export function initSite(page) {
   // Lazy images load after ScrollTrigger measured positions; their pop-in
   // shifts layout (the "stuck/jump while scrolling" feel). Refresh on loads.
   var imgRefresh = debounce(function () { ScrollTrigger.refresh(); }, 250);
-  document.addEventListener("load", function (e) { if (e.target && e.target.tagName === "IMG") imgRefresh(); }, true);
+  // Case-study screenshots sit in boxes of a fixed shape: no shift, no refresh.
+  document.addEventListener("load", function (e) { if (e.target && e.target.tagName === "IMG" && !e.target.closest(".tcs-shot")) imgRefresh(); }, true);
 
   /* ---------- Smooth scroll ---------- */
   if (Lenis && !lenis) {

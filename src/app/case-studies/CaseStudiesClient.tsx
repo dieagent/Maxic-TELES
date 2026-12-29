@@ -5,8 +5,10 @@ import { useEffect } from "react";
 /**
  * Case-studies interactions. The markup itself is server-rendered once in
  * page.tsx (single copy in the HTML — no client-prop serialization); this
- * component only wires filters, the screenshot viewer and GSAP motion
- * (self-hosted /assets/vendor/) onto the rendered DOM.
+ * component only wires filters, the screenshot viewer and motion onto the
+ * rendered DOM. Motion uses the site's own GSAP copy and one
+ * IntersectionObserver: a scroll trigger per number and bar (about 290 on this
+ * page) made phones measure the whole page over and over while it opened.
  */
 export default function CaseStudiesClient() {
   useEffect(() => {
@@ -25,8 +27,6 @@ export default function CaseStudiesClient() {
       filters.forEach((f) => { const on = f.dataset.filter === cat; f.classList.toggle("is-on", on); f.setAttribute("aria-pressed", String(on)); });
       if (count) count.textContent = shown + (shown === 1 ? " client" : " clients");
       if (empty) empty.hidden = shown > 0;
-      const STw = (window as unknown as { ScrollTrigger?: { refresh(): void } }).ScrollTrigger;
-      if (STw) STw.refresh();
     };
     /* A shorter list would leave a visitor far down the page at the footer:
        go back to the first card, right below the header and the filter row. */
@@ -66,42 +66,43 @@ export default function CaseStudiesClient() {
       };
     }
 
-    /* ---- motion: self-hosted GSAP, only when allowed ---- */
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return () => cleanupLb?.();
-    const w = window as unknown as { gsap?: unknown; ScrollTrigger?: unknown };
-    const load = (src: string) => new Promise<void>((res) => {
-      const s = document.createElement("script");
-      s.src = src; s.async = true;
-      s.onload = () => res(); s.onerror = () => res();
-      document.head.appendChild(s);
-    });
+    /* ---- motion: only when allowed ---- */
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return () => cleanupLb?.();
     let cancelled = false;
-    Promise.all([load("/assets/vendor/gsap.min.js"), load("/assets/vendor/ScrollTrigger.min.js")]).then(() => {
+    let io: IntersectionObserver | null = null;
+    import("gsap").then(({ gsap: g }) => {
       if (cancelled) return;
-      type GsapLike = { registerPlugin: (...p: unknown[]) => void; from: (t: string | Element[] | Element, v: Record<string, unknown>) => unknown; to: (t: unknown, v: Record<string, unknown>) => unknown };
-      type StLike = { refresh: () => void; batch: (t: string, v: Record<string, unknown>) => void };
-      const g = w.gsap as GsapLike | undefined;
-      const ST = w.ScrollTrigger as StLike | undefined;
-      if (!g || !ST) return;
-      g.registerPlugin(ST);
       g.from(".tcs-title, .tcs-intro, .tcs-kicker", { y: 50, opacity: 0, duration: 1, ease: "power4.out", stagger: 0.1 });
       g.from(".tcs-stat", { y: 60, scale: 0.8, opacity: 0, duration: 0.8, ease: "back.out(2)", stagger: 0.1, delay: 0.3 });
       g.from(".tcs-swirl path", { strokeDasharray: 2400, strokeDashoffset: 2400, duration: 1.6, ease: "power2.inOut" });
-      ST.batch(".tcs-case", { start: "top 90%", once: true, onEnter: (els: Element[]) => {
-        g.from(els, { y: 90, rotation: (i: number) => (i % 2 ? 2 : -2), opacity: 0, duration: 0.9, ease: "back.out(1.5)", stagger: 0.08 });
-      } });
-      ($$(".tcs-bar s") as HTMLElement[]).forEach((s) => {
-        g.from(s, { scaleX: 0, duration: 1.2, ease: "power3.out", scrollTrigger: { trigger: s, start: "top 90%", once: true } });
-      });
-      ($$("[data-count]") as HTMLElement[]).forEach((el) => {
-        const to = +el.dataset.count!; const o = { v: Math.round(to * 0.6) }; const fmt = (n: number) => Math.round(n).toLocaleString("en-US");
-        g.to(o, { v: to, duration: 1.4, ease: "power2.out", scrollTrigger: { trigger: el, start: "top 92%", once: true },
-          onUpdate: () => { el.textContent = fmt(o.v); }, onComplete: () => { el.textContent = fmt(to); } });
-      });
-      g.from(".tcs-method li", { x: -40, opacity: 0, duration: 0.7, stagger: 0.08, scrollTrigger: { trigger: ".tcs-method", start: "top 80%", once: true } });
-      g.from(".tcs-cta h2, .tcs-btn", { y: 60, opacity: 0, duration: 0.9, ease: "back.out(1.6)", stagger: 0.1, scrollTrigger: { trigger: ".tcs-cta", start: "top 80%", once: true } });
+
+      const fmt = (n: number) => Math.round(n).toLocaleString("en-US");
+      const countUp = (el: HTMLElement) => {
+        const to = +el.dataset.count!; const o = { v: Math.round(to * 0.6) };
+        g.to(o, { v: to, duration: 1.4, ease: "power2.out", onUpdate: () => { el.textContent = fmt(o.v); }, onComplete: () => { el.textContent = fmt(to); } });
+      };
+      const method = page.querySelector(".tcs-method");
+      const cta = page.querySelector(".tcs-cta");
+      // Each element plays once, when it comes into view; cards that arrive together are staggered.
+      const seen = new IntersectionObserver((entries) => {
+        const cards: Element[] = [];
+        entries.forEach((e) => {
+          if (!e.isIntersecting) return;
+          const el = e.target as HTMLElement;
+          seen.unobserve(el);
+          if (el.classList.contains("tcs-case")) cards.push(el);
+          else if (el.classList.contains("tcs-bar")) g.fromTo(el.querySelectorAll("s"), { scaleX: 0 }, { scaleX: 1, duration: 1.2, ease: "power3.out" });
+          else if (el === method) g.from(el.querySelectorAll("li"), { x: -40, opacity: 0, duration: 0.7, stagger: 0.08 });
+          else if (el === cta) g.from(el.querySelectorAll("h2, .tcs-btn"), { y: 60, opacity: 0, duration: 0.9, ease: "back.out(1.6)", stagger: 0.1 });
+          else countUp(el);
+        });
+        if (cards.length) g.from(cards, { y: 90, rotation: (i: number) => (i % 2 ? 2 : -2), opacity: 0, duration: 0.9, ease: "back.out(1.5)", stagger: 0.08 });
+      }, { rootMargin: "0px 0px -8% 0px" });
+      io = seen;
+      ($$(".tcs-bar s") as HTMLElement[]).forEach((el) => { el.style.transform = "scaleX(0)"; });
+      ($$(".tcs-case, .tcs-bar, [data-count], .tcs-method, .tcs-cta") as HTMLElement[]).forEach((el) => seen.observe(el));
     });
-    return () => { cancelled = true; cleanupLb?.(); };
+    return () => { cancelled = true; io?.disconnect(); cleanupLb?.(); };
   }, []);
 
   return null;
