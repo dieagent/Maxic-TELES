@@ -12,6 +12,11 @@ export default function Nav({ current }: { current?: string }) {
     <a href="/" className="nav-logo" aria-label="TELES ADS home"><svg className="logo-svg"><use href="#logo" /></svg></a>
     <div className="nav-right">
       <p className="nav-meta">Telegram-first<br />India · UAE · Worldwide</p>
+      <a className="talk nav-bot" href="https://t.me/TelesAgencyAI" target="_blank" rel="noopener" aria-label="Free ad plan, opens our Telegram bot">
+        <span className="talk-fill"></span>
+        <span className="talk-text">Free ad plan</span>
+        <span className="talk-dot"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7" /></svg></span>
+      </a>
       <button className="talk magnetic cta-btn" type="button">
         <span className="talk-fill"></span>
         <span className="talk-text">Let’s Talk</span>

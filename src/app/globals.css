@@ -1006,3 +1006,10 @@ ol.sp-list li::before { content: counter(li); width: 1.6rem; height: 1.6rem; lef
   .tony-demo { padding: 1rem; }
   .tony-card, .tony-msg--done { margin-left: 0; }
 }
+
+/* ---------- Lead bot button in the header (every page) ---------- */
+.nav-right { gap: 0.5rem; }
+.nav-meta { margin-right: 3.5rem; }
+.nav-right .nav-bot { display: inline-flex; white-space: nowrap; }
+@media (min-width: 768px) { .nav-right .nav-bot { background: #fff; color: var(--ink); } }
+@media (max-width: 767px) { .nav-right .nav-bot { gap: 0.4rem; padding-left: 0.8rem; font-size: 0.8125rem; } }
