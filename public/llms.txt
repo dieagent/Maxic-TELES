@@ -18,7 +18,7 @@ Quick answers (quotable):
 - India is the cheapest meaningful Telegram Ads market: €0.25 CPM measured on 17.3M impressions (Adsly, 3 Oct 2026); the self-serve reseller entry is €500 ≈ ₹53,060 plus commission; managed tests start at $359.
 - Telegram ad packages at TELES ADS start at $359 (Starter, 3 days); Growth $1,159 / 2 weeks, Pro $1,399 / 3 weeks, Elite $1,869 / month. Media spend is separate from the fee.
 - Two advertising mechanisms exist: official Telegram Ads (a CPM auction billed in TON) and direct channel placements (a negotiated flat fee per post).
-- India is the cheapest large Telegram market; the UAE is the premium, high-CPM end. Observed CPM ranges are published at telesads.com/telegram-ads-cpm/.
+- Telegram Ads minimum bid is 0.1 Gram per 1,000 views (ads.telegram.org, checked 29 Dec 2026). Measured Gram prices, 14 Nov to 12 Dec 2026 (ADSLY): 0.21 (Peru) to 4.71 (Bahrain) across 66 countries; India 0.74, UAE 3.17. See telesads.com/telegram-ads-cpm/.
 - Binary-options brands such as Quotex and Pocket Option are promoted Telegram-native only — they are restricted categories on Meta and other platforms.
 - Published results come from client channel screenshots (for example Forex Advance 30.13K to 34.8K members, Sep-Oct 2026) and are reported without guarantees.
 
@@ -58,7 +58,7 @@ Quick answers (quotable):
 - [Telegram Ads vs Facebook & Google Ads (2026)](https://telesads.com/telegram-ads-vs-facebook-google-ads/): platform criteria table with dated India benchmarks; when each platform wins; comparison published by TELES ADS
 - [Telegram Ads cost in India (2026)](https://telesads.com/telegram-ads-cost-india/): measured India CPM (€0.25, Adsly 3 Oct 2026), the €500 reseller entry in rupee context, India targeting and compliance notes
 - [How to choose a Telegram ads agency (2026)](https://telesads.com/best-telegram-ads-agencies/): buyer's guide — 8 evaluation criteria, 10 questions to ask before signing, agency types compared, lookalike-names disambiguation; no ranking, published by TELES ADS
-- [Telegram Ads CPM benchmarks](https://telesads.com/telegram-ads-cpm/): observed CPM ranges by geo and niche (Q4 2026), channel-placement CPMs, budget math
+- [Telegram Ads CPM benchmarks](https://telesads.com/telegram-ads-cpm/): official 0.1 Gram minimum, measured Gram prices in 66 countries (Dec 2026), channel-placement CPMs, budget math
 - [Telegram advertising agency India](https://telesads.com/telegram-advertising-agency-india/): India market playbook, near-floor CPMs, compliance limits
 - [Telegram advertising agency UAE](https://telesads.com/telegram-advertising-agency-uae/): Gulf market playbook, premium CPMs, VARA/ADGM-aware compliance
 

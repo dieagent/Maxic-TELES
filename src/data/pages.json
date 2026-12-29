@@ -3209,29 +3209,29 @@
     "slug": "telegram-ads-cpm",
     "kind": "landing",
     "title": "Telegram Ads CPM in 2026 \u2014 Benchmarks by Geo & Format",
-    "description": "Observed Telegram Ads CPM ranges by geo and niche (Q4 2026): floor CPMs in TON, channel-placement CPMs, what budgets actually buy, and why your CPM jumps.",
-    "kicker": "Benchmarks \u00b7 Q4 2026",
-    "metaLine": "Last updated: 21 Dec 2026 \u00b7 Reviewed by Shah Tosif, Founder",
+    "description": "Telegram Ads CPM in Dec 2026: the official 0.1 Gram minimum, measured prices in 66 countries (0.21 to 4.71 Gram) and what 100 Gram buys.",
+    "kicker": "Benchmarks \u00b7 December 2026",
+    "metaLine": "Last updated: 29 Dec 2026 \u00b7 Teles Ads",
     "h1": "Telegram Ads CPM \u2014 what you actually pay",
-    "intro": "The official platform publishes no averages, so here are our own observed ranges from live buys across 40+ geos \u2014 floors, effective CPMs, channel placements, and the math of what a budget buys.",
+    "intro": "Telegram publishes a minimum bid but no averages. This page puts the official minimum next to measured prices from 66 countries, adds our own planning math, and keeps channel placements apart.",
     "stats": [
       {
-        "value": "0.2",
-        "label": "TON floor CPM"
+        "value": "0.1",
+        "label": "Gram minimum bid"
       },
       {
-        "value": "40+",
-        "label": "Geos bought"
+        "value": "66",
+        "label": "Countries measured"
       },
       {
-        "value": "Q4 26",
-        "label": "Observation window"
+        "value": "0.57",
+        "label": "Gram median, Dec 2026"
       }
     ],
     "body": [
       {
         "type": "p",
-        "text": "The direct answer: Telegram Ads run as a CPM auction billed in TON, the platform publishes no averages, and our own Q4 2026 buys showed effective CPMs swinging widely by geography \u2014 India among the cheapest meaningful markets, the Gulf among the most expensive. The observed ranges below come from live campaigns; treat them as observations, not platform guarantees."
+        "text": "The direct answer: Telegram Ads is a CPM auction, and the lowest bid Telegram allows is 0.1 Gram per 1,000 views. What advertisers paid in campaigns aimed at one country ran from 0.21 Gram in Peru to 4.71 Gram in Bahrain between 14 November and 12 December 2026, with a median near 0.57 Gram (ADSLY, a seller of ad accounts)."
       },
       {
         "type": "h2",
@@ -3241,14 +3241,15 @@
       },
       {
         "type": "p",
-        "text": "Official Telegram Ads run as a CPM auction: you bid what you pay per 1,000 impressions of a sponsored message shown in public channels with 1,000+ subscribers. Billing is in TON (Gram) \u2014 you top up an ad account and the auction deducts impressions against your bid. The floor CPM differs by country tier, and popular niches (crypto, trading, betting-adjacent) bid against each other for the same channel inventory, which pushes effective CPM above the floor."
+        "text": "You bid what you will pay per 1,000 views of a sponsored message shown in public channels with 1,000 or more subscribers. On Telegram's own platform the budget is in Gram (called Toncoin until 15 June 2026), the lowest bid is 0.1 Gram, and a budget can be raised but not lowered once the ad is submitted (Telegram Ads, Getting started (ads.telegram.org/getting-started), checked 29 Dec 2026). Advertisers in popular niches such as crypto and trading bid against each other for the same channels, so what you pay usually sits well above the minimum."
       },
       {
         "type": "list",
         "ordered": false,
         "items": [
-          "Formats:  160-character text with a button; media and video formats where available.",
-          "Billing:  TON only on the official platform \u2014 plan your budget conversion, or run through an agency/partner account.",
+          "Formats:  text of up to 160 characters with a button (Telegram Ads guidelines, ads.telegram.org/guidelines, checked 29 Dec 2026).",
+          "Billing:  Gram on Telegram's own platform. Partners sell euro accounts with their own prices and minimums. Euro and Gram prices are not comparable, so this page never converts one into the other.",
+          "Links:  Gram accounts can link only to Telegram channels and bots (Telegram Ads, Getting started (ads.telegram.org/getting-started), checked 29 Dec 2026). Euro accounts from partners can link to websites.",
           "Targeting:  channel-context based \u2014 specific channels, topics, languages and user-interest buckets. No user-level personal data targeting.",
           "Alternatives:  direct channel placements (negotiated per post with owners) and ad networks \u2014 priced separately from the official auction."
         ]
@@ -3257,20 +3258,74 @@
         "type": "h2",
         "id": "cpm-benchmarks",
         "n": 2,
-        "text": "What CPM should you expect by geo? (observed, Q4 2026)"
+        "text": "What CPM should you expect by country? (measured, Dec 2026)"
       },
       {
         "type": "p",
-        "text": "Official platforms do not publish average CPMs, so these are  our own observed ranges from live buys between September and November 2026 , in trading, crypto and app-install campaigns. Convert TON at market rate; treat all numbers as planning ranges, not quotes."
+        "text": "Telegram publishes no averages. The prices below come from ADSLY's own Gram accounts, measured from 14 November to 12 December 2026 in campaigns aimed at one country, as published by Teles Ads Research (data update 28 December 2026). ADSLY sells ad accounts, so it is not a neutral party. Treat the numbers as planning ranges, not quotes."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Country",
+          "Gram per 1,000 views",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Peru",
+            "0.21",
+            "Cheapest of 66 countries"
+          ],
+          [
+            "Germany",
+            "0.27",
+            "Cheaper than India"
+          ],
+          [
+            "United Kingdom",
+            "0.32",
+            "Cheaper than India"
+          ],
+          [
+            "USA",
+            "0.68",
+            "Slightly cheaper than India"
+          ],
+          [
+            "India",
+            "0.74",
+            "More than the USA in this window"
+          ],
+          [
+            "UAE",
+            "3.17",
+            "About four times India"
+          ],
+          [
+            "Bahrain",
+            "4.71",
+            "Most expensive of 66 countries"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "India was not cheap in this window: at 0.74 Gram it cost more than the USA, the UK or Germany. The Gulf really is the expensive end. An earlier version of this page said India sat near the floor and Western Europe cost the most. The measured Gram data says otherwise, so we changed it. Euro accounts are priced separately and can rank countries differently."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://telesads.org/benchmarks/",
+            "text": "See all 66 countries"
+          }
+        ]
       },
       {
         "type": "list",
         "ordered": false,
         "items": [
-          "Official Telegram Ads floor CPM:  roughly 0.2\u20130.3 TON in lower-tier geos, rising above 1\u20132.5 TON in premium geos and contested niches.",
-          "India / South Asia:  the cheapest meaningful volume on the platform; effective CPMs cluster near the floor, rising in finance niches.",
-          "UAE / Gulf:  premium geo \u2014 expat, high-income trading audiences; expect effective CPMs well above the floor, with media formats performing best.",
-          "Western Europe / North America:  highest floors and heaviest competition; crypto and fintech campaigns often clear multi-TON CPMs.",
           "Channel placements (direct deals):  priced per post or per 1,000 members reached; trading-niche channels commonly ask the equivalent of $15\u201360 CPM in South Asia and $40\u2013120+ in Gulf and Western geos, depending on engagement quality.",
           "Networks (e.g. CPM marketplaces):  advertised floors from ~$2 CPM; real finance-niche inventory usually clears higher."
         ]
@@ -3283,7 +3338,7 @@
       },
       {
         "type": "p",
-        "text": "Impressions are not members. A campaign converts when the arrival experience converts \u2014 the channel preview, pinned post and recent content do the closing. As planning math: at a 1.5 TON effective CPM, a $500 budget buys roughly half a million TON-denominated impressions at market rate \u2014 enough to test two or three creatives in one geo. Our own published packages start at $359 for a 3-day managed campaign precisely because smaller budgets spread across geos produce nothing measurable."
+        "text": "Views are not members. A campaign converts when the channel itself convinces people: the preview, the pinned post and recent posts do the closing. As planning math with the prices above, 100 Gram buys about 135,000 views in India (0.74 Gram per 1,000), about 370,000 in Germany (0.27) and about 31,500 in the UAE (3.17). That is enough to test two or three ad texts in one country. Our own packages start at $359 for a 3-day managed campaign, because small budgets spread over many countries produce nothing you can measure."
       },
       {
         "type": "list",
@@ -3308,19 +3363,19 @@
     "faqs": [
       {
         "q": "What is the minimum CPM for Telegram Ads?",
-        "a": "The official Telegram Ads auction uses a floor CPM that varies by country \u2014 roughly 0.2\u20130.3 TON in lower-tier geos and above 1\u20132.5 TON in premium geos as observed in Q4 2026. Your effective CPM is whatever the auction clears above that floor for your targeting."
+        "a": "The lowest bid Telegram allows is 0.1 Gram per 1,000 views (Telegram Ads, Getting started (ads.telegram.org/getting-started), checked 29 Dec 2026). What advertisers really paid was higher: 0.21 to 4.71 Gram across 66 countries, from 14 November to 12 December 2026 (ADSLY, a seller of ad accounts)."
       },
       {
         "q": "How much do Telegram ads cost per month?",
-        "a": "Budgets are flexible: official platform accounts are topped up in TON and spend against impressions. Managed agency packages start around $359 for a 3-day campaign (TELES ADS) and $500\u2013800/month at other agencies. A meaningful single-geo test usually starts in the low hundreds of dollars."
+        "a": "Budgets are flexible: official platform accounts are topped up in Gram and spend against impressions. Managed agency packages start around $359 for a 3-day campaign (TELES ADS) and $500\u2013800/month at other agencies. A meaningful single-geo test usually starts in the low hundreds of dollars."
       },
       {
         "q": "Does the CPM change by country?",
-        "a": "Yes, significantly. India and South Asia sit near the floor; the Gulf, Western Europe and North America clear multiples of it. Finance and crypto niches add a competition premium in every geo."
+        "a": "Yes, a lot. In the December 2026 measurements, Peru cost 0.21 Gram per 1,000 views and Bahrain 4.71. The UAE (3.17) cost about four times India (0.74). Finance and crypto niches add competition in every country."
       },
       {
         "q": "Is Telegram Ads billed in TON?",
-        "a": "The official platform bills in TON (Gram). Agencies and partners can handle the conversion for clients, and direct channel placements or networks are usually priced in USD regardless."
+        "a": "Telegram's own platform bills in Gram, the coin called Toncoin until 15 June 2026. Partners sell euro accounts with their own prices and minimums, and direct channel placements are usually priced in US dollars."
       },
       {
         "q": "What CPM should I expect for a crypto or forex campaign?",
