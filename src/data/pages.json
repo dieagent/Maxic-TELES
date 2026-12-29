@@ -2940,8 +2940,8 @@
     "kind": "landing",
     "kicker": "Legal",
     "h1": "Privacy policy",
-    "intro": "How TELES ADS handles information when you visit this website or get in touch. Short version: this site sets no cookies, runs no trackers and stores nothing \u2014 the only data we ever hold is what you choose to send us yourself on Telegram or by email.",
-    "metaLine": "Last updated: December 2026",
+    "intro": "How TELES ADS handles information when you visit this website or get in touch. Short version: this site sets no cookies and uses no advertising trackers. It counts visits without identifying you, and we only hold personal details that you choose to send us yourself on Telegram or by email.",
+    "metaLine": "Last updated: 29 December 2026",
     "stats": [],
     "body": [
       {
@@ -2962,16 +2962,16 @@
       },
       {
         "type": "p",
-        "text": "Almost nothing, by design. This website has no accounts, no login, no comment sections and no analytics. It does not set cookies, does not use advertising or tracking pixels, does not fingerprint visitors and does not sell or share anything, because it does not collect anything to sell."
+        "text": "Very little, by design. This website has no accounts, no login and no comment sections. It does not set cookies, does not use advertising or tracking pixels and does not sell data. It does count visits, with Vercel Web Analytics, so that we can see which pages people read."
       },
       {
         "type": "list",
         "ordered": false,
         "items": [
-          "No cookies or local storage for tracking.",
-          "No Google Analytics, Meta pixel or similar trackers.",
-          "No third-party scripts \u2014 everything is served from this site.",
-          "No databases. There is nothing here to leak."
+          "For each page view, Vercel may record the time, the page address, the page you came from, your approximate location (country, region, city), and your browser, device type and operating system.",
+          "Vercel tells visits apart with a code made from the request, not with a cookie. By its own documentation, that code is discarded after 24 hours.",
+          "If you arrive from an AI assistant such as ChatGPT or Perplexity, we also count the assistant's name and the page you opened.",
+          "No cookies, and no Google Analytics, Meta pixel or advertising trackers."
         ]
       },
       {
@@ -3044,7 +3044,7 @@
       },
       {
         "type": "p",
-        "text": "If the site ever adds analytics, cookies or data storage, we will update this page and the change will be visible here before that goes live. The date at the top always reflects the current version."
+        "text": "On 29 December 2026 we corrected this page: it used to say that the site has no analytics, but visits were already being counted with Vercel Web Analytics. If we add cookies or other tools, we will update this page. The date at the top always reflects the current version."
       }
     ],
     "faqs": [],
@@ -3062,7 +3062,7 @@
     ],
     "relatedTitle": "Related",
     "title": "Privacy Policy \u2014 TELES ADS",
-    "description": "How TELES ADS handles information: no cookies, no trackers, no data storage. The only data we hold is what you send us yourself on Telegram or by email.",
+    "description": "How TELES ADS handles information: no cookies, no ad trackers, and anonymous visit counts with Vercel Web Analytics. What we hold when you contact us.",
     "date": null,
     "short": "Privacy"
   },
