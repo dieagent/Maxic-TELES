@@ -28,7 +28,18 @@ export default function CaseStudiesClient() {
       const STw = (window as unknown as { ScrollTrigger?: { refresh(): void } }).ScrollTrigger;
       if (STw) STw.refresh();
     };
-    filters.forEach((f) => f.addEventListener("click", () => apply(f.dataset.filter || "all")));
+    /* A shorter list would leave a visitor far down the page at the footer:
+       go back to the first card, right below the header and the filter row. */
+    const bar = page.querySelector<HTMLElement>(".tcs-bar-filters");
+    const list = page.querySelector<HTMLElement>(".tcs-list");
+    const toListTop = () => {
+      if (!bar || !list) return;
+      const top = Math.round(list.getBoundingClientRect().top + window.scrollY - bar.offsetHeight - (parseFloat(getComputedStyle(bar).top) || 0));
+      if (window.scrollY <= top) return;
+      // site.js answers when smooth scrolling runs, so a scroll still in motion can't undo the jump
+      if (window.dispatchEvent(new CustomEvent("teles:scroll-to", { detail: top, cancelable: true }))) window.scrollTo(0, top);
+    };
+    filters.forEach((f) => f.addEventListener("click", () => { apply(f.dataset.filter || "all"); toListTop(); }));
     apply("all");
 
     /* ---- screenshot viewer ---- */

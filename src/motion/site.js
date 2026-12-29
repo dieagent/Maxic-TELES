@@ -105,6 +105,8 @@ export function initSite(page) {
     lenis.on("scroll", ScrollTrigger.update);
     gsap.ticker.add(function (t) { lenis.raf(t * 1000); });
     gsap.ticker.lagSmoothing(0);
+    // jump asked for by a page script (case-studies filters)
+    window.addEventListener("teles:scroll-to", function (e) { e.preventDefault(); lenis.scrollTo(e.detail, { immediate: true, force: true }); }, SIG);
   }
   if (lenis) lenis.stop(); // released when this page's loader exits
 
