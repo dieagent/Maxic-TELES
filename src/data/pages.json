@@ -1780,7 +1780,7 @@
         "ordered": false,
         "items": [
           "Sponsored messages are text up to 160 characters shown in public channels with 1,000+ subscribers, billed on a CPM auction with a floor of 0.1 Gram \u2014 Toncoin was renamed Gram on 15 June 2026 (Magfi platform guide, checked 3 Dec 2026).",
-          "Telegram publishes no fixed minimum budget; the working entry through self-serve resellers is \u20ac500 plus commission. An ad's budget can be raised but not lowered, and unspent balance is not refundable \u2014 start small and scale what works.",
+          "Telegram publishes no fixed minimum budget; the working entry through self-serve resellers is \u20ac500 plus commission. An ad's budget can be raised but not lowered. To spend less, stop and delete the ad, and what is left goes back to your overall ad budget (ads.telegram.org, checked 30 December 2026). Start small and scale what works.",
           "India targeting is country-level with English or Hindi language targeting (available since 22 August 2026); there is no city-level targeting (Adsly India guide, Oct 2026)."
         ]
       },
@@ -2087,9 +2087,15 @@
           ],
           [
             "Magfi platform guide",
-            "160-character ads, 0.1 Gram floor, no published minimum budget, non-refundable balance",
+            "160-character ads, 0.1 Gram floor, no published minimum budget",
             "Checked 3 Dec 2026",
             "Third-party documented"
+          ],
+          [
+            "Telegram Ads getting-started page",
+            "Budget can be raised, not lowered; stop and delete an ad and what is left goes back to your overall ad budget",
+            "Checked 30 Dec 2026",
+            "Official platform"
           ],
           [
             "Digital Webmania",
