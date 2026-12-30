@@ -7,7 +7,7 @@ export const metadata: Metadata = { title: { absolute: "Page not found | TELES A
 
 const link = (slug: string): RelatedLink => {
   const p = pages.find((x) => x.slug === slug)!;
-  return { href: `/${slug}`, kicker: p.kicker, title: p.title.replace(/\s*\|\s*TELES ADS$/, ""), description: p.description };
+  return { href: `/${slug}/`, kicker: p.kicker, title: p.title.replace(/\s*\|\s*TELES ADS$/, ""), description: p.description };
 };
 
 export default function NotFound() {
@@ -20,7 +20,7 @@ export default function NotFound() {
           <h1 className="sp-title">This page took a wrong turn</h1>
           <p className="sp-intro">The link may be old or mistyped. Here are the places people usually look for.</p>
         </section>
-        <Related links={["telegram-advertising", "telegram-ads-cost", "services"].map(link).concat([{ href: "/contact", kicker: "Contact", title: "Send a brief", description: "Tell us what you are promoting and where it needs to reach." }])} title="Try these" />
+        <Related links={["telegram-advertising", "telegram-ads-cost", "services"].map(link).concat([{ href: "/contact/", kicker: "Contact", title: "Send a brief", description: "Tell us what you are promoting and where it needs to reach." }])} title="Try these" />
       </main>
     </Shell>
   );
