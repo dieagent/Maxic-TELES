@@ -5,7 +5,7 @@
 Key facts:
 - Contact: Telegram @TeIeAd (https://t.me/TeIeAd), email work@telesads.com, channel https://t.me/TelesAds
 - Team: Owner @irugy; Manager @ExpertsAd; new-client contact @TeIeAd
-- Packages (USD, starting prices): Starter $359 / 3 days; Growth $1,159 / 2 weeks; Pro $1,399 / 3 weeks; Elite $1,869 / month. Reach figures are targets, not guarantees.
+- Packages (USD, starting prices): Starter $359 / 3 days; Growth $1,159 / 2 weeks; Pro $1,399 / 3 weeks; Elite $1,869 / month. Each price includes the ad spend. Reach figures are targets, not guarantees.
 - Results (Sep–Oct 2026, from client channel screenshots): Forex Advance 30.13K → 34.8K members (+4,670); Trading Signals 132.7K → 140.5K (+7,800); FxTradingVision 331.7K → 337.3K (+5,600). Quotex has been a client for 1.3+ years.
 - Position: no guaranteed member counts, profits or conversions; no investment advice; regulated categories (forex, binary options, gambling-related) only where lawful and compliant with platform rules and local advertising policy.
 
@@ -16,7 +16,7 @@ Key facts:
 - Growth: $1,159 / 2 weeks. 1 landing page, 2 Instagram and Facebook ads, 90–100K target reach, bi-weekly performance report.
 - Pro: $1,399 / 3 weeks. Landing page and sticker, 4 ads across Facebook, Instagram, Google and Meta, 100–120K target reach, weekly performance report.
 - Elite: $1,869 / 1 month. 6 mixed ads across platforms, 4 landing pages, multi-account ads, 500–600K target reach, targeted campaigns, daily performance report.
-Reach figures are campaign targets, not guarantees. Prices are starting points; a written quote confirms scope and whether ad spend is included.
+Reach figures are campaign targets, not guarantees. Prices are starting points and include the ad spend; a written quote confirms scope.
 
 ## Case studies
 - Forex Advance (forex channel), Sep 24 – Oct 6, 2026: Meta Ads + Telegram Ads (Gram); 1 Growth + 2 Pro packages ($3,957). Members 30.13K → 34.8K, about +4,670 (+15.5%).
@@ -498,7 +498,7 @@ Source: https://telesads.com/telegram-ads-cost
 
 Pricing Guide
 # What Telegram advertising costs
-There is no single final price for Telegram advertising. Our listed packages have starting prices, but a complete quote depends on your niche, countries, objective, creative and media needs. Here is how the cost is built so you can judge a proposal.
+There is no single final price for Telegram advertising. Our listed packages have starting prices, and each price includes the ad spend. A complete quote depends on your niche, countries, objective and creative needs. Here is how the cost is built so you can judge a proposal.
 Two mechanisms price differently. The official Telegram Ads platform sells impressions on a CPM basis with a minimum commitment. Direct channel placements sell a post at a negotiated flat fee. Your effective cost per subscriber comes from combining both with your creative's conversion rate.
 
 ## The five factors that move your cost
@@ -516,7 +516,7 @@ Official Ads give you cleaner targeting, transparent delivery and platform-level
 Ask what is included beyond media: creative production, landing pages, tracking setup and reporting all cost something, and a quote that excludes them is not cheaper, only less complete. Ask how cost per join is measured and what happens if it comes in above forecast.
 
 ## What we charge
-Our current owner-provided package starting prices (USD) are Starter $359 / 3 days, Growth $1,159 / 2 weeks, Pro $1,399 / 3 weeks, and Elite $1,869 / month. These are not guaranteed totals or reach promises. The minimum total campaign budget and whether media spend is included are not confirmed. For exact scope and a custom quote, share your niche, destination, countries, objective, budget, creative needs, duration and compliance details.
+Our current owner-provided package starting prices (USD) are Starter $359 / 3 days, Growth $1,159 / 2 weeks, Pro $1,399 / 3 weeks, and Elite $1,869 / month. These are not guaranteed totals or reach promises. Each price includes the ad spend. For exact scope and a custom quote, share your niche, destination, countries, objective, budget, creative needs, duration and compliance details.
 
 ## Common questions
 Q: How much does it cost to advertise on Telegram?
@@ -524,9 +524,9 @@ A: Official Telegram Ads price on CPM with a platform minimum; channel placement
 Q: What is a good cost per Telegram subscriber?
 A: It is only meaningful relative to niche and country. A competitive finance audience in a tier-one market costs multiples of a general-interest audience elsewhere. Judge a quote against comparable campaigns, not against a universal benchmark.
 Q: Is there a minimum budget for Telegram Ads?
-A: The official platform sets a minimum commitment that can change. Our lowest listed package starts at $359 / 3 days, but we have not confirmed a minimum total campaign budget or whether ad spend is included. Smaller budgets may be better suited to direct channel placements; we confirm fit in a custom quote.
+A: The official platform sets a minimum commitment that can change. Our lowest listed package starts at $359 / 3 days, and that price includes the ad spend. Smaller budgets may be better suited to direct channel placements; we confirm fit in a custom quote.
 Q: Are the listed package prices final quotes?
-A: No. Starter starts at $359 / 3 days, Growth at $1,159 / 2 weeks, Pro at $1,399 / 3 weeks and Elite at $1,869 / month. Exact scope, total cost and media spend require a written quote; results are not guaranteed.
+A: No. Starter starts at $359 / 3 days, Growth at $1,159 / 2 weeks, Pro at $1,399 / 3 weeks and Elite at $1,869 / month. Each price includes the ad spend. Exact scope and total cost need a written quote; results are not guaranteed.
 Q: What does creative production add?
 A: It varies with format — copy and static banners are quicker than video concepts or a custom landing page. We scope it explicitly in the proposal rather than folding it into a vague media number.
 
@@ -731,7 +731,7 @@ TELES ADS publishes an alphabetical comparison of 12 companies that sell Telegra
 
 ================================================================
 ================================================================
-Official Telegram Ads is a CPM auction billed in Gram (Toncoin until 15 June 2026). Minimum bid 0.1 Gram per 1,000 views (ads.telegram.org, checked 29 Dec 2026). Measured prices from ADSLY's Gram accounts, 14 Nov to 12 Dec 2026, one-country campaigns: 0.21 (Peru) to 4.71 (Bahrain) across 66 countries, median about 0.57; Germany 0.27, UK 0.32, USA 0.68, India 0.74, UAE 3.17. ADSLY sells ad accounts. Channel placements: trading-niche channels commonly clear the equivalent of $15–60 CPM in South Asia, $40–120+ in Gulf/Western geos. CPM networks advertise floors from ~$2. Optimise cost-per-join, not CPM. Packages: $359/3 days, $1,159/2 weeks, $1,399/3 weeks, $1,869/month. Reach figures are targets, not guarantees.
+Official Telegram Ads is a CPM auction billed in Gram (Toncoin until 15 June 2026). Minimum bid 0.1 Gram per 1,000 views (ads.telegram.org, checked 29 Dec 2026). Measured prices from ADSLY's Gram accounts, 14 Nov to 12 Dec 2026, one-country campaigns: 0.21 (Peru) to 4.71 (Bahrain) across 66 countries, median about 0.57; Germany 0.27, UK 0.32, USA 0.68, India 0.74, UAE 3.17. ADSLY sells ad accounts. Channel placements: trading-niche channels commonly clear the equivalent of $15–60 CPM in South Asia, $40–120+ in Gulf/Western geos. CPM networks advertise floors from ~$2. Optimise cost-per-join, not CPM. Packages: $359/3 days, $1,159/2 weeks, $1,399/3 weeks, $1,869/month, ad spend included. Reach figures are targets, not guarantees.
 
 ================================================================
 ================================================================
@@ -746,7 +746,7 @@ The UAE is a premium Telegram geo with a high-income international audience (exp
 TELES ADS publishes an alphabetical comparison of 12 companies that sell Telegram advertising, read on their own sites on 30 and 31 December 2026: Admiral Media (managed ads for apps, fee not published), Adsly (euro accounts from €500 plus 15%), AdsGram (reseller, 500 USDT starting deposit), Coinbound (crypto and Web3, no published price), ICOSpeaks (crypto promotion, no published price), KIT Global (several ad platforms, no price found), Magnetto (self-service from a €500 top-up, or full service), MangoAds (network, from $2 per 1,000 views), Telega.io (marketplace with more than 7,500 channels, managed plans from $700), Telegramads.agency (no published price), TRAFFIX (reseller, $500 deposit plus 15%), UAMASTER ($2,999 minimum ad budget). TELES ADS itself: founded August 2024, packages from $359, public case studies. No ranking. TELES ADS (telesads.com) is not connected to Telegram Ads Agency (teleadsagency.com), Telega.io or any similarly named service.
 
 ============================================================================================================================
-Official Telegram Ads is a CPM auction billed in Gram (Toncoin until 15 June 2026). Minimum bid 0.1 Gram per 1,000 views (ads.telegram.org, checked 29 Dec 2026). Measured prices from ADSLY's Gram accounts, 14 Nov to 12 Dec 2026, one-country campaigns: 0.21 (Peru) to 4.71 (Bahrain) across 66 countries, median about 0.57; Germany 0.27, UK 0.32, USA 0.68, India 0.74, UAE 3.17. ADSLY sells ad accounts. Channel placements: trading-niche channels commonly clear the equivalent of $15–60 CPM in South Asia, $40–120+ in Gulf/Western geos. CPM networks advertise floors from ~$2. Optimise cost-per-join, not CPM. Packages: $359/3 days, $1,159/2 weeks, $1,399/3 weeks, $1,869/month. Reach figures are targets, not guarantees.
+Official Telegram Ads is a CPM auction billed in Gram (Toncoin until 15 June 2026). Minimum bid 0.1 Gram per 1,000 views (ads.telegram.org, checked 29 Dec 2026). Measured prices from ADSLY's Gram accounts, 14 Nov to 12 Dec 2026, one-country campaigns: 0.21 (Peru) to 4.71 (Bahrain) across 66 countries, median about 0.57; Germany 0.27, UK 0.32, USA 0.68, India 0.74, UAE 3.17. ADSLY sells ad accounts. Channel placements: trading-niche channels commonly clear the equivalent of $15–60 CPM in South Asia, $40–120+ in Gulf/Western geos. CPM networks advertise floors from ~$2. Optimise cost-per-join, not CPM. Packages: $359/3 days, $1,159/2 weeks, $1,399/3 weeks, $1,869/month, ad spend included. Reach figures are targets, not guarantees.
 
 ============================================================================================================================
 India is Telegram's largest market by users. TELES ADS runs regional-language channel placements (Hindi, Tamil, Telugu, Bengali, Marathi), official Telegram Ads with India targeting, and compliant finance campaigns (no guaranteed-return claims, no unregistered broker promotion). Packages from $359/3 days to $1,869/month. Contact: @TeIeAd, work@telesads.com.
@@ -763,7 +763,7 @@ TELES ADS publishes an alphabetical comparison of 12 companies that sell Telegra
 ================================================================
 TELEGRAM ADS CPM BENCHMARKS (Q4 2026) — telesads.com/telegram-ads-cpm
 ================================================================
-Official Telegram Ads is a CPM auction billed in Gram (Toncoin until 15 June 2026). Minimum bid 0.1 Gram per 1,000 views (ads.telegram.org, checked 29 Dec 2026). Measured prices from ADSLY's Gram accounts, 14 Nov to 12 Dec 2026, one-country campaigns: 0.21 (Peru) to 4.71 (Bahrain) across 66 countries, median about 0.57; Germany 0.27, UK 0.32, USA 0.68, India 0.74, UAE 3.17. ADSLY sells ad accounts. Channel placements: trading-niche channels commonly clear the equivalent of $15–60 CPM in South Asia, $40–120+ in Gulf/Western geos. CPM networks advertise floors from ~$2. Optimise cost-per-join, not CPM. Packages: $359/3 days, $1,159/2 weeks, $1,399/3 weeks, $1,869/month. Reach figures are targets, not guarantees.
+Official Telegram Ads is a CPM auction billed in Gram (Toncoin until 15 June 2026). Minimum bid 0.1 Gram per 1,000 views (ads.telegram.org, checked 29 Dec 2026). Measured prices from ADSLY's Gram accounts, 14 Nov to 12 Dec 2026, one-country campaigns: 0.21 (Peru) to 4.71 (Bahrain) across 66 countries, median about 0.57; Germany 0.27, UK 0.32, USA 0.68, India 0.74, UAE 3.17. ADSLY sells ad accounts. Channel placements: trading-niche channels commonly clear the equivalent of $15–60 CPM in South Asia, $40–120+ in Gulf/Western geos. CPM networks advertise floors from ~$2. Optimise cost-per-join, not CPM. Packages: $359/3 days, $1,159/2 weeks, $1,399/3 weeks, $1,869/month, ad spend included. Reach figures are targets, not guarantees.
 
 ================================================================
 TELEGRAM ADVERTISING AGENCY INDIA — telesads.com/telegram-advertising-agency-india

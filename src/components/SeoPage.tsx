@@ -147,7 +147,7 @@ export default function SeoPage({ page, stage, ui = EN }: { page: ContentPage; s
         <section className="sp-plans">
           <div className="sec-head"><p className="kicker">Packages</p><h2 className="sec-title dual" data-split="">Starting <br />prices</h2></div>
           <PlansInner variant="summary" />
-          <p className="plans-note">Reach figures are campaign targets, not guarantees. Prices are starting points; a written quote confirms scope and whether ad spend is included.</p>
+          <p className="plans-note">Reach figures are campaign targets, not guarantees. Prices are starting points and include the ad spend; a written quote confirms scope.</p>
         </section>
       )}
       <Cases slugs={page.cases ?? []} />

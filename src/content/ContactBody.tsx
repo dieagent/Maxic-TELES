@@ -8,7 +8,7 @@ export default function ContactBody() {
       <nav className="sp-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span aria-current="page">Contact</span></nav>
       <span className="pill pill--ink sp-kicker">Contact</span>
       <h1 className="sp-title">Tell us what you’re growing</h1>
-      <p className="sp-intro">Packages start at $359 for 3 days. Exact scope and total budget, including whether ad spend is included, need a written quote. Share your brief and we’ll come back with a plan.</p>
+      <p className="sp-intro">Packages start at $359 for 3 days, ad spend included. Exact scope and total budget need a written quote. Share your brief and we’ll come back with a plan.</p>
       <div className="sp-stats"><div className="sp-stat" style={{"--r": "-5deg"}}><b>Telegram</b><span>Fastest reply</span></div><div className="sp-stat" style={{"--r": "4deg"}}><b>8</b><span>Questions, 2 minutes</span></div><div className="sp-stat" style={{"--r": "-3deg"}}><b>0</b><span>Data stored on this site</span></div></div>
     </section>
     <section className="brief">
@@ -45,7 +45,7 @@ export default function ContactBody() {
         <h2 className="sp-h2" id="after-you-send"><span className="sp-n">01</span>{" "}What happens after you send it</h2>
         <ol className="sp-list">
           <li>We read the brief and reply with questions or a plan — usually the same day on Telegram.</li>
-          <li>You get a written quote with exact scope and total budget, including whether ad spend is included, before anything is committed.</li>
+          <li>You get a written quote with exact scope and total budget, ad spend included, before anything is committed.</li>
           <li>Once approved, the campaign runs with reports on the package rhythm — and every run ends with before/after numbers you can check.</li>
         </ol>
         <p className="sp-p">No follow-up spam, no stored data, no pressure. If we're not the right fit for your niche, we'll say so and point you somewhere honest.</p>

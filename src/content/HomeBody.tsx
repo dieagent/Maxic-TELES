@@ -184,7 +184,7 @@ export default function HomeBody() {
         <h2 className="sec-title dual" data-split>Pick your <br />push</h2>
       </div>
       <Plans variant="features" />
-      <p className="plans-note">Reach figures are campaign targets, not guarantees. Member growth depends on your niche, offer, creative and budget.</p>
+      <p className="plans-note">Every price includes the ad spend. Reach figures are campaign targets, not guarantees. Member growth depends on your niche, offer, creative and budget.</p>
       <p className="plans-note" style={{ marginTop: "1.2rem" }}>
         Planning deeper:{" "}
         <a href="/telegram-ads-cpm/">Telegram Ads CPM in 2026</a> ·{" "}

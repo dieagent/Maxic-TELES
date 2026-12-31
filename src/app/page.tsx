@@ -20,10 +20,10 @@ const serviceNodes: Json[] = [
 ].map((s) => ({ "@type": "Service", serviceType: s.name, provider: { "@id": ORG_ID }, areaServed: organization.areaServed, ...s }));
 
 const offerNodes: Json[] = [
-  { name: "Starter package", price: "359", description: "3-day campaign: 3 Telegram campaigns with 40-80K target reach each, 2 Instagram ads, 1 banner ad" },
-  { name: "Growth package", price: "1159", description: "2-week engagement" },
-  { name: "Pro package", price: "1399", description: "3-week engagement" },
-  { name: "Elite package", price: "1869", description: "monthly retainer" },
+  { name: "Starter package", price: "359", description: "3-day campaign: 3 Telegram campaigns with 40-80K target reach each, 2 Instagram ads, 1 banner ad, ad spend included" },
+  { name: "Growth package", price: "1159", description: "2-week engagement, ad spend included" },
+  { name: "Pro package", price: "1399", description: "3-week engagement, ad spend included" },
+  { name: "Elite package", price: "1869", description: "monthly retainer, ad spend included" },
 ].map((o) => ({ "@type": "Offer", priceCurrency: "USD", availability: "https://schema.org/InStock", offeredBy: { "@id": ORG_ID }, ...o }));
 
 export default function Home() {
