@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "node scripts/small-images.mjs && next build",
+    "build": "node scripts/small-images.mjs && next build && node scripts/csp.mjs",
     "start": "next start",
     "dates": "node scripts/sitemap-dates.mjs",
     "indexnow": "node scripts/indexnow.mjs",
