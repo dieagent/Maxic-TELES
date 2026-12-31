@@ -76,7 +76,7 @@ export function initSite(page) {
     "C740 1960 560 1900 470 2000 C380 2100 460 2200 380 2260 C300 2320 120 2320 -40 2400";
   $$(".services-path path").forEach(function (p) { p.setAttribute("d", SERVICE_PATH); });
   placeServices();
-  window.addEventListener("resize", debounce(function () { placeServices(); if (hasGSAP) ScrollTrigger.refresh(); }, 200), SIG);
+  onWidthChange(function () { placeServices(); if (hasGSAP) ScrollTrigger.refresh(); }, 200);
 
   if (!animated) {
     finishLoading();
@@ -95,8 +95,12 @@ export function initSite(page) {
   ScrollTrigger.config({ ignoreMobileResize: true });
   window.addEventListener("load", function () { ScrollTrigger.refresh(); }, { once: true, signal: pageCtl.signal });
   // Lazy images load after ScrollTrigger measured positions; their pop-in
-  // shifts layout (the "stuck/jump while scrolling" feel). Refresh on loads.
-  var imgRefresh = debounce(function () { ScrollTrigger.refresh(); }, 250);
+  // shifts layout (the "stuck/jump while scrolling" feel). Refresh on loads,
+  // but only when the page height really changed: measuring everything again
+  // in the middle of a scroll is itself a visible hitch.
+  var measuredH = 0;
+  ScrollTrigger.addEventListener("refresh", function () { measuredH = document.documentElement.scrollHeight; });
+  var imgRefresh = debounce(function () { if (Math.abs(document.documentElement.scrollHeight - measuredH) > 1) ScrollTrigger.refresh(); }, 250);
   // Case-study screenshots sit in boxes of a fixed shape: no shift, no refresh.
   document.addEventListener("load", function (e) { if (e.target && e.target.tagName === "IMG" && !e.target.closest(".tcs-shot")) imgRefresh(); }, true);
 
@@ -633,7 +637,7 @@ export function initSite(page) {
       });
     });
     if (items[0]) { open(items[0], true); active = items[0]; }
-    window.addEventListener("resize", debounce(function () { if (active && anim) gsap.set($(".faq-q-btn", active), { width: openW() }); }, 150), SIG);
+    onWidthChange(function () { if (active && anim) gsap.set($(".faq-q-btn", active), { width: openW() }); }, 150);
 
     if (anim) {
       ScrollTrigger.batch(".faq-item", { start: "top 92%", once: true, onEnter: function (els) { gsap.from(els, { y: 40, opacity: 0, duration: 0.8, ease: "power3.out", stagger: 0.06 }); } });
@@ -867,7 +871,7 @@ export function initSite(page) {
         if (baseDir > 0 && x === 0) x = -setW;
       }
       build();
-      window.addEventListener("resize", debounce(build, 200), SIG);
+      onWidthChange(build, 200);
       window.addEventListener("load", build, SIG);
 
       if (canHover && slider.hasAttribute("data-hover-slow")) {
@@ -1319,6 +1323,12 @@ export function initSite(page) {
     var m = document.createElement("span"); m.className = "pill-mask";
     var s = document.createElement("span"); s.textContent = p.textContent;
     p.textContent = ""; m.appendChild(s); p.appendChild(m);
+  }
+  /* Phones fire "resize" each time the address bar slides in or out. Only the
+     height changes then, and nothing here depends on it. */
+  function onWidthChange(fn, ms) {
+    var w = window.innerWidth;
+    window.addEventListener("resize", debounce(function () { if (window.innerWidth === w) return; w = window.innerWidth; fn(); }, ms), SIG);
   }
   function debounce(fn, ms) { var t; return function () { clearTimeout(t); t = setTimeout(fn, ms); }; }
 }
