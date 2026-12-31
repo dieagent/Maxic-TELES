@@ -1,6 +1,7 @@
 import React from "react";
 import site from "@/data/site.json";
 import { EN, type Ui } from "@/lib/intl";
+import { small } from "@/lib/small";
 
 /** Structured data for search engines and AI assistants. */
 export function JsonLd({ data }: { data: object }) {
@@ -37,7 +38,7 @@ export function ProjectCardInner({ slug, record }: { slug: string; record?: stri
   return (
     <a className="project" href={href} style={{ ["--c" as string]: c.color }} {...lightbox}>
       <div className="project-media" data-hover={`/assets/cases/hover-${c.slug}.jpg`}>
-        <img src={`/assets/cases/card-${c.slug}.jpg`} alt={`${c.name} channel before and after a TELES ADS campaign`} width={900} height={1125} loading="lazy" />
+        <img {...small(`/assets/cases/card-${c.slug}.jpg`, "(max-width: 767px) 95vw, (max-width: 991px) 48vw, 32vw", 900)} src={`/assets/cases/card-${c.slug}.jpg`} alt={`${c.name} channel before and after a TELES ADS campaign`} width={900} height={1125} loading="lazy" />
       </div>
       <div className="project-meta">
         <span className="project-ico" style={{ background: c.color }}>{c.initials}</span>

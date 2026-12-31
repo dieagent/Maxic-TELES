@@ -6,6 +6,7 @@ import { buildMetadata, faqPage, graph, type Json } from "@/lib/seo";
 import CaseStudiesClient from "./CaseStudiesClient";
 import ld from "@/content/case-studies-ld.json";
 import pageFaqs from "@/data/pageFaqs.json";
+import { small } from "@/lib/small";
 import "./tcs.css";
 
 const title = "Case Studies | Telegram Channels Grown by TELES ADS";
@@ -14,7 +15,12 @@ export const metadata = buildMetadata({ path: "/case-studies", title, descriptio
 
 // Server-rendered once: the agent build markup goes into the HTML a single
 // time (no client-component prop, so no duplicated RSC flight payload).
-const markup = fs.readFileSync(path.join(process.cwd(), "src/content/case-studies-markup.html"), "utf8");
+const markup = fs.readFileSync(path.join(process.cwd(), "src/content/case-studies-markup.html"), "utf8")
+  // Cards show the screenshots small, so phones get a small copy; the enlarged view (data-full) opens the original.
+  .replace(/<img src="(\/assets\/clients\/[^"]+\.jpg)"([^>]*?width="(\d+)")/g, (all, src, rest, w) => {
+    const s = small(src, "(max-width: 560px) 36vw, (max-width: 900px) 42vw, 260px", Number(w));
+    return s.srcSet ? `<img srcset="${s.srcSet}" sizes="${s.sizes}" src="${src}"${rest}` : all;
+  });
 
 export default function CaseStudiesPage() {
   return (

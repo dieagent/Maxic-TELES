@@ -3,6 +3,7 @@ import { lastChanged, formatDate } from "@/lib/seo";
 import dims from "@/data/imageDims.json";
 const D = (f: string) => (dims as unknown as Record<string, [number, number]>)[f] ?? [900, 1200];
 import site from "@/data/site.json";
+import { small } from "@/lib/small";
 import { clientBySlug, ProjectCardInner } from "./ui";
 
 type Case = (typeof site.cases)[number];
@@ -14,7 +15,7 @@ export default function CaseStudy({ data }: { data: Case }) {
   return (
     <main id="main" className="page-case" style={{ ["--c" as string]: c.color, ["--bg" as string]: c.bg }}>
       <section className="cs-hero" id="top">
-        <img className="cs-hero-img" src={`/assets/cases/hero-${c.slug}.jpg`} alt={`${c.name} channel before and after`} width={1800} height={1000} />
+        <img className="cs-hero-img" {...small(`/assets/cases/hero-${c.slug}.jpg`, "100vw", 1800)} src={`/assets/cases/hero-${c.slug}.jpg`} alt={`${c.name} channel before and after`} width={1800} height={1000} />
         <a className="cs-back nav-pill" href="/work/">← Back to our work</a>
         <h1 className="cs-title">{c.name}</h1>
         {(c as { slug?: string }).slug === "quotex" && <p className="cs-disclaimer">Results shown are for our clients' Telegram channels. Teles Ads does not offer trading or investment services.</p>}

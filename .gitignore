@@ -6,3 +6,4 @@ out
 next-env.d.ts.bak
 .DS_Store
 .env*.local
+public/assets/small
