@@ -385,8 +385,8 @@ html:not(.js) .faq-a { height: auto; }
   .deck-n { width: 3.5rem; height: 3.5rem; font-size: 1.25rem; }
   .deck-card h3 { font-size: 2.25rem; }
   .deck-card p { font-size: 1.0625rem; }
-  .deck-ticks { right: 50%; top: auto; bottom: 1.25rem; transform: translateX(50%); flex-direction: row; }
-  .deck-ticks button { width: 1.5rem; height: 1rem; justify-content: center; }
+  .deck-ticks { right: 50%; top: auto; bottom: 0.25rem; transform: translateX(50%); flex-direction: row; }
+  .deck-ticks button { width: 1.5rem; height: 3rem; justify-content: center; }
   .deck-ticks button::after { width: 2px; height: 0.6rem; }
   .deck-ticks button[aria-selected="true"]::after { width: 2px; height: 1rem; }
   .faq { padding: 5rem var(--gutter); gap: 1rem; }
@@ -726,7 +726,8 @@ html:not(.js) .faq-a { height: auto; }
 .sp-swirl { position: absolute; right: -5rem; top: 3rem; width: 24rem; height: 42rem; overflow: visible; pointer-events: none; }
 .sp-swirl path { fill: none; stroke: var(--orange); stroke-width: 28; stroke-linecap: round; }
 .sp-crumbs { position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 0.5rem; font-size: 0.875rem; font-weight: 500; }
-.sp-crumbs a { text-decoration: underline; text-underline-offset: 3px; }
+.sp-crumbs a { position: relative; text-decoration: underline; text-underline-offset: 3px; }
+.sp-crumbs a::after { content: ""; position: absolute; inset: -0.7rem -0.3rem; }
 .sp-crumbs span[aria-current] { color: var(--orange); }
 .sp-kicker { position: relative; z-index: 2; transform: rotate(-4deg); }
 .sp-meta { position: relative; z-index: 2; font-weight: 600; color: var(--orange); }
@@ -744,6 +745,8 @@ html:not(.js) .faq-a { height: auto; }
 .sp-stat b { font-family: var(--f-display); font-weight: 800; font-stretch: 75%; text-transform: uppercase; font-size: 2.6rem; line-height: 0.9; color: var(--orange); }
 .sp-stat span { font-size: 0.8125rem; font-weight: 600; text-transform: uppercase; margin-top: 0.35rem; }
 
+/* a wide table scrolls inside its own box instead of stretching the text next to it off the screen */
+.sp-body > * { min-width: 0; }
 .sp-body { display: grid; grid-template-columns: 1fr 2.2fr; gap: 3rem; padding: 6rem var(--gutter) 4rem; background: var(--cream); }
 .sp-toc { position: sticky; top: 6rem; align-self: start; }
 .sp-toc ol { list-style: none; margin: 1rem 0 0; padding: 0; display: flex; flex-direction: column; gap: 0.5rem; counter-reset: toc; }

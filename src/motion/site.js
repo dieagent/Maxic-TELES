@@ -52,6 +52,8 @@ export function initSite(page) {
   page = page || "home";
 
   function $(s, c) { return (c || document).querySelector(s); }
+  // by id, not by selector: a heading that starts with a number makes "#1-..." an invalid selector
+  function byHash(h) { return document.getElementById(decodeURIComponent(h.slice(1))); }
   function $$(s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); }
   function isMobile() { return window.innerWidth < 768; }
   function finishLoading() {
@@ -97,6 +99,8 @@ export function initSite(page) {
   // Phones: hiding/showing the URL bar fires resize events that would
   // refresh mid-anim and make scroll scenes jump or skip.
   ScrollTrigger.config({ ignoreMobileResize: true });
+  // not every page has every element; a missing one is not an error
+  gsap.config({ nullTargetWarn: false });
   window.addEventListener("load", function () { ScrollTrigger.refresh(); }, { once: true, signal: pageCtl.signal });
   // Lazy images load after ScrollTrigger measured positions; their pop-in
   // shifts layout (the "stuck/jump while scrolling" feel). Refresh on loads,
@@ -849,7 +853,7 @@ export function initSite(page) {
       a.addEventListener("click", function (e) {
         var id = a.getAttribute("href");
         if (id.length < 2 || !lenis) return;
-        var target = $(id);
+        var target = byHash(id);
         if (!target) return;
         e.preventDefault();
         lenis.scrollTo(target, { offset: id === "#top" ? 0 : -20, duration: 1.6 });
@@ -1291,7 +1295,7 @@ export function initSite(page) {
       start: "top 92%", once: true,
       onEnter: function (els) { gsap.from(els, { y: 70, scale: 0.94, opacity: 0, duration: 0.65, ease: "power3.out", stagger: 0.05 }); }
     });
-    gsap.from(".sp-cta-btns .talk", { scale: 0, duration: 0.6, ease: "back.out(2.5)", stagger: 0.1, scrollTrigger: { trigger: ".sp-cta", start: "top 75%", once: true } });
+    if ($(".sp-cta")) gsap.from(".sp-cta-btns .talk", { scale: 0, duration: 0.6, ease: "back.out(2.5)", stagger: 0.1, scrollTrigger: { trigger: ".sp-cta", start: "top 75%", once: true } });
     if ($(".brief-form")) {
       gsap.from(".brief-form", { y: 100, rotation: 3, opacity: 0, duration: 1, ease: "back.out(1.4)", scrollTrigger: { trigger: ".brief", start: "top 80%", once: true } });
       gsap.from(".brief-side > *", { y: 30, opacity: 0, duration: 0.7, stagger: 0.08, scrollTrigger: { trigger: ".brief", start: "top 80%", once: true } });
@@ -1300,7 +1304,7 @@ export function initSite(page) {
     // table of contents: highlight the section in view
     var toc = $$(".sp-toc a");
     toc.forEach(function (a) {
-      var target = $(a.getAttribute("href"));
+      var target = byHash(a.getAttribute("href"));
       if (!target) return;
       ScrollTrigger.create({ trigger: target, start: "top 45%", end: "bottom 45%", endTrigger: target.nextElementSibling ? target.nextElementSibling : target,
         onToggle: function (st) { if (st.isActive) { toc.forEach(function (x) { x.classList.remove("is-active"); }); a.classList.add("is-active"); } } });
