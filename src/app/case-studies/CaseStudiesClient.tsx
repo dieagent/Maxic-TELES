@@ -99,7 +99,12 @@ export default function CaseStudiesClient() {
           if (el.classList.contains("tcs-case")) cards.push(el);
           else if (el.classList.contains("tcs-bar")) g.fromTo(el.querySelectorAll("s"), { scaleX: 0 }, { scaleX: 1, duration: 1.2, ease: "power3.out" });
           else if (el === method) g.from(el.querySelectorAll("li"), { x: -40, opacity: 0, duration: 0.7, stagger: 0.08 });
-          else if (el === cta) g.from(el.querySelectorAll("h2, .tcs-btn"), { y: 60, opacity: 0, duration: 0.9, ease: "back.out(1.6)", stagger: 0.1 });
+          else if (el === cta) {
+            // the button's own hover transition would chase every step of this animation
+            const parts = el.querySelectorAll<HTMLElement>("h2, .tcs-btn");
+            g.set(parts, { transition: "none" });
+            g.from(parts, { y: 60, opacity: 0, duration: 0.9, ease: "back.out(1.6)", stagger: 0.1, onComplete: () => { g.set(parts, { clearProps: "transition,transform,opacity" }); } });
+          }
           else numbers.push([el, parseFloat(getComputedStyle(el).width) || el.offsetWidth]);
         });
         numbers.forEach(([el, width]) => countUp(el, width));
