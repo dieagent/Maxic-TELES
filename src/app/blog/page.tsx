@@ -18,7 +18,7 @@ export default function Blog() {
   const blog = { "@type": "Blog", "@id": `${DOMAIN}/blog#blog`, name: "TELES ADS Insights", url: `${DOMAIN}/blog`, publisher: { "@id": ORG_ID },
     blogPost: posts.map((p) => ({ "@type": "BlogPosting", headline: p.h1, url: `${DOMAIN}/blog/${p.slug}/`, datePublished: p.date ?? "2026-09-20", author: { "@id": ORG_ID }, publisher: { "@id": ORG_ID }, image: `${DOMAIN}/assets/og-image.jpg` })) };
   return (
-    <Shell page="seo">
+    <Shell page="seo" path="/blog/">
       <JsonLd data={graph(webpage("/blog", title, description, "CollectionPage"), blog, breadcrumb([["Home", "/"], ["Insights", "/blog"]]))} />
       <main id="main" className="page-seo">
         <section className="sp-hero" id="top">

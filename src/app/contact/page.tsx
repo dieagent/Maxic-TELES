@@ -9,7 +9,7 @@ export const metadata = buildMetadata({ path: "/contact", title, description });
 
 export default function Contact() {
   return (
-    <Shell page="seo">
+    <Shell page="seo" path="/contact/">
       <JsonLd data={graph(webpage("/contact", title, description, "ContactPage"), breadcrumb([["Home", "/"], ["Contact", "/contact"]]))} />
       <ContactBody />
     </Shell>

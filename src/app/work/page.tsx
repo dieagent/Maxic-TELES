@@ -10,7 +10,7 @@ export const metadata = buildMetadata({ path: "/work", title, description });
 
 export default function Work() {
   return (
-    <Shell page="work" current="/work">
+    <Shell page="work" current="/work" path="/work/">
       <JsonLd data={graph(webpage("/work", title, description, "CollectionPage"), breadcrumb([["Home", "/"], ["Work", "/work"]]), faqPage(pageFaqs.work))} />
       <WorkBody />
       <Faq faqs={pageFaqs.work} />

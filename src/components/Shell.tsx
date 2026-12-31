@@ -5,10 +5,11 @@ import ContactOverlay from "./ContactOverlay";
 import Motion from "./Motion";
 
 /** Nav + page body + footer + contact overlay + motion layer. */
-export default function Shell({ page, current, children }: { page: "home" | "about" | "work" | "case" | "seo"; current?: string; children: React.ReactNode }) {
+/* path: the page address, for the lead bot button's page tag (see lib/bot.ts). */
+export default function Shell({ page, current, path, children }: { page: "home" | "about" | "work" | "case" | "seo"; current?: string; path?: string; children: React.ReactNode }) {
   return (
     <>
-      <Nav current={current} />
+      <Nav current={current} path={path} />
       {children}
       <Footer />
       <ContactOverlay />

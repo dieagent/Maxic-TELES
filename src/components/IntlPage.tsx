@@ -26,7 +26,7 @@ export default function IntlPage({ dir, slug }: { dir: string; slug: string }) {
   const path = `/${dir}/${p.slug}`;
   const f = FRAMES[dir];
   return (
-    <ShellIntl frame={f}>
+    <ShellIntl frame={f} path={path}>
       <JsonLd data={graph(
         { ...webpage(path, p.title, p.description), inLanguage: f.lang },
         breadcrumb([[f.ui.home, "/"], [p.short ?? p.kicker, path]]),

@@ -10,7 +10,7 @@ export const metadata = buildMetadata({ path: "/about", title, description });
 
 export default function About() {
   return (
-    <Shell page="about" current="/about">
+    <Shell page="about" current="/about" path="/about/">
       <JsonLd data={graph(webpage("/about", title, description, "AboutPage"), breadcrumb([["Home", "/"], ["About", "/about"]]), faqPage(pageFaqs.about),
         { "@type": "Person", "@id": "https://telesads.com/#shah-tosif", name: "Shah Tosif", jobTitle: "Founder", url: "https://telesads.com/about/", sameAs: ["https://t.me/irugy"], worksFor: { "@id": "https://telesads.com/#organization" },
           image: "https://telesads.com/team/teles-team-shah-tosif-founder-512.webp",

@@ -12,7 +12,7 @@ const link = (slug: string): RelatedLink => {
 
 export default function NotFound() {
   return (
-    <Shell page="seo">
+    <Shell page="seo" path="/404">
       <main id="main" className="page-seo">
         <section className="sp-hero sp-hero--404" id="top">
           <Swirl />

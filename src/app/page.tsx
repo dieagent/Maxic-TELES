@@ -33,7 +33,7 @@ export default function Home() {
     hasOfferCatalog: offers, description: organization.description,
   };
   return (
-    <Shell page="home">
+    <Shell page="home" path="/">
       <JsonLd data={graph(professional, webpage("/", title, description), faqPage(site.homeFaqs), ...serviceNodes, ...offerNodes)} />
       <HomeBody />
     </Shell>

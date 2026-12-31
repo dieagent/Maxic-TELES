@@ -18,7 +18,7 @@ const markup = fs.readFileSync(path.join(process.cwd(), "src/content/case-studie
 
 export default function CaseStudiesPage() {
   return (
-    <Shell page="work">
+    <Shell page="work" path="/case-studies/">
       <JsonLd data={graph(...((ld as { "@graph": Json[] })["@graph"]))} />
       <JsonLd data={faqPage(pageFaqs["case-studies"])} />
       <div dangerouslySetInnerHTML={{ __html: markup }} />

@@ -25,7 +25,7 @@ export default async function Post({ params }: Params) {
   const path = `/blog/${p.slug}`;
   const published = p.date ?? "2026-09-20";
   return (
-    <Shell page="seo">
+    <Shell page="seo" path={path}>
       {/* React 19 hoists these into <head> */}
       <meta name="author" content="TELES ADS Editorial" />
       <meta property="article:published_time" content={published} />

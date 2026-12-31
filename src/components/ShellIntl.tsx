@@ -1,6 +1,7 @@
 import React from "react";
 import Motion from "./Motion";
 import type { Frame } from "@/lib/frames";
+import { botHref } from "@/lib/bot";
 
 /* Header, footer and contact panel for pages that are not in English. The words are in lib/frames.ts. Same classes as Nav, Footer and ContactOverlay,
    so the design and the motion layer are the same. Links lead to English pages and say so. */
@@ -12,7 +13,7 @@ const L = ({ href, children }: { href: string; children: React.ReactNode }) => (
   <a className="f-link" href={href} {...(href.startsWith("http") ? { target: "_blank", rel: "noopener" } : {})}>{children}</a>
 );
 
-export default function ShellIntl({ frame: f, children }: { frame: Frame; children: React.ReactNode }) {
+export default function ShellIntl({ frame: f, path = "/", children }: { frame: Frame; path?: string; children: React.ReactNode }) {
   return (
     <div lang={f.lang} dir={f.dir} style={{ display: "contents" }}>
       {/* The site-wide layout says lang="en"; this page is not in English. */}
@@ -26,7 +27,7 @@ export default function ShellIntl({ frame: f, children }: { frame: Frame; childr
         <a href="/" className="nav-logo" aria-label={f.homeLabel}><svg className="logo-svg"><use href="#logo" /></svg></a>
         <div className="nav-right">
           <p className="nav-meta">{f.meta[0]}<br />{f.meta[1]}</p>
-          <a className="talk nav-bot" href="https://t.me/TelesAgencyAI" target="_blank" rel="noopener" aria-label={f.planLabel}>
+          <a className="talk nav-bot" href={botHref(path)} target="_blank" rel="noopener" aria-label={f.planLabel}>
             <span className="talk-fill"></span><span className="talk-text">{f.plan}</span><Dot />
           </a>
           <Btn className="magnetic">{f.contact}</Btn>

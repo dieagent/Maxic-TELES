@@ -45,7 +45,7 @@ export default async function Page({ params }: Params) {
     const name = clientBySlug(cs.slug).name;
     const caseFaqs = (cs as { faqs?: { q: string; a: string }[] }).faqs ?? [];
     return (
-      <Shell page="case">
+      <Shell page="case" path={path}>
         <JsonLd data={graph(webpage(path, cs.title, cs.description), article(path, `${name}: Telegram growth case study`, cs.description, `/assets/cases/hero-${cs.slug}.jpg`, "2026-10-15", "Article", { about: name }),
           breadcrumb([["Home", "/"], ["Work", "/work"], [name, path]]), ...(caseFaqs.length ? [faqPage(caseFaqs)] : []))} />
         <CaseStudy data={cs} />
@@ -69,7 +69,7 @@ export default async function Page({ params }: Params) {
     }] : []),
   ];
   return (
-    <Shell page="seo" current={slug === "services" ? "/services" : undefined}>
+    <Shell page="seo" current={slug === "services" ? "/services" : undefined} path={path}>
       <JsonLd data={graph(...nodes)} />
       <SeoPage page={p} stage={slug === "tony-ai" ? <TonyStage /> : undefined} />
     </Shell>
