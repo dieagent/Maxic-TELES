@@ -5,7 +5,7 @@
 Key facts:
 - Contact: Telegram @TeIeAd (https://t.me/TeIeAd), email work@telesads.com, channel https://t.me/TelesAds
 - Team: Owner @irugy; Manager @ExpertsAd; new-client contact @TeIeAd
-- Packages (USD, starting prices): Premium $359 / 3 days; Affordable $1,159 / 2 weeks; Expensive $1,399 / 3 weeks; Luxury $1,869 / month. Each price includes the ad spend. No guaranteed member counts, enquiries or profits.
+- Packages (USD, ad spend and everything listed included): Premium $359 / 3 days; Affordable $1,159 / 2 weeks; Expensive $1,399 / 3 weeks; Luxury $1,869 / month. Each price includes the ad spend. No guaranteed member counts, enquiries or profits.
 - Results (Sep–Oct 2026, from client channel screenshots): Forex Advance 30.13K → 34.8K members (+4,670); Trading Signals 132.7K → 140.5K (+7,800); FxTradingVision 331.7K → 337.3K (+5,600). Quotex has been a client for 1.3+ years.
 - Position: no guaranteed member counts, profits or conversions; no investment advice; regulated categories (forex, binary options, gambling-related) only where lawful and compliant with platform rules and local advertising policy.
 
@@ -16,7 +16,7 @@ Key facts:
 - Affordable: $1,159 / 2 weeks. 1 landing page, 2 Instagram and Facebook ads, bi-weekly performance report.
 - Expensive: $1,399 / 3 weeks. Landing page and sticker, 4 ads across Facebook, Instagram, Google and Meta, weekly performance report.
 - Luxury: $1,869 / 1 month. 6 mixed ads across platforms, 4 landing pages, multi-account ads, targeted campaigns, daily performance report.
-Prices are starting points and include the ad spend; a written quote confirms scope.
+Each price includes the ad spend and everything listed in the package; a written quote confirms scope.
 
 ## Case studies
 - Forex Advance (forex channel), Sep 24 – Oct 6, 2026: Meta Ads + Telegram Ads (Gram); 1 Affordable + 2 Expensive packages ($3,957). Members 30.13K → 34.8K, about +4,670 (+15.5%).
@@ -381,7 +381,7 @@ Check these four things before you pay for another campaign:
 More on this in why channels lose members after a campaign (https://telesads.com/blog/why-your-telegram-channel-loses-members-after-a-campaign/).
 
 ## What it costs
-Packages run from $359 for 3 days to $1,869 for a month, and each price includes the ad spend. Your countries, language and creative needs can change the final quote. See all four packages (https://telesads.com/telegram-ads-cost/).
+Packages run from $359 for 3 days to $1,869 for a month, and each price includes the ad spend. Everything listed in a package is included in its price, with nothing added on top. See all four packages (https://telesads.com/telegram-ads-cost/).
 One real example: Forex Advance used one Affordable and two Expensive packages, $3,957 in package value, and the channel grew by about 4,670 members in 13 days. That is about $0.85 for each added member. It is one campaign and not a forecast. The count also includes people who joined or left without seeing an ad, and it does not show how many became customers.
 
 ## What to send for your channel audit
@@ -541,7 +541,7 @@ Source: https://telesads.com/telegram-ads-cost
 
 Pricing Guide
 # What Telegram advertising costs
-There is no single final price for Telegram advertising. Our listed packages have starting prices, and each price includes the ad spend. A complete quote depends on your niche, countries, objective and creative needs. Here is how the cost is built so you can judge a proposal.
+There is no single final price for Telegram advertising. Our four packages each have one price that includes the ad spend and everything listed in the package, with nothing added on top. Which package fits depends on your niche, countries, objective and creative needs. Here is how the cost is built so you can judge a proposal.
 Two mechanisms price differently. The official Telegram Ads platform sells impressions on a CPM basis with a minimum commitment. Direct channel placements sell a post at a negotiated flat fee. Your effective cost per subscriber comes from combining both with your creative's conversion rate.
 
 ## The five factors that move your cost
@@ -559,7 +559,7 @@ Official Ads give you cleaner targeting, transparent delivery and platform-level
 Ask what is included beyond media: creative production, landing pages, tracking setup and reporting all cost something, and a quote that excludes them is not cheaper, only less complete. Ask how cost per join is measured and what happens if it comes in above forecast.
 
 ## What we charge
-Our current owner-provided package starting prices (USD) are Premium $359 / 3 days, Affordable $1,159 / 2 weeks, Expensive $1,399 / 3 weeks, and Luxury $1,869 / month. These are starting prices, not final totals. Each price includes the ad spend. For exact scope and a custom quote, share your niche, destination, countries, objective, budget, creative needs, duration and compliance details.
+Our current owner-provided package starting prices (USD) are Premium $359 / 3 days, Affordable $1,159 / 2 weeks, Expensive $1,399 / 3 weeks, and Luxury $1,869 / month. Each price includes the ad spend and everything listed in the package. Each price includes the ad spend. For exact scope and a custom quote, share your niche, destination, countries, objective, budget, creative needs, duration and compliance details.
 
 ## Common questions
 Q: How much does it cost to advertise on Telegram?
@@ -568,10 +568,10 @@ Q: What is a good cost per Telegram subscriber?
 A: It is only meaningful relative to niche and country. A competitive finance audience in a tier-one market costs multiples of a general-interest audience elsewhere. Judge a quote against comparable campaigns, not against a universal benchmark.
 Q: Is there a minimum budget for Telegram Ads?
 A: The official platform sets a minimum commitment that can change. Our lowest listed package starts at $359 / 3 days, and that price includes the ad spend. Smaller budgets may be better suited to direct channel placements; we confirm fit in a custom quote.
-Q: Are the listed package prices final quotes?
-A: No. Premium starts at $359 / 3 days, Affordable at $1,159 / 2 weeks, Expensive at $1,399 / 3 weeks and Luxury at $1,869 / month. Each price includes the ad spend. Exact scope and total cost need a written quote; results are not guaranteed.
+Q: Is anything charged on top of the package price?
+A: No. Premium $359 / 3 days, Affordable $1,159 / 2 weeks, Expensive $1,399 / 3 weeks and Luxury $1,869 / month each include the ad spend and everything listed in the package. Your written quote confirms what you get; results are not guaranteed.
 Q: What does creative production add?
-A: It varies with format — copy and static banners are quicker than video concepts or a custom landing page. We scope it explicitly in the proposal rather than folding it into a vague media number.
+A: Nothing on top of the package price. The ads, landing pages, sticker and banner listed in each package are included.
 
 ---
 Source: https://telesads.com/how-to-advertise-on-telegram

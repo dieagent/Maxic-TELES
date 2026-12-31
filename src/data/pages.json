@@ -84,7 +84,7 @@
       },
       {
         "q": "How much does Telegram advertising cost?",
-        "a": "Cost depends on niche, target countries, objective, competition for the same audience and whether you need creative produced. Official Telegram Ads are priced on CPM; direct channel placements are priced per post and vary widely by channel quality. Starting prices are published on our cost guide \u2014 Premium $359 for 3 days up to Luxury $1,869 a month \u2014 and the final quote follows a short discovery."
+        "a": "Cost depends on niche, target countries, objective, competition for the same audience and whether you need creative produced. Official Telegram Ads are priced on CPM; direct channel placements are priced per post and vary widely by channel quality. Package prices are published on our cost guide \u2014 Premium $359 for 3 days up to Luxury $1,869 a month \u2014 with the ad spend and everything listed in the package included."
       },
       {
         "q": "Can you advertise a trading or crypto channel on Telegram?",
@@ -803,7 +803,7 @@
       },
       {
         "type": "p",
-        "text": "Packages run from $359 for 3 days to $1,869 for a month, and each price includes the ad spend. Your countries, language and creative needs can change the final quote. [See all four packages](/telegram-ads-cost/)."
+        "text": "Packages run from $359 for 3 days to $1,869 for a month, and each price includes the ad spend. Everything listed in a package is included in its price, with nothing added on top. [See all four packages](/telegram-ads-cost/)."
       },
       {
         "type": "p",
@@ -1567,7 +1567,7 @@
     "kind": "landing",
     "kicker": "Pricing Guide",
     "h1": "What Telegram advertising costs",
-    "intro": "There is no single final price for Telegram advertising. Our listed packages have starting prices, and each price includes the ad spend. A complete quote depends on your niche, countries, objective and creative needs. Here is how the cost is built so you can judge a proposal.",
+    "intro": "There is no single final price for Telegram advertising. Our four packages each have one price that includes the ad spend and everything listed in the package, with nothing added on top. Which package fits depends on your niche, countries, objective and creative needs. Here is how the cost is built so you can judge a proposal.",
     "metaLine": "Last updated: 21 Dec 2026 \u00b7 Reviewed by Shah Tosif, Founder",
     "stats": [
       {
@@ -1586,7 +1586,7 @@
     "body": [
       {
         "type": "p",
-        "text": "The direct answer: TELES ADS packages start at $359 for a 3-day Premium sprint, with Affordable at $1,159 for two weeks, Expensive at $1,399 and Luxury at $1,869 monthly. Official Telegram Ads bill on a CPM auction while direct placements are negotiated flat fees. Our package prices include the ad spend. The final number still depends on niche, countries and objective. That is why every engagement starts with the free channel audit, not a guess."
+        "text": "The direct answer: TELES ADS packages start at $359 for a 3-day Premium sprint, with Affordable at $1,159 for two weeks, Expensive at $1,399 and Luxury at $1,869 monthly. Official Telegram Ads bill on a CPM auction while direct placements are negotiated flat fees. Our package prices include the ad spend. Which package fits depends on your niche, countries and objective. That is why every engagement starts with the free channel audit, not a guess."
       },
       {
         "type": "p",
@@ -1647,7 +1647,7 @@
         "type": "table",
         "head": [
           "Package",
-          "Starting price",
+          "Price",
           "Timeline"
         ],
         "rows": [
@@ -1707,12 +1707,12 @@
         "a": "Telegram publishes no minimum budget; its lowest bid is 0.1 Gram per 1,000 views. Resellers that open ad accounts set their own minimum deposit. Our lowest listed package starts at $359 / 3 days, and that price includes the ad spend. Smaller budgets may be better suited to direct channel placements; we confirm fit in a custom quote."
       },
       {
-        "q": "Are the listed package prices final quotes?",
-        "a": "No. Premium starts at $359 / 3 days, Affordable at $1,159 / 2 weeks, Expensive at $1,399 / 3 weeks and Luxury at $1,869 / month. Each price includes the ad spend. Exact scope and total cost need a written quote; results are not guaranteed."
+        "q": "Is anything charged on top of the package price?",
+        "a": "No. Premium $359 / 3 days, Affordable $1,159 / 2 weeks, Expensive $1,399 / 3 weeks and Luxury $1,869 / month each include the ad spend and everything listed in the package. Your written quote confirms what you get; results are not guaranteed."
       },
       {
         "q": "What does creative production add?",
-        "a": "It varies with format \u2014 copy and static banners are quicker than video concepts or a custom landing page. We scope it explicitly in the proposal rather than folding it into a vague media number."
+        "a": "Nothing on top of the package price. The ads, landing pages, sticker and banner listed in each package are included."
       }
     ],
     "related": [
