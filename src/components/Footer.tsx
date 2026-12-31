@@ -53,8 +53,11 @@ export default function Footer() {
         <a className="f-link" href="/telegram-ads-forex-brokers-cyprus/">Telegram ads for brokers in Cyprus</a>
         <a className="f-link" href="/telegram-ads-usa/">Telegram ads in the USA</a>
         <a className="f-link" href="/telegram-ads-singapore/">Telegram ads in Singapore</a>
+        <a className="f-link" href="/telegram-ads-agency-singapore/">Telegram ads agency for Singapore</a>
+        <a className="f-link" href="/telegram-ads-ukraine/">Telegram ads in Ukraine</a>
         <a className="f-link" href="/pt-br/anunciar-no-telegram/" hrefLang="pt-BR" lang="pt-BR">Anunciar no Telegram no Brasil</a>
         <a className="f-link" href="/nl/adverteren-op-telegram/" hrefLang="nl" lang="nl">Adverteren op Telegram in Nederland</a>
+        <a className="f-link" href="/ua/reklama-v-telegram/" hrefLang="uk" lang="uk">Реклама в Telegram в Україні</a>
         <a className="f-link" href="/ar/telegram-advertising-agency-uae/" hrefLang="ar" lang="ar" dir="rtl">إعلانات تيليجرام في الإمارات</a>
         <a className="f-link" href="/telegram-ads-cost/">What Telegram advertising costs</a>
         <a className="f-link" href="/best-telegram-ads-agencies/">Telegram ads agencies compared</a>

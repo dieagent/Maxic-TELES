@@ -2,10 +2,10 @@
    Telegram's start parameter takes A-Z a-z 0-9 _ - (max 64); the bot keeps the first 40,
    so tags are cut to 40 here, at a hyphen where possible.
    Tags: w_home, w_<page slug>, b_<blog slug>, w_404, and for language folders
-   br_ (/pt-br/), nl_ (/nl/), ar_ (/ar/) or the folder name, plus the page slug. */
+   br_ (/pt-br/), nl_ (/nl/), ar_ (/ar/), ua_ (/ua/) or the folder name, plus the page slug. */
 export const LEAD_BOT = "TelesAgencyAI";
 const MAX = 40;
-const LANG: Record<string, string> = { "pt-br": "br", nl: "nl", ar: "ar" };
+const LANG: Record<string, string> = { "pt-br": "br", nl: "nl", ar: "ar", ua: "ua" };
 const isLangDir = (s: string) => s in LANG || /^[a-z]{2}(-[a-z]{2})?$/.test(s);
 
 export function botTag(path: string): string {

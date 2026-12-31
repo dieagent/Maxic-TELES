@@ -1084,3 +1084,12 @@ html:not(.tony-live) .hero-offer--tony { display: none; } /* until 1 Jan 2027, s
   [dir="rtl"] .faq-a { padding-left: 3rem; }
   [dir="rtl"] .nav-right .nav-bot { padding-left: 0.25rem; padding-right: 0.8rem; }
 }
+
+/* Ukrainian (/ua/): the display face has no Cyrillic, so headings use a condensed face that has it. */
+@font-face { font-family: "Sofia Sans Condensed"; font-weight: 700; font-display: swap; src: url(/fonts/sofia-sans-condensed-cyrillic-700-normal.woff2) format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Sofia Sans Condensed"; font-weight: 800; font-display: swap; src: url(/fonts/sofia-sans-condensed-cyrillic-800-normal.woff2) format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Sofia Sans Condensed"; font-weight: 700; font-display: swap; src: url(/fonts/sofia-sans-condensed-latin-700-normal.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122; }
+@font-face { font-family: "Sofia Sans Condensed"; font-weight: 800; font-display: swap; src: url(/fonts/sofia-sans-condensed-latin-800-normal.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122; }
+[lang="uk"] { --f-display: "Sofia Sans Condensed", "Arial Narrow", sans-serif; }
+[lang="uk"] :is(.sp-title, h2[data-split]) { line-height: 1; letter-spacing: -0.01em; }
+[lang="uk"] .sp-h2 { letter-spacing: -0.015em; }

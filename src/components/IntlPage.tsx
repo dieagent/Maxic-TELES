@@ -7,7 +7,7 @@ import { FRAMES } from "@/lib/frames";
 import { intlImage } from "@/lib/intl";
 import intl from "@/data/pages-intl.json";
 
-/* Pages in a language folder (/pt-br/, /nl/, /ar/). Each folder has a small route file that uses these. */
+/* Pages in a language folder (/pt-br/, /nl/, /ar/, /ua/). Each folder has a small route file that uses these. */
 const pagesOf = (dir: string) => (intl as (ContentPage & { dir: string })[]).filter((p) => p.dir === dir);
 const findPage = (dir: string, slug: string) => pagesOf(dir).find((p) => p.slug === slug);
 

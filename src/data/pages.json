@@ -5514,6 +5514,265 @@
     "relatedTitle": "Keep reading",
     "pricing": false,
     "cases": [],
+    "slug": "telegram-ads-ukraine",
+    "kicker": "Ukraine \u00b7 Telegram Ads",
+    "short": "Telegram ads in Ukraine",
+    "title": "Telegram Advertising in Ukraine: Costs, Accounts, Rules",
+    "description": "How to advertise on Telegram in Ukraine: why you need a euro account, measured prices, the language and crypto rules, and how to choose an agency.",
+    "h1": "Telegram advertising in Ukraine",
+    "intro": "Telegram is where Ukraine reads its news, so it is the obvious place to advertise. Many first campaigns still fail before they start, because the usual Telegram ad account does not show ads in Ukraine at all. Here is what you need instead, and what it costs.",
+    "stats": [
+      {
+        "value": "82%",
+        "label": "of adults in larger cities read news on Telegram"
+      },
+      {
+        "value": "\u20ac500",
+        "label": "starting ad budget at one reseller, plus 15%"
+      },
+      {
+        "value": "\u20ac1.52",
+        "label": "per 1,000 views for investment brands"
+      }
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "id": "account",
+        "n": 1,
+        "text": "You need a euro account"
+      },
+      {
+        "type": "p",
+        "text": "Telegram Ads has accounts that pay in Gram, Telegram's own coin, and accounts that pay in euros through a reseller. Ads paid in Gram are not shown in Ukraine. For Ukrainian readers you need a separate euro account opened for that country."
+      },
+      {
+        "type": "p",
+        "text": "At the reseller ADSLY it starts at \u20ac500 in ad budget plus a 15% fee, or 20% for crypto. The Ukrainian agency SEOK names the same \u20ac500 and 15%. Netpeak is an official reseller in Ukraine as well."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://adsly.pro/guides/telegram-ads-euro-cabinet-opening/",
+            "text": "ADSLY on euro accounts"
+          },
+          {
+            "href": "https://seok.ua/uk/telegram-ads",
+            "text": "SEOK's terms (in Ukrainian)"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "cost",
+        "n": 2,
+        "text": "What it costs"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Measured in Ukraine",
+          "Price",
+          "Source"
+        ],
+        "rows": [
+          [
+            "1,000 views, investment brands",
+            "\u20ac1.52",
+            "Netpeak study, March 2025 to March 2026"
+          ],
+          [
+            "One new member, crypto news channel",
+            "\u20ac1.59",
+            "Netpeak case, January to May 2025"
+          ],
+          [
+            "One new member, smaller crypto channel",
+            "\u20ac0.36",
+            "Netpeak case, May to June 2024"
+          ],
+          [
+            "A post in a channel with up to 10,000 members",
+            "300 to 2,000 hryvnia",
+            "Telegator, 2026"
+          ]
+        ],
+        "stack": true
+      },
+      {
+        "type": "p",
+        "text": "The Netpeak numbers come from its own successful campaigns, so plan with the higher price. In the same study investment ads had a click rate of 0.56%."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://netpeak.net/uk/blog/vid-riteylu-do-bankiv-yak-naybil-shi-ukrains-ki-brendi-vikoristovuyut-telegram-ads/",
+            "text": "The Netpeak study (in Ukrainian)"
+          },
+          {
+            "href": "/ua/tsina-reklamy-v-telegram/",
+            "text": "All prices, in Ukrainian"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "language",
+        "n": 3,
+        "text": "Write in Ukrainian"
+      },
+      {
+        "type": "p",
+        "text": "Ukrainian law says that the language of advertising is Ukrainian. Telegram also wants the ad, the channel and the page behind it to share one language. So translate the channel too, not just the ad, and have a native speaker check every line."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://dpss.gov.ua/news/movoyu-reklami-v-ukrayini-ye-ukrayinska-mova",
+            "text": "The consumer protection service on ad language (in Ukrainian)"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "rules",
+        "n": 4,
+        "text": "Finance and crypto: read this first"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "The President signed Ukraine's law on virtual assets on 23 December 2026. It takes effect on 1 July 2027 and is due to be amended before then.",
+          "From that date, crypto services need an authorisation. Ads may not present crypto as a means of payment in Ukraine or promise guaranteed profit.",
+          "A foreign crypto firm that advertises in Ukraine can't claim that its Ukrainian clients came on their own.",
+          "Ads by professional firms on the capital markets have to give the licence details.",
+          "The securities regulator lists people who give investment advice without a licence as suspicious projects."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "This is general information and not legal advice. For a financial offer, get advice from a Ukrainian lawyer before you open the account."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://interfax.com.ua/news/general/1257024-amp.html",
+            "text": "Interfax-Ukraine on the new law (in Ukrainian)"
+          },
+          {
+            "href": "https://urst.com.ua/pro_reklamu/st-25",
+            "text": "Article 25 of the advertising law (in Ukrainian)"
+          },
+          {
+            "href": "https://www.juscutum.com/news/vykhid-kryptobirzh-na-ukrainskyi-rynok-zakon-pro-virtualni-aktyvy",
+            "text": "Juscutum on foreign exchanges (in Ukrainian)"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "agency",
+        "n": 5,
+        "text": "Local agency or us?"
+      },
+      {
+        "type": "table",
+        "head": [
+          "You need",
+          "Better choice"
+        ],
+        "rows": [
+          [
+            "Only readers in Ukraine, with a Ukrainian-speaking manager",
+            "A Ukrainian reseller or agency"
+          ],
+          [
+            "A Ukrainian channel that wants readers in other countries",
+            "Teles Ads. A 3-day test starts at $359, ad spend included"
+          ],
+          [
+            "One campaign over Ukraine and several other countries",
+            "Ask us for a separate quote. The Ukrainian part needs its own euro account"
+          ]
+        ],
+        "stack": true
+      },
+      {
+        "type": "p",
+        "text": "Our $359 test does not cover ads shown in Ukraine, because the euro account alone starts higher. We check first whether an account can be opened for your topic, and then name a price. We work remotely, have no office in Ukraine and answer in English."
+      },
+      {
+        "type": "p",
+        "text": "Forex Advance, a Forex channel on Telegram, went from 30.13K to 34.8K members in a 13-day campaign in September and October 2026, with Meta Ads and Telegram Ads together. The packages were worth $3,957. It was not recorded as a Ukrainian campaign."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "/work-forex-advance/",
+            "text": "See the Forex Advance campaign"
+          },
+          {
+            "href": "/ua/reklama-v-telegram/",
+            "text": "This topic in Ukrainian"
+          },
+          {
+            "href": "https://t.me/TeIeAd",
+            "text": "Message the team"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you run Telegram Ads in Ukraine?",
+        "a": "Yes, from a euro account opened for Ukraine through a reseller. Ads from a Gram account are not shown there."
+      },
+      {
+        "q": "How much do Telegram ads cost in Ukraine?",
+        "a": "Expect a starting budget of \u20ac500 plus a 15% fee. Investment brands paid \u20ac1.52 per 1,000 views on average between March 2025 and March 2026, according to Netpeak."
+      },
+      {
+        "q": "Do ads in Ukraine have to be in Ukrainian?",
+        "a": "The advertising law names Ukrainian as the language of advertising. Telegram also asks that ad, channel and destination match, so prepare all three in Ukrainian."
+      },
+      {
+        "q": "Can I advertise a crypto exchange in Ukraine?",
+        "a": "A new law takes effect on 1 July 2027 and requires an authorisation. Get written advice from a Ukrainian lawyer first. We don't start such a campaign without it."
+      }
+    ],
+    "related": [
+      {
+        "href": "/telegram-ads-cpm/",
+        "kicker": "Benchmarks",
+        "title": "Telegram Ads CPM by country",
+        "description": "Measured prices per 1,000 views."
+      },
+      {
+        "href": "/crypto-ads/",
+        "kicker": "Crypto",
+        "title": "Crypto ads on Telegram",
+        "description": "What we do for crypto and Web3 projects."
+      },
+      {
+        "href": "/telegram-ads-agency-comparison/",
+        "kicker": "Hiring",
+        "title": "Compare Telegram ads agencies",
+        "description": "Five checks before you sign."
+      }
+    ]
+  },
+  {
+    "kind": "landing",
+    "metaLine": "Last updated: 31 Dec 2026 \u00b7 Teles Ads",
+    "relatedTitle": "Keep reading",
+    "pricing": false,
+    "cases": [],
     "slug": "telegram-ads-singapore",
     "kicker": "Singapore \u00b7 Telegram Ads",
     "short": "Telegram ads in Singapore",
@@ -5631,8 +5890,8 @@
             "text": "December prices at the source"
           },
           {
-            "href": "/telegram-ads-cpm/",
-            "text": "Prices in 66 countries"
+            "href": "/telegram-ads-cost-singapore/",
+            "text": "All costs for Singapore"
           }
         ]
       },
@@ -5652,6 +5911,10 @@
           {
             "href": "https://datareportal.com/reports/digital-2027-singapore",
             "text": "DataReportal: digital use in Singapore"
+          },
+          {
+            "href": "/telegram-channel-promotion-singapore/",
+            "text": "How to promote a channel in Singapore"
           }
         ]
       },
@@ -5710,8 +5973,8 @@
             "text": "See the Forex Advance campaign"
           },
           {
-            "href": "/crypto-ads/",
-            "text": "How we advertise crypto communities"
+            "href": "/crypto-telegram-marketing-singapore/",
+            "text": "Crypto marketing in Singapore"
           },
           {
             "href": "https://t.me/TeIeAd",
@@ -5740,22 +6003,1265 @@
     ],
     "related": [
       {
-        "href": "/crypto-ads/",
-        "kicker": "Crypto",
-        "title": "Crypto ads on Telegram",
-        "description": "What Telegram allows for crypto projects."
+        "href": "/telegram-ads-agency-singapore/",
+        "kicker": "Hiring",
+        "title": "Telegram ads agency for Singapore",
+        "description": "Three kinds of agency and what each one sells."
       },
       {
-        "href": "/forex-ads/",
-        "kicker": "Forex",
-        "title": "Forex ads on Telegram",
-        "description": "How we advertise Forex channels, in any country."
+        "href": "/telegram-ads-cost-singapore/",
+        "kicker": "Prices",
+        "title": "Telegram ads cost in Singapore",
+        "description": "Ads, paid posts and agency fees side by side."
+      },
+      {
+        "href": "/forex-course-marketing-singapore/",
+        "kicker": "Education",
+        "title": "Find students for a Forex course",
+        "description": "From ad to lesson to enrolment."
+      }
+    ]
+  },
+  {
+    "kind": "landing",
+    "metaLine": "Last updated: 31 Dec 2026 \u00b7 Teles Ads",
+    "relatedTitle": "Keep reading",
+    "pricing": false,
+    "cases": [],
+    "slug": "telegram-ads-agency-singapore",
+    "kicker": "Singapore \u00b7 Hire an agency",
+    "short": "Telegram ads agency for Singapore",
+    "title": "Telegram Advertising Agency for Singapore: How to Choose",
+    "description": "Need a Telegram advertising agency for Singapore? Three kinds of agency, what each one charges, seven questions to ask, and where Teles Ads fits.",
+    "h1": "Choosing a Telegram advertising agency for Singapore",
+    "intro": "Agencies that offer Telegram marketing in Singapore do not all sell the same thing. One writes your posts, another places you in local channels, and a third runs ads inside Telegram. Decide which of the three you need first, because their prices can't be compared directly.",
+    "stats": [
+      {
+        "value": "3",
+        "label": "kinds of agency"
+      },
+      {
+        "value": "$359",
+        "label": "3-day test with us, ad spend included"
+      },
+      {
+        "value": "0",
+        "label": "promises about member numbers"
+      }
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "id": "kinds",
+        "n": 1,
+        "text": "Three kinds of Telegram agency"
+      },
+      {
+        "type": "table",
+        "head": [
+          "What they do",
+          "Good if you",
+          "Watch out for"
+        ],
+        "rows": [
+          [
+            "Run your channel: posts, design, bots",
+            "Have no time to write and post",
+            "A nice channel does not bring readers by itself"
+          ],
+          [
+            "Place posts in other Singapore channels",
+            "Sell to the general public, like food or shopping deals",
+            "You pay for the post, whatever it brings. Ask for recent views"
+          ],
+          [
+            "Run Telegram Ads, the official sponsored messages",
+            "Already have a good channel and need the right people in it",
+            "Ask for results per ad, and who pays for the ad spend"
+          ]
+        ],
+        "stack": true
+      },
+      {
+        "type": "p",
+        "text": "Teles Ads is the third kind. We plan and run the ads, and we can add paid posts in other channels. We don't write your daily posts."
+      },
+      {
+        "type": "h2",
+        "id": "prices",
+        "n": 2,
+        "text": "What agencies charge"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Offer",
+          "Published price",
+          "Is the ad money included?"
+        ],
+        "rows": [
+          [
+            "A Singapore agency, basic channel management",
+            "S$1,000 to S$2,500 a month",
+            "No. It suggests S$2,000 or more a month on top for ads"
+          ],
+          [
+            "The same agency, managing Telegram Ads",
+            "About 20% of the ad spend, or a fixed fee from S$600",
+            "No"
+          ],
+          [
+            "Teles Ads, 3-day test",
+            "$359 (US dollars)",
+            "Yes"
+          ],
+          [
+            "Teles Ads, one month",
+            "$1,869 (US dollars)",
+            "Yes"
+          ]
+        ],
+        "stack": true
+      },
+      {
+        "type": "p",
+        "text": "The Singapore prices are the ones marketingagency.sg showed on its site on 31 December 2026. The two offers differ, so use the table to see what is inside a price and not to pick a winner. If you want someone in Singapore to write your posts every week, a local agency fits better than we do."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://marketingagency.sg/telegram-marketing-services/",
+            "text": "The Singapore prices at the source"
+          },
+          {
+            "href": "/telegram-ads-cost-singapore/",
+            "text": "All costs for Singapore in one place"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "questions",
+        "n": 3,
+        "text": "Seven questions before you sign"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          "Is the ad spend inside the price or on top of it?",
+          "Who owns the ad account and the statistics when we stop?",
+          "Can I see one dated campaign, with the number of members before and after?",
+          "Will I see spend and new members for every single ad?",
+          "Which countries will the ad run in? Singapore alone is a small audience.",
+          "Who checks the text against the MAS rules? MAS is the financial regulator in Singapore.",
+          "What do you refuse to advertise?"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Be careful with anyone who sells a fixed number of members. You can't buy real readers by the thousand, and an ad can only invite people."
+      },
+      {
+        "type": "h2",
+        "id": "answers",
+        "n": 4,
+        "text": "Our answers to the same questions"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Ad spend is inside every package price.",
+          "Forex Advance, a Forex channel on Telegram, went from 30.13K to 34.8K members in a 13-day campaign in September and October 2026, with Meta Ads and Telegram Ads together. The packages were worth $3,957. It was not recorded as a Singapore campaign.",
+          "You approve every ad text before it runs, and you see the numbers for each ad.",
+          "For Singapore we ask first what you sell. Signals and exchange offers need legal advice from your side before we start.",
+          "We refuse guaranteed profits, bought members and offers that can't run legally."
+        ]
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "/work-forex-advance/",
+            "text": "The Forex Advance campaign with screenshots"
+          },
+          {
+            "href": "/case-studies/",
+            "text": "All client results"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "start",
+        "n": 5,
+        "text": "How we start"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          "You send your channel link, what you sell and the countries you want.",
+          "We look at the channel and tell you what to fix before any money is spent.",
+          "You get a written quote and two ad texts to approve.",
+          "We run a 3-day test and show you what each ad brought."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "We work remotely and have no office in Singapore. We answer in English, and quotes are in US dollars. Longer packages cost $1,159 for two weeks, $1,399 for three weeks and $1,869 for a month, ad spend included. We promise no number of members."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://t.me/TeIeAd",
+            "text": "Message the team"
+          },
+          {
+            "href": "/telegram-ads-cost/",
+            "text": "What each package holds"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is there a Telegram advertising agency in Singapore?",
+        "a": "Yes, local agencies offer it, mostly together with channel management. Teles Ads works for Singapore clients remotely, in English, and has no office there."
+      },
+      {
+        "q": "How much does a Telegram marketing agency cost in Singapore?",
+        "a": "One Singapore agency publishes S$1,000 to S$2,500 a month for basic channel management, with ads on top. Our 3-day test costs $359 in US dollars and includes the ad spend."
+      },
+      {
+        "q": "Do I need an agency to run Telegram Ads?",
+        "a": "No. You can open an advertiser account and run them yourself. An agency makes sense if you want someone to write and test the ads, choose the targeting and read the numbers."
+      },
+      {
+        "q": "How soon will I see results?",
+        "a": "A 3-day test shows which ad people click and join from. Whether those people buy takes longer, so count again after one and two weeks."
+      }
+    ],
+    "related": [
+      {
+        "href": "/telegram-ads-cost-singapore/",
+        "kicker": "Prices",
+        "title": "Telegram ads cost in Singapore",
+        "description": "Ads, paid posts and agency fees side by side."
+      },
+      {
+        "href": "/telegram-channel-promotion-singapore/",
+        "kicker": "Growth",
+        "title": "Promote a channel in Singapore",
+        "description": "Paid posts or sponsored messages, and how to check a channel."
+      },
+      {
+        "href": "/telegram-ads-singapore/",
+        "kicker": "Market",
+        "title": "Telegram ads in Singapore",
+        "description": "Who uses Telegram there and what MAS limits."
+      }
+    ]
+  },
+  {
+    "kind": "landing",
+    "metaLine": "Last updated: 31 Dec 2026 \u00b7 Teles Ads",
+    "relatedTitle": "Keep reading",
+    "pricing": false,
+    "cases": [],
+    "slug": "telegram-ads-cost-singapore",
+    "kicker": "Singapore \u00b7 Prices",
+    "short": "Telegram ads cost in Singapore",
+    "title": "Telegram Ads Cost in Singapore: Real Prices for 2026",
+    "description": "What Telegram ads cost in Singapore: price per 1,000 views and per new member, paid posts from S$20, and agency fees. With three sample budgets.",
+    "h1": "What Telegram ads cost in Singapore",
+    "intro": "There are three bills to think about: the views you buy from Telegram, the posts you buy from channel owners, and the person who runs it all. Most price lists show only one of them. Here are all three, with the date and the source of each number.",
+    "stats": [
+      {
+        "value": "0.32 to 1.32",
+        "label": "Gram per 1,000 views"
+      },
+      {
+        "value": "S$20+",
+        "label": "for a post in a small channel"
+      },
+      {
+        "value": "$359",
+        "label": "managed 3-day test, ad spend included"
+      }
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "id": "overview",
+        "n": 1,
+        "text": "The short answer"
+      },
+      {
+        "type": "table",
+        "head": [
+          "What you buy",
+          "Price",
+          "Source"
+        ],
+        "rows": [
+          [
+            "1,000 views of a Telegram ad in Singapore",
+            "0.32 to 1.32 Gram on average, depending on the weeks",
+            "ADSLY, August to December 2026"
+          ],
+          [
+            "One new channel member through Telegram Ads",
+            "0.576 Gram on average, all countries together",
+            "ADSLY, 14 November to 12 December 2026"
+          ],
+          [
+            "A post in a small Singapore channel",
+            "S$20 to S$100",
+            "Lepak Creator"
+          ],
+          [
+            "A placement in a large channel or network",
+            "S$150 to more than S$3,000",
+            "Lepak Creator"
+          ],
+          [
+            "An agency that manages the ads",
+            "About 20% of the ad spend, or from S$600",
+            "marketingagency.sg"
+          ],
+          [
+            "A managed 3-day test by Teles Ads",
+            "$359 in US dollars, ad spend included",
+            "Our own price"
+          ]
+        ],
+        "stack": true
+      },
+      {
+        "type": "p",
+        "text": "Gram is the coin Telegram bills in, called Toncoin until June 2026. ADSLY sells Telegram ad accounts and publishes what its own customers paid, so it is not a neutral source. We found no measured price per new member for Singapore alone."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://adsly.pro/guides/telegram-ads-singapore/",
+            "text": "ADSLY on Singapore"
+          },
+          {
+            "href": "https://adsly.pro/guides/telegram-ads-prices-december-2026/",
+            "text": "December prices"
+          },
+          {
+            "href": "https://lepakcreator.com/telegram-collective-posting-guide-advertising-rates-in-singapore-how-brands-can-use-telegram-to-reach-targeted-communities/",
+            "text": "Paid post rates"
+          },
+          {
+            "href": "https://marketingagency.sg/telegram-marketing-services/",
+            "text": "Agency fees"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "member",
+        "n": 2,
+        "text": "What will one new member cost me?"
+      },
+      {
+        "type": "p",
+        "text": "That is the number to plan with, and nobody can give it to you in advance. Marketingagency.sg estimates S$0.40 to S$1.50 for broad consumer channels in Singapore and S$2 to S$6 for financial audiences. It does not say how many campaigns that is based on. The average from ADSLY covers all topics and countries. Use both to check whether a quote makes sense, then let a small test give you your own number."
+      },
+      {
+        "type": "p",
+        "text": "Three things move your price most:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "The topic. Forex and trading ads cost 1.64 Gram per 1,000 views on average over all countries, crypto ads 0.47 Gram.",
+          "The other bidders. In Singapore one advertiser made up 74% of the views in the newest measurement, so the average can jump when that advertiser stops.",
+          "Your channel. If people open it and leave again, you paid for the click and got nothing."
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "budgets",
+        "n": 3,
+        "text": "Three sample budgets"
+      },
+      {
+        "type": "table",
+        "head": [
+          "You want to",
+          "What to budget",
+          "What you learn"
+        ],
+        "rows": [
+          [
+            "Try one paid post",
+            "S$20 to S$100, plus an hour to check the channel",
+            "Whether that channel's readers care about your topic"
+          ],
+          [
+            "Test Telegram Ads with help",
+            "$359 in US dollars for 3 days, ad spend included",
+            "Which ad text brings members, and at what price"
+          ],
+          [
+            "Grow for a month",
+            "$1,869 in US dollars with us, ad spend included. Or a local agency fee plus your own ad budget",
+            "Which members stay, and which ad brought them"
+          ]
+        ],
+        "stack": true
+      },
+      {
+        "type": "p",
+        "text": "A real example of a bigger campaign: Forex Advance, a Forex channel on Telegram, went from 30.13K to 34.8K members in a 13-day campaign in September and October 2026, with Meta Ads and Telegram Ads together. The packages were worth $3,957. That works out at about $0.85 for each added member. It was not recorded as a Singapore campaign, so don't plan your price from it."
+      },
+      {
+        "type": "h2",
+        "id": "self",
+        "n": 4,
+        "text": "The cost of doing it yourself"
+      },
+      {
+        "type": "p",
+        "text": "Telegram's own minimum bid is 0.1 Gram per 1,000 views. In practice many advertisers go through a reseller. ADSLY, for example, asks for at least \u20ac500 in ad budget plus 15%, or 20% for crypto. You save the agency fee, and you write, test and watch the ads yourself."
+      },
+      {
+        "type": "p",
+        "text": "If you want to run the ads on your own with an AI helper, our Ton'y Ai does that for credits. Your ad budget stays separate."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "/how-to-advertise-on-telegram/",
+            "text": "Step by step: run the ads yourself"
+          },
+          {
+            "href": "/tony-ai/",
+            "text": "About Ton'y Ai"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "quote",
+        "n": 5,
+        "text": "How to read a quote"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Look for the words \"ad spend included\" or \"media budget not included\".",
+          "Check the currency. A Singapore agency quotes in S$, we quote in US dollars.",
+          "Ask what happens to money that was not spent.",
+          "Divide the total by the new members who are still there after two weeks."
+        ]
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://t.me/TeIeAd",
+            "text": "Message the team"
+          },
+          {
+            "href": "/telegram-ads-cost/",
+            "text": "Our four packages"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How much do Telegram ads cost in Singapore?",
+        "a": "From 14 November to 12 December 2026, 1,000 views cost 0.32 Gram on average. From 22 August to 16 October it was 1.32 Gram. Both numbers come from ADSLY, a seller of ad accounts."
+      },
+      {
+        "q": "What is the minimum budget for Telegram ads in Singapore?",
+        "a": "It depends on the route. A post in a small channel starts around S$20. A reseller account at ADSLY starts at \u20ac500 plus 15%. A managed test with us costs $359 in US dollars, ad spend included."
+      },
+      {
+        "q": "How much does a post in a Singapore Telegram channel cost?",
+        "a": "Lepak Creator gives S$20 to S$100 for small channels and S$150 to more than S$3,000 for large ones. It calls these examples, not a fixed rate card, so ask each owner."
+      },
+      {
+        "q": "Are Telegram ads cheaper than Facebook ads in Singapore?",
+        "a": "A view is often cheaper on Telegram, but a cheap view is not a cheap customer. Compare the cost per person who asks about your offer, with the same offer on both."
+      }
+    ],
+    "related": [
+      {
+        "href": "/telegram-ads-agency-singapore/",
+        "kicker": "Hiring",
+        "title": "Telegram ads agency for Singapore",
+        "description": "Three kinds of agency and what each one sells."
+      },
+      {
+        "href": "/telegram-channel-promotion-singapore/",
+        "kicker": "Growth",
+        "title": "Promote a channel in Singapore",
+        "description": "Paid posts or sponsored messages, and how to check a channel."
       },
       {
         "href": "/telegram-ads-cpm/",
         "kicker": "Benchmarks",
         "title": "Telegram Ads CPM by country",
         "description": "Measured prices per 1,000 views."
+      }
+    ]
+  },
+  {
+    "kind": "landing",
+    "metaLine": "Last updated: 31 Dec 2026 \u00b7 Teles Ads",
+    "relatedTitle": "Keep reading",
+    "pricing": false,
+    "cases": [],
+    "slug": "telegram-channel-promotion-singapore",
+    "kicker": "Singapore \u00b7 Channel growth",
+    "short": "Telegram channel promotion in Singapore",
+    "title": "Telegram Channel Promotion in Singapore: Get Real Members",
+    "description": "How to promote a Telegram channel in Singapore: paid posts in local channels or sponsored messages, how to check views first, and what a member costs.",
+    "h1": "How to promote a Telegram channel in Singapore",
+    "intro": "You have a channel, you post regularly, and the member count hardly moves. In Singapore you can pay a bigger channel to mention you, or pay Telegram to show your ad. The first is quick to buy. The second lets you choose and measure. This page helps you pick.",
+    "stats": [
+      {
+        "value": "50%",
+        "label": "view rate at one Singapore deals channel"
+      },
+      {
+        "value": "20%",
+        "label": "at one six times its size"
+      },
+      {
+        "value": "160",
+        "label": "characters in a Telegram ad"
+      }
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "id": "two",
+        "n": 1,
+        "text": "Paid post or sponsored message?"
+      },
+      {
+        "type": "table",
+        "head": [
+          "",
+          "Paid post in a Singapore channel",
+          "Telegram Ads"
+        ],
+        "rows": [
+          [
+            "You pay",
+            "A fixed price per post",
+            "Per 1,000 views, in an auction"
+          ],
+          [
+            "Who sees it",
+            "Whoever reads that channel",
+            "People in the countries, topics or channels you choose"
+          ],
+          [
+            "What it looks like",
+            "A normal post with your picture",
+            "A short sponsored message under posts in public channels with 1,000 or more members"
+          ],
+          [
+            "You can measure",
+            "Joins, if you use a separate invite link",
+            "Views, clicks and joins for each ad"
+          ],
+          [
+            "Best for",
+            "Offers that almost anyone could want",
+            "A narrow topic, like Forex lessons or crypto news"
+          ]
+        ],
+        "stack": true
+      },
+      {
+        "type": "h2",
+        "id": "views",
+        "n": 2,
+        "text": "Look at views, not members"
+      },
+      {
+        "type": "p",
+        "text": "These are figures that Business Basket published in September 2026 for well-known Singapore channels. The last column is our calculation."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Channel",
+          "Members",
+          "Views per post",
+          "Share that reads"
+        ],
+        "rows": [
+          [
+            "Mothership",
+            "about 247,000",
+            "about 50,000",
+            "20%"
+          ],
+          [
+            "Singapore Atrium Sale",
+            "about 61,000",
+            "6,000 to 11,000",
+            "10% to 18%"
+          ],
+          [
+            "Eatbook",
+            "about 51,900",
+            "10,000 to 12,000",
+            "19% to 23%"
+          ],
+          [
+            "SINGPromos",
+            "about 41,000",
+            "more than 20,000",
+            "about 50%"
+          ]
+        ],
+        "stack": true
+      },
+      {
+        "type": "p",
+        "text": "The smallest channel in the table has the highest share of readers. So before you pay, open the channel, write down the views of the last ten normal posts and the last three ads, and divide the price by the views on the ads."
+      },
+      {
+        "type": "p",
+        "text": "An invented example: a post costs S$100 and gets 2,000 views. That is S$50 per 1,000 views, however many members the channel shows."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://businessbasketsg.com/telegram-channel-advertising-in-singapore-rates-benefits-examples-how-brands-can-work-with-telegram-communities/",
+            "text": "The channel figures at the source"
+          },
+          {
+            "href": "/telegram-ads-cost-singapore/",
+            "text": "What posts and ads cost in Singapore"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "fit",
+        "n": 3,
+        "text": "A big local channel is often the wrong one"
+      },
+      {
+        "type": "p",
+        "text": "The channels above write about news, food and shopping. If you teach Forex or run a crypto community, most of their readers are not looking for you. Look for smaller channels on your own topic, or use Telegram Ads and choose the topic instead of the channel."
+      },
+      {
+        "type": "p",
+        "text": "Singapore is also small. Many English-language communities there have members in Malaysia, the Philippines and beyond. If your channel serves them too, add those countries as separate ads, so that you see what each one brings."
+      },
+      {
+        "type": "h2",
+        "id": "ready",
+        "n": 4,
+        "text": "Get the channel ready first"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "A description that says who the channel is for, in one sentence.",
+          "One pinned post: what you publish, how often, who you are and what to do next.",
+          "Posts from the past two weeks. Telegram wants to see a recent one before it accepts an ad.",
+          "Ads and posts in the same language.",
+          "No promises of profit anywhere, old posts included."
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "plan",
+        "n": 5,
+        "text": "A two-week plan"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          "Days 1 to 3: run two ad texts with the same budget, or buy one paid post with its own invite link.",
+          "Day 4: stop the weaker one. Don't change the other.",
+          "Days 5 to 10: keep the better ad running and answer every message the same day.",
+          "Day 14: count who is still a member and who has written to you. That gives you the price of a member who stays."
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "help",
+        "n": 6,
+        "text": "If you want us to do it"
+      },
+      {
+        "type": "p",
+        "text": "We run the ads, compare them and show you the numbers. We work remotely and have no office in Singapore. We answer in English, and quotes are in US dollars. A 3-day test costs $359, ad spend included. Longer packages cost $1,159 for two weeks, $1,399 for three weeks and $1,869 for a month, ad spend included. We promise no number of members."
+      },
+      {
+        "type": "p",
+        "text": "Forex Advance, a Forex channel on Telegram, went from 30.13K to 34.8K members in a 13-day campaign in September and October 2026, with Meta Ads and Telegram Ads together. The packages were worth $3,957. It was not recorded as a Singapore campaign."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "/work-forex-advance/",
+            "text": "See that campaign"
+          },
+          {
+            "href": "https://t.me/TeIeAd",
+            "text": "Message the team"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How do I get more Telegram subscribers in Singapore?",
+        "a": "Fix the description and the pinned post first. Then test one paid route: a post in a channel on your topic, or Telegram Ads aimed at Singapore. Count who stays after two weeks."
+      },
+      {
+        "q": "How do I buy a post in a Singapore Telegram channel?",
+        "a": "Write to the contact in the channel's description. Ask for the price, the views on recent ads, how long the post stays up and whether it will be marked as an ad. Use your own invite link so that you can count joins."
+      },
+      {
+        "q": "Can Telegram ads target only Singapore?",
+        "a": "Yes, Telegram Ads can be aimed at countries. A paid post can't: it reaches everyone who reads that channel, wherever they live."
+      },
+      {
+        "q": "Should I buy Telegram members?",
+        "a": "No. Bought members don't read, so your views per post look worse, and serious readers and advertisers notice that. We don't sell them."
+      }
+    ],
+    "related": [
+      {
+        "href": "/telegram-ads-cost-singapore/",
+        "kicker": "Prices",
+        "title": "Telegram ads cost in Singapore",
+        "description": "Ads, paid posts and agency fees side by side."
+      },
+      {
+        "href": "/telegram-ads-agency-singapore/",
+        "kicker": "Hiring",
+        "title": "Telegram ads agency for Singapore",
+        "description": "Three kinds of agency and what each one sells."
+      },
+      {
+        "href": "/telegram-channel-promotion/",
+        "kicker": "Service",
+        "title": "Telegram channel promotion",
+        "description": "How we grow channels in any country."
+      }
+    ]
+  },
+  {
+    "kind": "landing",
+    "metaLine": "Last updated: 31 Dec 2026 \u00b7 Teles Ads",
+    "relatedTitle": "Keep reading",
+    "pricing": false,
+    "cases": [],
+    "slug": "crypto-telegram-marketing-singapore",
+    "kicker": "Singapore \u00b7 Crypto",
+    "short": "Crypto marketing on Telegram, Singapore",
+    "title": "Crypto Marketing Agency for Telegram in Singapore",
+    "description": "Looking for a crypto marketing agency in Singapore? See which crypto projects may advertise there on Telegram, what it costs and what we can run.",
+    "h1": "Crypto marketing on Telegram in Singapore",
+    "intro": "In most countries the first question about a crypto campaign is the budget. In Singapore it is who you are. An exchange may hardly advertise to the public, while a news or learning community has more room. Find your row below before you ask any agency for a quote.",
+    "stats": [
+      {
+        "value": "0.47",
+        "label": "Gram per 1,000 views for crypto ads, all countries"
+      },
+      {
+        "value": "$1,000 to $25,000",
+        "label": "minimum project at Singapore crypto agencies"
+      },
+      {
+        "value": "2022",
+        "label": "MAS limits on public promotion since"
+      }
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "id": "who",
+        "n": 1,
+        "text": "Who may advertise crypto in Singapore?"
+      },
+      {
+        "type": "table",
+        "head": [
+          "You are",
+          "Ads to the public in Singapore",
+          "What we need from you"
+        ],
+        "rows": [
+          [
+            "An exchange, wallet or other token service",
+            "The Monetary Authority of Singapore (MAS) says you should not promote the service to the general public. Social media and influencers are included. Your own website, app and official accounts are the exception",
+            "Written legal advice, or we don't start"
+          ],
+          [
+            "A Singapore firm that only serves customers abroad",
+            "The ad itself may run elsewhere, but since 30 June 2025 you need a licence for the business. MAS says it will generally not issue one",
+            "Your licence or written legal advice"
+          ],
+          [
+            "A token project that is raising money",
+            "A token can count as an investment product, with its own rules on offers",
+            "Written legal advice, or we don't start"
+          ],
+          [
+            "A crypto news channel or learning community",
+            "More room, as long as you don't push people to a trading service or tell them what to buy",
+            "Your channel, and a list of everyone who pays you"
+          ],
+          [
+            "A company that builds software for other companies",
+            "You are not selling tokens to the public, so your ad can speak to developers and firms",
+            "What the product does, in two sentences"
+          ]
+        ],
+        "stack": true
+      },
+      {
+        "type": "p",
+        "text": "The table shows where the lines run. This is general information and not legal advice. Affiliate links matter here too: a \"news\" channel that is paid by an exchange for each sign-up is promoting that exchange."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://www.mas.gov.sg/news/media-releases/2022/mas-issues-guidelines-to-discourage-cryptocurrency-trading-by-general-public",
+            "text": "MAS on crypto promotion"
+          },
+          {
+            "href": "https://www.mas.gov.sg/news/media-releases/2025/mas-clarifies-regulatory-regime-for-digital-token-service-providers",
+            "text": "MAS on firms that serve customers abroad"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "cost",
+        "n": 2,
+        "text": "What it costs"
+      },
+      {
+        "type": "p",
+        "text": "Over all countries, crypto ads on Telegram cost 0.47 Gram per 1,000 views between 14 November and 12 December 2026, and 0.133 Gram per result. A result is a new channel member or a bot start, and bot starts are much cheaper, so expect to pay more for a channel member. The numbers come from ADSLY, a company that sells Telegram ad accounts and publishes what its own customers paid, so it is not a neutral source. Gram is the coin Telegram bills in, called Toncoin until June 2026."
+      },
+      {
+        "type": "p",
+        "text": "For crypto ads in Singapore alone, the same report counted only about 29,000 views. That is too few to plan on. For the work itself, eight Singapore agencies on Clutch list a minimum project between $1,000 and $25,000. Most of them offer PR, influencers and community work, not only Telegram."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://adsly.pro/guides/telegram-ads-prices-december-2026/",
+            "text": "December prices at the source"
+          },
+          {
+            "href": "https://clutch.co/sg/agencies/blockchain-marketing/crypto",
+            "text": "Crypto agencies in Singapore on Clutch"
+          },
+          {
+            "href": "/telegram-ads-cost-singapore/",
+            "text": "All Telegram costs in Singapore"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "ad",
+        "n": 3,
+        "text": "What the ad may look like"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "News community: \"Crypto news for Singapore with the source under every post. No tips and no exchange links.\" (90 characters)",
+          "Learning group: \"How wallets, fees and scams work, explained in plain English. Two short lessons a week, free.\" (93 characters)",
+          "Developer tool: \"One API for on-chain data on 12 networks. Docs and test keys in the channel.\" (76 characters)"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "These are examples. The number of networks, lessons and everything else has to be true for your project. Leave out prices of coins, returns and countdowns."
+      },
+      {
+        "type": "h2",
+        "id": "group",
+        "n": 4,
+        "text": "Protect the group before people arrive"
+      },
+      {
+        "type": "p",
+        "text": "New members of a crypto group quickly get private messages from fake admins. Set this up before the first ad:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "A pinned post with the names of the real admins and the line \"we never message you first\".",
+          "A bot that stops new accounts from posting links.",
+          "One official link list, on your website and in the channel.",
+          "Someone who is awake when Singapore is."
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "with-us",
+        "n": 5,
+        "text": "What Teles Ads does"
+      },
+      {
+        "type": "p",
+        "text": "We write and run the Telegram ads, test them against each other and show what each one brought. We have run ads for crypto signal channels, but the one campaign we can show with full numbers and cost is for a Forex channel: Forex Advance, a Forex channel on Telegram, went from 30.13K to 34.8K members in a 13-day campaign in September and October 2026, with Meta Ads and Telegram Ads together. The packages were worth $3,957."
+      },
+      {
+        "type": "p",
+        "text": "We work remotely and have no office in Singapore. We answer in English, and quotes are in US dollars. A 3-day test starts at $359, ad spend included. Longer packages cost $1,159 for two weeks, $1,399 for three weeks and $1,869 for a month, ad spend included. We promise no number of members."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "/crypto-ads/",
+            "text": "How we work with crypto projects"
+          },
+          {
+            "href": "/case-studies/",
+            "text": "Client results"
+          },
+          {
+            "href": "https://t.me/TeIeAd",
+            "text": "Message the team"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can crypto companies advertise in Singapore?",
+        "a": "MAS says providers of crypto payment token services should not promote them to the general public. They may use their own website, app and official social media accounts. News and education that don't promote such a service have more room."
+      },
+      {
+        "q": "Can I pay a Telegram influencer to promote my exchange in Singapore?",
+        "a": "The MAS guidelines name social media influencers as third parties that providers should not use for this. We don't take such a campaign without written legal advice from your side."
+      },
+      {
+        "q": "How do I choose a crypto marketing agency in Singapore?",
+        "a": "Ask what they turn down. An agency that never asks about your licence or your token is leaving that risk to you. Then ask for a dated result and for the split between fee and ad money."
+      },
+      {
+        "q": "Does it help to run the ads outside Singapore?",
+        "a": "It changes who sees the ad, not the rules for your company. A Singapore firm that serves only customers abroad has needed a licence since 30 June 2025."
+      }
+    ],
+    "related": [
+      {
+        "href": "/telegram-ads-singapore/",
+        "kicker": "Market",
+        "title": "Telegram ads in Singapore",
+        "description": "Who uses Telegram there and what MAS limits."
+      },
+      {
+        "href": "/telegram-ads-agency-singapore/",
+        "kicker": "Hiring",
+        "title": "Telegram ads agency for Singapore",
+        "description": "Three kinds of agency and what each one sells."
+      },
+      {
+        "href": "/crypto-ads/",
+        "kicker": "Service",
+        "title": "Crypto ads on Telegram",
+        "description": "What we do for crypto and Web3 projects."
+      }
+    ]
+  },
+  {
+    "kind": "landing",
+    "metaLine": "Last updated: 31 Dec 2026 \u00b7 Teles Ads",
+    "relatedTitle": "Keep reading",
+    "pricing": false,
+    "cases": [],
+    "slug": "forex-course-marketing-singapore",
+    "kicker": "Singapore \u00b7 Forex education",
+    "short": "Forex course marketing in Singapore",
+    "title": "Forex Course Marketing in Singapore: Get Students",
+    "description": "Teach Forex in Singapore and need students? How to use Telegram ads to fill a course: the free channel, the ad, the MAS line on advice and the maths.",
+    "h1": "How to get students for a Forex course in Singapore",
+    "intro": "People rarely buy a course from a stranger's ad. They join something free, watch you teach for a while and then decide. Telegram suits that well, because the free part and the sale can happen in one place. Here is the route from ad to enrolment, and the line you should not cross on the way.",
+    "stats": [
+      {
+        "value": "4",
+        "label": "steps from ad to student"
+      },
+      {
+        "value": "0.559",
+        "label": "Gram per result for Forex ads, all countries"
+      },
+      {
+        "value": "$359",
+        "label": "3-day test, ad spend included"
+      }
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "id": "route",
+        "n": 1,
+        "text": "The route from ad to student"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          "The ad invites people to a free lesson channel. It says what they will learn and nothing about earnings.",
+          "The pinned post shows who teaches, what the free lessons cover and when the next one is.",
+          "Two or three short lessons a week let people see how you explain things.",
+          "Once a week you invite them to the course, with the price, the dates and the refund terms in the post."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Telegram asks for clear terms whenever an ad or the channel behind it sells something. So the price belongs in the open, not in a private chat."
+      },
+      {
+        "type": "h2",
+        "id": "line",
+        "n": 2,
+        "text": "Teaching or advising? Know the line"
+      },
+      {
+        "type": "table",
+        "head": [
+          "What you say",
+          "How MAS may see it"
+        ],
+        "rows": [
+          [
+            "\"This is how a stop-loss works\"",
+            "General education"
+          ],
+          [
+            "\"Here is how the central bank meeting moved the Singapore dollar last week\"",
+            "Facts about the past, if you add no recommendation"
+          ],
+          [
+            "\"Buy EUR/USD at this level today\"",
+            "A recommendation. You may need a licence from the Monetary Authority of Singapore (MAS)"
+          ],
+          [
+            "\"With your savings, I would take this trade\"",
+            "Tailored to one person. You may need a licence"
+          ],
+          [
+            "\"Open an account with this broker and I will help you\"",
+            "You may be promoting a financial firm. Check that it is licensed and say that you are paid"
+          ]
+        ],
+        "stack": true
+      },
+      {
+        "type": "p",
+        "text": "The examples are ours, and MAS decides by what you really do. Its guide for content creators says you may need a licence if you recommend buying, selling or holding specific investment products, or fit your information to one person's situation. A \"not financial advice\" note does not protect you. This is general information and not legal advice."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://www.mas.gov.sg/-/media/content-creators/7-must-knows-when-sharing-financial-information-online.pdf",
+            "text": "MAS: 7 must-knows for content creators (PDF)"
+          },
+          {
+            "href": "https://www.mas.gov.sg/news/media-releases/2025/initiatives-to-promote-responsible-online-financial-content",
+            "text": "MAS on online financial content"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "maths",
+        "n": 3,
+        "text": "The maths, with invented numbers"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Step",
+          "Ad A: \"Learn Forex free\"",
+          "Ad B: \"Free weekly lesson on risk\""
+        ],
+        "rows": [
+          [
+            "Ad budget",
+            "500",
+            "500"
+          ],
+          [
+            "New channel members",
+            "800",
+            "500"
+          ],
+          [
+            "Watched two lessons",
+            "60",
+            "90"
+          ],
+          [
+            "Paid for the course",
+            "2",
+            "5"
+          ],
+          [
+            "Ad cost per student",
+            "250",
+            "100"
+          ]
+        ],
+        "stack": true
+      },
+      {
+        "type": "p",
+        "text": "Ad A looks better for a week. Ad B fills the class. That is why we count lessons watched and enrolments, and not only joins. For a price check: Forex and trading ads cost 0.559 Gram per result on average over all countries between 14 November and 12 December 2026, measured on 2,163 results (ADSLY, a seller of ad accounts). Gram is the coin Telegram bills in, called Toncoin until June 2026."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://adsly.pro/guides/telegram-ads-prices-december-2026/",
+            "text": "December prices at the source"
+          },
+          {
+            "href": "/telegram-ads-cost-singapore/",
+            "text": "Costs for Singapore"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "ads",
+        "n": 4,
+        "text": "Ad texts you can adapt"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Beginners: \"New to Forex? One short lesson every Tuesday on risk and order types. Free, in English, no signals.\" (99 characters)",
+          "Working people: \"Forex lessons for people with a day job. 15 minutes, twice a week, replay in the channel.\" (89 characters)",
+          "Live class: \"Free online class on reading the economic calendar. Date and sign-up in the pinned post.\" (88 characters)"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Use only what is true for your course. Leave out profit screenshots, students' earnings and \"last seats\" if there are seats left."
+      },
+      {
+        "type": "h2",
+        "id": "mistakes",
+        "n": 5,
+        "text": "Three mistakes that empty a class"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Sending people straight to a payment page. They don't know you yet.",
+          "Mixing beginners and signal hunters in one ad. The second group leaves when there are no signals.",
+          "Advertising in Singapore only. If your classes are online and in English, test Malaysia and the Philippines too, and check the rules in each country."
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "with-us",
+        "n": 6,
+        "text": "How we can help"
+      },
+      {
+        "type": "p",
+        "text": "We check your channel, write the ads and run them, and you see the numbers for each ad. We work remotely and have no office in Singapore. We answer in English, and quotes are in US dollars. A 3-day test costs $359, ad spend included. Longer packages cost $1,159 for two weeks, $1,399 for three weeks and $1,869 for a month, ad spend included. We promise no number of members."
+      },
+      {
+        "type": "p",
+        "text": "Forex Advance, a Forex channel on Telegram, went from 30.13K to 34.8K members in a 13-day campaign in September and October 2026, with Meta Ads and Telegram Ads together. The packages were worth $3,957. It was not recorded as a Singapore campaign, and we have no public case for a course yet."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "/work-forex-advance/",
+            "text": "See the Forex Advance campaign"
+          },
+          {
+            "href": "/forex-ads/",
+            "text": "Forex ads in any country"
+          },
+          {
+            "href": "https://t.me/TeIeAd",
+            "text": "Message the team"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can I advertise a Forex course in Singapore?",
+        "a": "General education is the easier case. Once you recommend specific trades or fit advice to one person, you may need a licence from MAS. Ask a Singapore lawyer if your course includes live trade calls."
+      },
+      {
+        "q": "How do I get students for a trading course?",
+        "a": "Offer something free first, like a weekly lesson on Telegram. Advertise the lesson and not the course, then invite the people who come back."
+      },
+      {
+        "q": "Is \"not financial advice\" enough in Singapore?",
+        "a": "No. MAS says such a disclaimer does not remove your liability. What counts is what you tell people to do."
+      },
+      {
+        "q": "Can I show my students' results in an ad?",
+        "a": "We advise against it. Telegram bans misleading claims and offers with guaranteed returns, and a screenshot of one good week suggests what others will earn. Show how you teach."
+      }
+    ],
+    "related": [
+      {
+        "href": "/telegram-channel-promotion-singapore/",
+        "kicker": "Growth",
+        "title": "Promote a channel in Singapore",
+        "description": "Paid posts or sponsored messages, and how to check a channel."
+      },
+      {
+        "href": "/telegram-ads-singapore/",
+        "kicker": "Market",
+        "title": "Telegram ads in Singapore",
+        "description": "Who uses Telegram there and what MAS limits."
+      },
+      {
+        "href": "/forex-ads/",
+        "kicker": "Service",
+        "title": "Forex ads on Telegram",
+        "description": "How we advertise Forex channels, in any country."
       }
     ]
   },
