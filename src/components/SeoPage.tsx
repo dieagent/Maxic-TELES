@@ -23,7 +23,7 @@ export type ContentPage = {
 
 const STICKER_R = [-5, 4, -3, 6];
 
-const URL_RE = /(\[[^\]]+\]\((?:\/|https:\/\/)[^\s)]*\)|https?:\/\/[^\s<")]+(?:\/[A-Za-z0-9._~\-\/#?=&%]*[^\s<").,;])?)/g;
+const URL_RE = /(\[[^\]]+\]\((?:\/|https:\/\/)[^\s)]*\)|https?:\/\/[^\s<")]*[^\s<").,;:])/g;
 /** Text with links: a bare address, or [words](address) for a link on words. */
 function Linked({ text }: { text: string }) {
   const parts = text.split(URL_RE);
