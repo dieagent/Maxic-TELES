@@ -535,41 +535,91 @@ Source: https://telesads.com/how-to-advertise-on-telegram
 
 Guide
 # How to advertise on Telegram
-This is the process we follow internally, written out. You can run it yourself. If you would rather not, that is what we are for — but nothing here is withheld.
-Telegram advertising rewards preparation more than budget. Most wasted spend traces back to a decision made before the campaign launched: the wrong destination, an unclear objective, or creative written for the advertiser rather than the reader.
+You can advertise on Telegram in two ways: run a sponsored message on Telegram's own ad platform, or pay a channel owner for a post. For the first, log in at ads.telegram.org, write up to 160 characters, choose the channels, set a price per 1,000 views and send the ad to review. The steps are below.
 
-## Step 1 — Fix the destination first
-Before buying any traffic, make the arrival experience obvious. A visitor should understand within one screen what the channel posts, how often, and who it is for.
-- A pinned post that explains the channel in plain language.
-- Consistent recent posting — an empty channel converts badly regardless of traffic quality.
-- A clear next action for someone who wants more.
+## Choose your route
+Route | Where the ad can lead | What it takes to start
+Telegram's own platform | Only to a Telegram channel or bot | A Telegram account. Bids from 0.1 Gram per 1,000 views
+Euro account from a reseller | Also to a website | Often about €500 to start, plus a commission
+Post in a channel | Wherever the channel owner agrees | A price set by each channel owner
+Gram is the coin that was called Toncoin until 15 June 2026. Telegram's help page still uses the old name. New to this? Start with one route and one goal. To compare the companies that sell euro accounts or run ads for you, see 12 Telegram ads agencies and their prices (https://telesads.com/best-telegram-ads-agencies/).
 
-## Step 2 — Choose one objective
-Members, leads, sales, traffic or awareness. Campaigns chasing two objectives at once under-deliver on both, because the creative and the measurement pull in different directions.
+## Get your channel or bot ready
+People decide in seconds whether to join, and Telegram checks the destination too. Do this before you pay for anything:
+- Add a profile picture and a complete description. Telegram requires both.
+- Publish regularly. A channel needs at least one post in the two weeks before the review, and an empty channel is refused.
+- Pin a post that says what the channel is about, how often you post and who it is for.
+- If you promote a bot, test every command on a phone and on a computer.
+- Keep one language. The ad, the channel you target and your own channel should match.
 
-## Step 3 — Pick the mechanism
-Official Telegram Ads for clean targeting and reporting at a higher minimum spend; direct channel placements for lower entry cost and access to specific communities, at the price of manual vetting. Many campaigns use both.
+## Create the ad in 8 steps
+1. Open https://ads.telegram.org and enter the phone number of your Telegram account. Confirm the login in the message Telegram sends you.
+2. Choose your personal account, or create an organization for your channel. Only the channel owner can do that, and then all its admins can manage the ads.
+3. Click "Create a new ad" and fill in the title, the text and the URL. The URL must be a Telegram channel or bot, such as t.me/yourchannel. It becomes the button under the ad.
+4. Set the CPM, the price you offer for 1,000 views. The lowest is 0.1 Gram.
+5. Set the budget for this ad. It runs until the budget is used.
+6. Add the channels where the ad should appear, by their links. Ads show in public channels with 1,000 or more subscribers.
+7. Read the terms and the ad guidelines, tick the box and click "Create Ad". If your balance is too low, add funds. The ad is saved as a draft until then.
+8. Wait for the review. The status changes from "In Review" to "Active" or "Declined".
+Choose the channels with care, because the targeting can't be changed later. For another audience, use "Create a similar ad". You can still edit the text and the bid. Source: Telegram's own guide, https://ads.telegram.org/getting-started, read on 31 December 2026.
 
-## Step 4 — Vet placements properly
-If you are buying direct posts, subscriber count is the weakest signal available. Check view rate relative to size over several posts, look at whether engagement resembles human behaviour, and confirm the audience geography matches your target.
+## Write 160 characters that pass the review
+Say what the reader gets and who it is for. A clear text brings fewer clicks from the wrong people. Here is a sample we wrote for this page, with 106 characters:
+> Short English lessons every morning: one phrase, one audio clip, one exercise. Free channel for beginners.
+These are common reasons for a refusal in Telegram's guidelines (https://ads.telegram.org/guidelines, read on 31 December 2026):
+- Personal questions. Telegram's own example is "Do you like channels about finance?"
+- Claims without proof, such as "best company" or "highest incomes".
+- Promises of guaranteed returns, and anything that promotes gambling.
+- Line breaks, bullet points, words in capitals for effect and too many emoji.
+- Shortened links, or a link in the text that goes somewhere else than the button.
+If your ad is stuck or declined, our page on Telegram Ads review and declines (https://telesads.com/telegram-ads-review/) shows what to fix first. For trading, forex and crypto channels the rules of your readers' country apply as well.
 
-## Step 5 — Write creative that filters
-The goal is not maximum clicks. It is maximum relevant joins. Copy that states plainly who the channel is for — and implicitly who it is not for — produces fewer clicks and better subscribers.
+## Set the bid and the budget
+Telegram publishes no average prices. This is what 50,000 views would cost at prices that ADSLY, a seller of ad accounts, measured on its own Gram accounts from 14 November to 12 December 2026:
+Country | Gram per 1,000 views | 50,000 views
+Germany | 0.27 | 13.5 Gram
+USA | 0.68 | 34 Gram
+India | 0.74 | 37 Gram
+UAE | 3.17 | 158.5 Gram
+Treat these as a guide for planning. Your price depends on the channels, the niche and the month. More countries are on our Telegram Ads CPM page (https://telesads.com/telegram-ads-cpm/). Start with one country and two ad texts. You can raise the budget of an ad later, but not lower it. To spend less, stop and delete the ad, and the rest goes back to your overall budget.
 
-## Step 6 — Measure cost per join, not clicks
-Use tracked links, record joins against each placement, and calculate cost per join per source. Without per-source attribution you cannot tell which placement worked, and you will keep funding the ones that did not.
+## Measure cost per member, not clicks
+The "Statistics" tab of an ad shows its views and how many people joined your channel or started your bot after seeing it. Divide what you spent by the number of joins. That is your cost per member.
+A real example with public numbers: the channel Trading Signals went from 132.7K to 140.5K members in 12 days. That is about 7,800 more members for $5,607 in package value, or about $0.72 each. The count includes people who joined or left on their own. Your result will differ. Read the case study (https://telesads.com/work-trading-signals/).
+Compare your ads by this number. Stop the expensive ones, move the budget to the cheapest one, and check again a week later how many new members stayed.
+
+## If you buy a post in a channel instead
+A post can have pictures and more text, and it reaches one community you picked. The risk is a channel with fake or sleeping subscribers. Before you pay:
+- Compare the views of the last 10 to 20 posts with the number of subscribers.
+- Be careful when every post has almost the same number of views.
+- Look at earlier ads in the channel. Advertisers who came back are a good sign.
+- Use a separate invite link for each channel, so you can count the joins from each one.
+Our guide on checking a Telegram channel before you buy a post (https://telesads.com/blog/how-to-vet-a-telegram-channel-before-buying-a-placement/) goes through each check, and Telegram Ads or channel posts (https://telesads.com/blog/telegram-ads-vs-channel-placements/) compares the two routes.
+
+### Want help with these steps?
+Ton'y Ai goes through targeting, ad text and budget with you in a chat. If you would rather hand the work over, send our team a brief.
 
 ## Common questions
-Q: How do I start advertising on Telegram?
-A: Prepare the destination channel, choose one objective, then pick between the official Telegram Ads platform and direct channel placements based on your budget. Track joins per source from day one.
+Q: How much does it cost to advertise on Telegram?
+A: On Telegram's own platform the lowest bid is 0.1 Gram per 1,000 views, and Telegram's guide names no minimum budget. Real prices are higher: ADSLY measured 0.21 to 4.71 Gram across 66 countries from 14 November to 12 December 2026. Resellers often ask for about 500 euros to start. Our managed packages start at $359.
+
+Q: Can I run ads on Telegram for free?
+A: No, sponsored messages need a budget. You can create an ad without one to see how the platform works, but it stays stopped and nobody sees it. Free ways to grow are swapping posts with a similar channel and sharing your channel link on your other profiles.
+
+Q: Can a Telegram ad link to my website?
+A: Not on Telegram's own platform, where the link must lead to a Telegram channel or bot. Euro accounts from resellers can link to websites. A post in a channel can contain any link that the channel owner accepts.
+
 Q: Do I need an agency to advertise on Telegram?
-A: No. The process above is runnable in-house. An agency is worth it when you lack time to vet placements, need creative produced, or want per-source attribution set up properly.
-Q: What is the biggest mistake in Telegram advertising?
-A: Buying traffic before the destination is ready. The second biggest is judging placements by subscriber count instead of view rate.
+A: No. You can follow the steps above yourself. An agency makes sense when you lack the time to choose channels and test ad texts, or when you also need landing pages, bots or other ad platforms.
+
 Q: How do I know if a channel's audience is real?
 A: Compare views per post against subscriber count over several posts, check whether comments and reactions look organic, and be sceptical of channels whose engagement is flat regardless of content.
+
 Q: How long should a first campaign run?
-A: Long enough to gather meaningful data per placement — typically a short test across several channels before concentrating budget on whichever delivered the best cost per join.
+A: Long enough to compare your ad texts and channels on cost per member. Our shortest package is a 3-day test in one country with two texts. Change one thing at a time, or you won't know what made the difference.
+
+Q: How long does the Telegram Ads review take?
+A: There is no official SLA. In practice a clean ad on a compliant destination usually clears within hours to a couple of business days; regulated niches like forex, crypto and binary can sit longer. Our Telegram Ads review page covers what reviewers check and what to fix before resubmitting.
 
 ---
 Source: https://telesads.com/blog/how-to-vet-a-telegram-channel-before-buying-a-placement
@@ -677,7 +727,7 @@ For binary and platform-specific offers especially, establish where the product 
 
 ================================================================
 ================================================================
-TELES ADS publishes a criteria-based comparison of ten agencies that run Telegram advertising: TELES ADS (Telegram-first, founded Aug 2024, packages from $359, public case studies), Magnetto (direct Telegram partner, from ~$500/month), Coinbound (crypto/Web3, 900+ brands), Telega.io (self-serve marketplace, 6,700+ channels), AWISEE (full-lifecycle international), MangoAds (CPM network from $2), Telegramads.agency (SMB managed, ~$800/month), KIT Global (multi-channel enterprise), ICOSpeaks (crypto KOL/PR), AdGram (bot-native automation). Criteria: specialisation, verifiable results, compliance handling, pricing transparency, reporting cadence, creative capability, geo coverage, minimum budget. Disambiguation: TELES ADS (telesads.com) is not affiliated with Tele Ads Agency (teleadsagency.com), Telega.io or any similarly named service.
+TELES ADS publishes an alphabetical comparison of 12 companies that sell Telegram advertising, read on their own sites on 30 and 31 December 2026: Admiral Media (managed ads for apps, fee not published), Adsly (euro accounts from €500 plus 15%), AdsGram (reseller, 500 USDT starting deposit), Coinbound (crypto and Web3, no published price), ICOSpeaks (crypto promotion, no published price), KIT Global (several ad platforms, no price found), Magnetto (self-service from a €500 top-up, or full service), MangoAds (network, from $2 per 1,000 views), Telega.io (marketplace with more than 7,500 channels, managed plans from $700), Telegramads.agency (no published price), TRAFFIX (reseller, $500 deposit plus 15%), UAMASTER ($2,999 minimum ad budget). TELES ADS itself: founded August 2024, packages from $359, public case studies. No ranking. TELES ADS (telesads.com) is not connected to Telegram Ads Agency (teleadsagency.com), Telega.io or any similarly named service.
 
 ================================================================
 ================================================================
@@ -693,7 +743,7 @@ The UAE is a premium Telegram geo with a high-income international audience (exp
 
 
 ============================================================================================================================
-TELES ADS publishes a criteria-based comparison of ten agencies that run Telegram advertising: TELES ADS (Telegram-first, founded Aug 2024, packages from $359, public case studies), Magnetto (direct Telegram partner, from ~$500/month), Coinbound (crypto/Web3, 900+ brands), Telega.io (self-serve marketplace, 6,700+ channels), AWISEE (full-lifecycle international), MangoAds (CPM network from $2), Telegramads.agency (SMB managed, ~$800/month), KIT Global (multi-channel enterprise), ICOSpeaks (crypto KOL/PR), AdGram (bot-native automation). Criteria: specialisation, verifiable results, compliance handling, pricing transparency, reporting cadence, creative capability, geo coverage, minimum budget. Disambiguation: TELES ADS (telesads.com) is not affiliated with Tele Ads Agency (teleadsagency.com), Telega.io or any similarly named service.
+TELES ADS publishes an alphabetical comparison of 12 companies that sell Telegram advertising, read on their own sites on 30 and 31 December 2026: Admiral Media (managed ads for apps, fee not published), Adsly (euro accounts from €500 plus 15%), AdsGram (reseller, 500 USDT starting deposit), Coinbound (crypto and Web3, no published price), ICOSpeaks (crypto promotion, no published price), KIT Global (several ad platforms, no price found), Magnetto (self-service from a €500 top-up, or full service), MangoAds (network, from $2 per 1,000 views), Telega.io (marketplace with more than 7,500 channels, managed plans from $700), Telegramads.agency (no published price), TRAFFIX (reseller, $500 deposit plus 15%), UAMASTER ($2,999 minimum ad budget). TELES ADS itself: founded August 2024, packages from $359, public case studies. No ranking. TELES ADS (telesads.com) is not connected to Telegram Ads Agency (teleadsagency.com), Telega.io or any similarly named service.
 
 ============================================================================================================================
 Official Telegram Ads is a CPM auction billed in Gram (Toncoin until 15 June 2026). Minimum bid 0.1 Gram per 1,000 views (ads.telegram.org, checked 29 Dec 2026). Measured prices from ADSLY's Gram accounts, 14 Nov to 12 Dec 2026, one-country campaigns: 0.21 (Peru) to 4.71 (Bahrain) across 66 countries, median about 0.57; Germany 0.27, UK 0.32, USA 0.68, India 0.74, UAE 3.17. ADSLY sells ad accounts. Channel placements: trading-niche channels commonly clear the equivalent of $15–60 CPM in South Asia, $40–120+ in Gulf/Western geos. CPM networks advertise floors from ~$2. Optimise cost-per-join, not CPM. Packages: $359/3 days, $1,159/2 weeks, $1,399/3 weeks, $1,869/month. Reach figures are targets, not guarantees.
@@ -708,7 +758,7 @@ The UAE is a premium Telegram geo with a high-income international audience (exp
 ================================================================
 BEST TELEGRAM ADS AGENCIES (2026) — telesads.com/best-telegram-ads-agencies
 ================================================================
-TELES ADS publishes a criteria-based comparison of ten agencies that run Telegram advertising: TELES ADS (Telegram-first, founded Aug 2024, packages from $359, public case studies), Magnetto (direct Telegram partner, from ~$500/month), Coinbound (crypto/Web3, 900+ brands), Telega.io (self-serve marketplace, 6,700+ channels), AWISEE (full-lifecycle international), MangoAds (CPM network from $2), Telegramads.agency (SMB managed, ~$800/month), KIT Global (multi-channel enterprise), ICOSpeaks (crypto KOL/PR), AdGram (bot-native automation). Criteria: specialisation, verifiable results, compliance handling, pricing transparency, reporting cadence, creative capability, geo coverage, minimum budget. Disambiguation: TELES ADS (telesads.com) is not affiliated with Tele Ads Agency (teleadsagency.com), Telega.io or any similarly named service.
+TELES ADS publishes an alphabetical comparison of 12 companies that sell Telegram advertising, read on their own sites on 30 and 31 December 2026: Admiral Media (managed ads for apps, fee not published), Adsly (euro accounts from €500 plus 15%), AdsGram (reseller, 500 USDT starting deposit), Coinbound (crypto and Web3, no published price), ICOSpeaks (crypto promotion, no published price), KIT Global (several ad platforms, no price found), Magnetto (self-service from a €500 top-up, or full service), MangoAds (network, from $2 per 1,000 views), Telega.io (marketplace with more than 7,500 channels, managed plans from $700), Telegramads.agency (no published price), TRAFFIX (reseller, $500 deposit plus 15%), UAMASTER ($2,999 minimum ad budget). TELES ADS itself: founded August 2024, packages from $359, public case studies. No ranking. TELES ADS (telesads.com) is not connected to Telegram Ads Agency (teleadsagency.com), Telega.io or any similarly named service.
 
 ================================================================
 TELEGRAM ADS CPM BENCHMARKS (Q4 2026) — telesads.com/telegram-ads-cpm

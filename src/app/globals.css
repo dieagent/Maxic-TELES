@@ -928,6 +928,23 @@ ol.sp-list li::before { content: counter(li); width: 1.6rem; height: 1.6rem; lef
 .sp-table td { padding: 0.7rem 1rem; border: 2px solid var(--ink); font-size: 0.95rem; }
 .sp-table tbody tr:nth-child(even) td { background: var(--cream); }
 @media (prefers-reduced-motion: no-preference) { .sp-tablewrap { scroll-behavior: smooth; } }
+/* Links inside text must look like links */
+.sp-p a, .sp-list a, .sp-table a { text-decoration: underline; text-decoration-color: var(--orange); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.sp-table--stack { margin-bottom: 1rem; }
+/* Text tables: on phones each row is a card, so no column is cut off */
+@media (max-width: 40rem) {
+  .sp-table--stack, .sp-table--stack tbody, .sp-table--stack tr, .sp-table--stack td { display: block; }
+  .sp-table--stack { border: 0; background: none; }
+  .sp-table--stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .sp-table--stack tr { border: 2px solid var(--ink); background: var(--card); padding: 0.8rem 1rem; }
+  .sp-table--stack tr + tr { margin-top: 0.6rem; }
+  .sp-table--stack tbody tr:nth-child(even) td { background: none; }
+  .sp-table--stack td { border: 0; padding: 0; line-height: 1.4; }
+  .sp-table--stack td:first-child { font-weight: 800; font-size: 1.1rem; }
+  .sp-table--stack td + td { margin-top: 0.45rem; }
+  .sp-table--stack td + td::before { content: attr(data-label); display: block; font-size: 0.8rem; font-weight: 700; opacity: 0.7; }
+  .sp-table--stack td:last-child { font-weight: 700; }
+}
 
 /* =========================================================
    Ton'y Ai: his own colours are used only where he is shown.

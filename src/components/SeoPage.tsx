@@ -11,7 +11,7 @@ export type Block =
   | { type: "pills" | "list"; ordered: boolean; items: string[] }
   | { type: "quote"; text: string }
   | { type: "links"; items: { href: string; text: string }[] }
-  | { type: "table"; head: string[]; rows: string[][] }
+  | { type: "table"; head: string[]; rows: string[][]; stack?: boolean }
   | { type: "bars"; title: string; series: string[]; unit: string; rows: (string | number)[][]; caption: string };
 
 export type ContentPage = {
@@ -23,13 +23,16 @@ export type ContentPage = {
 
 const STICKER_R = [-5, 4, -3, 6];
 
-const URL_RE = /(https?:\/\/[^\s<")]+(?:\/[A-Za-z0-9._~\-\/#?=&%]*[^\s<").,;])?)/g;
+const URL_RE = /(\[[^\]]+\]\((?:\/|https:\/\/)[^\s)]*\)|https?:\/\/[^\s<")]+(?:\/[A-Za-z0-9._~\-\/#?=&%]*[^\s<").,;])?)/g;
+/** Text with links: a bare address, or [words](address) for a link on words. */
 function Linked({ text }: { text: string }) {
   const parts = text.split(URL_RE);
   return (<>{parts.map((part, i) => {
-    if (/^https?:\/\//.test(part)) {
-      const ext = !part.startsWith("https://telesads.com");
-      return <a key={i} href={part} {...(ext ? { target: "_blank", rel: "noopener" } : {})}>{part}</a>;
+    const named = /^\[([^\]]+)\]\(([^)]+)\)$/.exec(part);
+    const href = named ? named[2] : part;
+    if (named || /^https?:\/\//.test(part)) {
+      const ext = !href.startsWith("/") && !href.startsWith("https://telesads.com");
+      return <a key={i} href={href} {...(ext ? { target: "_blank", rel: "noopener" } : {})}>{named ? named[1] : part}</a>;
     }
     return part;
   })}</>);
@@ -54,9 +57,9 @@ function BodyBlock({ b }: { b: Block }) {
     case "quote": return <blockquote className="sp-quote"><p>{b.text}</p></blockquote>;
     case "table": return (
       <figure className="sp-tablewrap">
-        <table className="sp-table">
-          <thead><tr>{b.head.map((h) => <th key={h}>{h}</th>)}</tr></thead>
-          <tbody>{b.rows.map((r, i) => <tr key={i}>{r.map((c, j) => <td key={j}>{c}</td>)}</tr>)}</tbody>
+        <table className={`sp-table${b.stack ? " sp-table--stack" : ""}`} role="table">
+          <thead role="rowgroup"><tr role="row">{b.head.map((h) => <th key={h} role="columnheader">{h}</th>)}</tr></thead>
+          <tbody role="rowgroup">{b.rows.map((r, i) => <tr key={i} role="row">{r.map((c, j) => <td key={j} role="cell" data-label={j ? b.head[j] : undefined}><Linked text={c} /></td>)}</tr>)}</tbody>
         </table>
       </figure>
     );
