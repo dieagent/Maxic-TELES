@@ -867,5 +867,5 @@ It works the other way too. The second Pocket Option Winners count was posted 51
 
 ## Where the numbers come from
 Every count is from a screenshot of the channel, shown at https://telesads.com/case-studies/ and read again for this page. Telegram rounds some counts, such as 132.7K, so those results are approximate. Five channels are a small group, and they are our own clients, so read this as our experience and not as a market average.
-Two more clients with several rounds are left out, because their second count starts lower than the first one ended. All 61 campaigns are in one table on our data site: https://telesads.org/results/
+Two more clients with several rounds are left out, because their second count starts lower than the first one ended. All 62 campaigns are in one table on our data site: https://telesads.org/results/
 Past results don't promise future ones. Trading channels must follow the rules of their readers' country, and nothing here is investment advice.

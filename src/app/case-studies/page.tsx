@@ -10,7 +10,7 @@ import { small } from "@/lib/small";
 import "./tcs.css";
 
 const title = "Case Studies | Telegram Channels Grown by TELES ADS";
-const description = "52 Telegram channels, 10.63M combined subscribers: before and after results for Quotex, Pocket Option Winners, Cointelegraph and more.";
+const description = "53 Telegram channels, 10.70M combined subscribers: before and after results for Quotex, Pocket Option Winners, Cointelegraph and more.";
 export const metadata = buildMetadata({ path: "/case-studies", title, description });
 
 // Server-rendered once: the agent build markup goes into the HTML a single
