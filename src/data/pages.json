@@ -4455,8 +4455,57 @@
       },
       {
         "type": "h2",
-        "id": "neighbours",
+        "id": "communities",
         "n": 6,
+        "text": "Do you run a trading community or a paid membership?"
+      },
+      {
+        "type": "p",
+        "text": "Then look at what members pay for. In the USA, whoever is paid to advise others on trading futures, options on futures, swaps or retail Forex counts as a commodity trading advisor and generally has to register."
+      },
+      {
+        "type": "table",
+        "head": [
+          "What members pay for",
+          "What to check before you advertise"
+        ],
+        "rows": [
+          [
+            "Lessons and a place to talk",
+            "Keep trade calls out of the paid part and out of the ad"
+          ],
+          [
+            "The same Forex or futures calls for everyone",
+            "There is an exemption for advice that is not tailored to a customer's account. Have a US lawyer confirm that it fits you"
+          ],
+          [
+            "Personal advice for each member",
+            "Expect to register. One exemption covers advice to 15 people or fewer in 12 months, if you do not present yourself to the public as an advisor"
+          ],
+          [
+            "Stock or crypto calls",
+            "Other rules apply. Ask before you spend"
+          ]
+        ],
+        "stack": true
+      },
+      {
+        "type": "p",
+        "text": "For the campaign itself, send people to a free public channel first and offer the membership there. Say what it costs and how to cancel before anyone pays, because Telegram wants the terms of paid products to be clear. Then count new paying members for each ad, not joins."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://www.nfa.futures.org/registration-membership/who-has-to-register/cta.html",
+            "text": "NFA: who has to register as an advisor"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "neighbours",
+        "n": 7,
         "text": "Is the USA the right first market?"
       },
       {
@@ -4505,7 +4554,7 @@
       {
         "type": "h2",
         "id": "first-test",
-        "n": 7,
+        "n": 8,
         "text": "A first test for the US market"
       },
       {
@@ -4522,7 +4571,7 @@
       {
         "type": "h2",
         "id": "with-us",
-        "n": 8,
+        "n": 9,
         "text": "Running a US campaign with Teles Ads"
       },
       {
@@ -4577,6 +4626,1138 @@
     "relatedTitle": "Keep reading",
     "pricing": false,
     "cases": []
+  },
+  {
+    "kind": "landing",
+    "metaLine": "Last updated: 31 Dec 2026 \u00b7 Teles Ads",
+    "relatedTitle": "Keep reading",
+    "pricing": false,
+    "cases": [],
+    "slug": "telegram-ads-agency-netherlands",
+    "kicker": "Netherlands \u00b7 Telegram Ads",
+    "short": "Telegram ads agency Netherlands",
+    "title": "Telegram Advertising Agency for Forex Owners, Netherlands",
+    "description": "Run a Forex community from the Netherlands and buy traffic across Europe? Measured Telegram ad prices in eight EU countries and one report by country.",
+    "h1": "Telegram advertising for Forex owners in the Netherlands",
+    "intro": "You run one or more trading communities from the Netherlands, your members live all over Europe, and you already spend real money on ads. What you need is not another channel. You need to see which country and which ad brings serious enquiries. That is what this page is about.",
+    "stats": [
+      {
+        "value": "8",
+        "label": "EU countries compared"
+      },
+      {
+        "value": "0.27",
+        "label": "Gram per 1,000 views in Germany"
+      },
+      {
+        "value": "$359",
+        "label": "3-day test, ad spend included"
+      }
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "id": "prices",
+        "n": 1,
+        "text": "What do Telegram ads cost across Europe?"
+      },
+      {
+        "type": "p",
+        "text": "Average prices from 14 November to 12 December 2026. The last column shows how far you can trust each one: the higher the share of the biggest advertiser, the more the price is the story of one campaign."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Readers in",
+          "Per 1,000 views",
+          "Per click",
+          "Biggest advertiser"
+        ],
+        "rows": [
+          [
+            "Germany",
+            "0.27 Gram",
+            "0.014 Gram",
+            "82%"
+          ],
+          [
+            "Sweden",
+            "0.35 Gram",
+            "0.030 Gram",
+            "72%"
+          ],
+          [
+            "Poland",
+            "0.35 Gram",
+            "0.059 Gram",
+            "94%"
+          ],
+          [
+            "France",
+            "0.42 Gram",
+            "0.025 Gram",
+            "97%"
+          ],
+          [
+            "Netherlands",
+            "0.51 Gram",
+            "0.038 Gram",
+            "97%"
+          ],
+          [
+            "Italy",
+            "0.53 Gram",
+            "0.046 Gram",
+            "74%"
+          ],
+          [
+            "Belgium",
+            "0.56 Gram",
+            "0.060 Gram",
+            "100%"
+          ],
+          [
+            "Spain",
+            "0.63 Gram",
+            "0.092 Gram",
+            "61%"
+          ]
+        ],
+        "stack": true
+      },
+      {
+        "type": "p",
+        "text": "Poland was measured on about 47,000 views and Belgium on about 15,000, too few to plan a budget on. The numbers come from ADSLY, a company that sells Telegram ad accounts and publishes what its own customers paid, so it is not a neutral source. Gram is the coin Telegram bills in, called Toncoin until June 2026."
+      },
+      {
+        "type": "p",
+        "text": "These are prices for all kinds of ads. Forex ads often cost more: across all countries, Forex and trading campaigns paid 1.64 Gram per 1,000 views and 0.152 Gram per click in the same weeks."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://adsly.pro/guides/telegram-ads-prices-december-2026/",
+            "text": "December prices at the source"
+          },
+          {
+            "href": "/telegram-ads-cpm/",
+            "text": "Prices in 66 countries"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "split",
+        "n": 2,
+        "text": "How to split one budget over several countries"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          "Start with the countries where you already have paying members, not with the cheapest views.",
+          "Give every country its own ad and its own count. A shared campaign hides which country worked.",
+          "Match the language. Telegram asks that the ad, the channel and the destination share one language, so an English community needs English ads in English-language channels.",
+          "Run the first round until each country has about 1,000 clicks. At the average price for Forex ads that is around 150 Gram per country.",
+          "Move money only after you have counted enquiries for a full week."
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "report",
+        "n": 3,
+        "text": "What the report should show"
+      },
+      {
+        "type": "p",
+        "text": "Ask any agency, us included, for one table like this. The numbers are invented:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Country and ad",
+          "Spent",
+          "New members",
+          "Enquiries in 7 days",
+          "Cost per enquiry"
+        ],
+        "rows": [
+          [
+            "Germany, ad 1",
+            "150 Gram",
+            "270",
+            "3",
+            "50 Gram"
+          ],
+          [
+            "Germany, ad 2",
+            "150 Gram",
+            "190",
+            "6",
+            "25 Gram"
+          ],
+          [
+            "Netherlands, ad 1",
+            "150 Gram",
+            "160",
+            "5",
+            "30 Gram"
+          ],
+          [
+            "Italy, ad 1",
+            "150 Gram",
+            "210",
+            "2",
+            "75 Gram"
+          ]
+        ],
+        "stack": true
+      },
+      {
+        "type": "p",
+        "text": "The first German ad brought the most members. The second one brought twice the enquiries for the same money. Telegram reports joins and bot starts for each ad. What people do after that is yours to count, in the same way for every country, and we help you set that up before the start."
+      },
+      {
+        "type": "h2",
+        "id": "rules",
+        "n": 4,
+        "text": "Your Dutch base and your readers' countries both matter"
+      },
+      {
+        "type": "p",
+        "text": "If you show ads to people in the Netherlands, know this first: investment firms may not pay you per client you bring in, and personal investment advice needs a licence. The AFM, the Dutch regulator, also tells creators not to refer people to firms without a Dutch licence. Each other country you target has its own rules. This is general information and not legal advice."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "/nl/finfluencer-regels-tradingcommunity/",
+            "text": "The AFM rules by situation (in Dutch)"
+          },
+          {
+            "href": "https://www.afm.nl/en/sector/themas/digitalisering/finfluencing",
+            "text": "The AFM on finfluencing (English)"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "agency",
+        "n": 5,
+        "text": "Five questions to ask a Telegram ads agency"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Is the ad money inside the price or on top of it?",
+          "Can I see a dated result from a Forex channel, with the start and end numbers?",
+          "Do I get numbers for each ad and each country?",
+          "Who writes the ad, and who approves it?",
+          "What do you refuse to advertise?"
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "with-us",
+        "n": 6,
+        "text": "Our answers"
+      },
+      {
+        "type": "p",
+        "text": "Ad spend is inside every package. Forex Advance, a Forex channel on Telegram, went from 30.13K to 34.8K members in a 13-day campaign in September and October 2026, with Meta Ads and Telegram Ads together. The packages were worth $3,957. It was not recorded as a Dutch campaign. You approve every ad before it runs. We turn down guaranteed profits and offers that cannot run legally."
+      },
+      {
+        "type": "p",
+        "text": "We work remotely and have no office in the Netherlands. We answer in English and Hindi. A managed 3-day test starts at $359. Longer packages cost $1,159 for two weeks, $1,399 for three weeks and $1,869 for a month, ad spend included. We promise no number of members."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "/work-forex-advance/",
+            "text": "See the Forex Advance campaign"
+          },
+          {
+            "href": "/telegram-ads-cost/",
+            "text": "What each package holds"
+          },
+          {
+            "href": "https://t.me/TeIeAd",
+            "text": "Message the team"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is there a Telegram advertising agency for the Netherlands?",
+        "a": "Teles Ads runs Telegram ads for clients in the Netherlands remotely, in English. We have no office there. A managed 3-day test starts at $359, ad spend included."
+      },
+      {
+        "q": "Which European country is the cheapest for Telegram ads?",
+        "a": "Of the eight EU countries on this page, Germany had the lowest price: 0.27 Gram per 1,000 views between 14 November and 12 December 2026. One advertiser made up 82% of those views, so test it before you count on it."
+      },
+      {
+        "q": "Can you run ads in Dutch?",
+        "a": "Yes, once you have approved the Dutch text. Our team does not answer in Dutch."
+      },
+      {
+        "q": "Can one campaign cover several EU countries?",
+        "a": "It can, but then you can't see which country worked. We set up a separate ad for each country."
+      }
+    ],
+    "related": [
+      {
+        "href": "/nl/adverteren-op-telegram/",
+        "kicker": "In Dutch",
+        "title": "Adverteren op Telegram",
+        "description": "Dutch prices, reach and rules, in Dutch."
+      },
+      {
+        "href": "/forex-ads/",
+        "kicker": "Forex",
+        "title": "Forex ads on Telegram",
+        "description": "How we advertise Forex channels, in any country."
+      },
+      {
+        "href": "/telegram-ads-agency-comparison/",
+        "kicker": "Agencies",
+        "title": "Agency comparison: the 5 checks",
+        "description": "How to compare offers before you pay."
+      }
+    ]
+  },
+  {
+    "kind": "landing",
+    "metaLine": "Last updated: 31 Dec 2026 \u00b7 Teles Ads",
+    "relatedTitle": "Keep reading",
+    "pricing": false,
+    "cases": [],
+    "slug": "telegram-advertising-uk",
+    "kicker": "UK \u00b7 Telegram Ads",
+    "short": "Telegram advertising in the UK",
+    "title": "Telegram Advertising UK for Trading Educators (2026)",
+    "description": "Telegram ads for UK trading educators and signal communities: measured prices, what the FCA rules on financial promotions mean, and how to compare agencies.",
+    "h1": "Telegram advertising in the UK for trading educators",
+    "intro": "You teach trading or run a signal community in the UK. Views on Telegram cost less here than in the USA or the UAE. The harder part is the law: many trading ads count as financial promotions, and those need approval before anyone sees them. Sort that out first, then buy views.",
+    "stats": [
+      {
+        "value": "0.32",
+        "label": "Gram per 1,000 UK views"
+      },
+      {
+        "value": "0.030",
+        "label": "Gram per click"
+      },
+      {
+        "value": "16.1%",
+        "label": "of UK internet users used Telegram last month"
+      }
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "id": "rules",
+        "n": 1,
+        "text": "Is your ad a financial promotion?"
+      },
+      {
+        "type": "p",
+        "text": "In the UK, an invitation or inducement to invest must be made or approved by a firm authorised by the Financial Conduct Authority (FCA). Doing it without approval is a crime with up to two years in prison, an unlimited fine or both. The rule also covers content from abroad that reaches people in the UK."
+      },
+      {
+        "type": "table",
+        "head": [
+          "What you advertise",
+          "What to settle first"
+        ],
+        "rows": [
+          [
+            "A course that explains how markets work",
+            "Keep trade calls and broker links out of the ad, the channel and the first message. Ask a UK adviser if you are unsure"
+          ],
+          [
+            "Trade signals or copy trading",
+            "Likely to need an authorised firm. Get written advice before you spend"
+          ],
+          [
+            "A link to a broker that pays you",
+            "This can be a promotion of the broker's product. The FCA's guidance covers affiliates and influencers by name"
+          ],
+          [
+            "A free webinar that ends in a broker sign-up",
+            "Look at the whole path, not only at the first ad"
+          ]
+        ],
+        "stack": true
+      },
+      {
+        "type": "p",
+        "text": "The FCA does act on this. On 20 February 2026 it reported that seven influencers were sentenced for unauthorised promotions of a foreign exchange trading scheme. This is general information and not legal advice."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://www.skadden.com/insights/publications/2026/10/social-media-meets-financial-regulation",
+            "text": "Skadden on UK and EU rules for social media"
+          },
+          {
+            "href": "https://www.fca.org.uk/news/press-releases/influencers-fined-issuing-unauthorised-financial-promotions",
+            "text": "FCA: influencers fined"
+          },
+          {
+            "href": "https://www.fca.org.uk/publication/finalised-guidance/fg24-1.pdf",
+            "text": "FCA guidance on social media promotions (pdf)"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "cost",
+        "n": 2,
+        "text": "What do Telegram ads cost in the UK?"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Window (2026)",
+          "Per 1,000 views",
+          "Click rate",
+          "Per click"
+        ],
+        "rows": [
+          [
+            "22 Aug to 3 Oct",
+            "0.27 Gram",
+            "3.03%",
+            "0.009 Gram"
+          ],
+          [
+            "14 Nov to 12 Dec",
+            "0.32 Gram",
+            "1.07%",
+            "0.030 Gram"
+          ]
+        ],
+        "stack": true
+      },
+      {
+        "type": "p",
+        "text": "A click cost about three times as much by December, mostly because fewer people clicked. The newer window covers 1.39 million views from 7 advertisers, and the biggest one made up 56%. The numbers come from ADSLY, a company that sells Telegram ad accounts and publishes what its own customers paid, so it is not a neutral source. Gram is the coin Telegram bills in, called Toncoin until June 2026."
+      },
+      {
+        "type": "p",
+        "text": "At the December price, 100 Gram buys about 312,000 UK views and around 3,300 clicks. Expect to pay more for trading ads: over all countries, Forex and trading campaigns paid 1.64 Gram per 1,000 views."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://adsly.pro/guides/telegram-ads-prices-december-2026/",
+            "text": "December prices at the source"
+          },
+          {
+            "href": "/telegram-ads-cpm/",
+            "text": "Prices in 66 countries"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "reach",
+        "n": 3,
+        "text": "Telegram is a niche in the UK, and that can help"
+      },
+      {
+        "type": "p",
+        "text": "In a GWI survey from the second quarter of 2026, 16.1% of UK internet users aged 16 and over said they had used Telegram in the past month. In the UAE it was 50.9%. So you will not reach everyone here. You can reach people who already read channels about markets, if you choose the topic and channels well."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://datareportal.com/reports/digital-2027-united-kingdom",
+            "text": "DataReportal: digital use in the UK"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "ads",
+        "n": 4,
+        "text": "Two ads that sell a lesson and not a profit"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "\"Weekly lesson on reading the economic calendar. Free in the channel. No signals and no broker links.\" (100 characters)",
+          "\"How we plan a London session, step by step, with last week's mistakes included. Education only, no trade calls.\" (111 characters)"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Telegram allows up to 160 characters. Both examples only work if the channel keeps the same promise. The words \"education only\" do not protect a channel that posts trade calls."
+      },
+      {
+        "type": "h2",
+        "id": "compare",
+        "n": 5,
+        "text": "How do I compare Telegram ads agencies for a UK course?"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Ask for",
+          "A good answer"
+        ],
+        "rows": [
+          [
+            "The price",
+            "One written total that says whether ad spend is included"
+          ],
+          [
+            "A past result",
+            "A dated case with start and end numbers, and what is missing from it"
+          ],
+          [
+            "Approval",
+            "You sign off every ad text before it runs"
+          ],
+          [
+            "Reporting",
+            "Course enquiries for each ad, not only new members"
+          ],
+          [
+            "The rules",
+            "They ask about the FCA before you do"
+          ]
+        ],
+        "stack": true
+      },
+      {
+        "type": "h2",
+        "id": "with-us",
+        "n": 6,
+        "text": "How Teles Ads answers"
+      },
+      {
+        "type": "p",
+        "text": "Our smallest package is a managed 3-day test for $359. Longer packages cost $1,159 for two weeks, $1,399 for three weeks and $1,869 for a month, ad spend included. We promise no number of members. We work remotely, quote in US dollars and have no office in the UK. We are not authorised by the FCA, so we cannot approve a financial promotion for you."
+      },
+      {
+        "type": "p",
+        "text": "Forex Advance, a Forex channel on Telegram, went from 30.13K to 34.8K members in a 13-day campaign in September and October 2026, with Meta Ads and Telegram Ads together. The packages were worth $3,957. It was not recorded as a UK campaign. We answer in English, and so does our Telegram bot."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "/work-forex-advance/",
+            "text": "See the Forex Advance campaign"
+          },
+          {
+            "href": "/telegram-ads-cost/",
+            "text": "What each package holds"
+          },
+          {
+            "href": "https://t.me/TeIeAd",
+            "text": "Message the team"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How much does Telegram advertising cost in the UK?",
+        "a": "1,000 UK views cost 0.32 Gram on average between 14 November and 12 December 2026, and a click 0.030 Gram (ADSLY, a seller of ad accounts). A managed 3-day test with Teles Ads starts at $359, ad spend included."
+      },
+      {
+        "q": "Can I advertise a Forex signals channel in the UK?",
+        "a": "Not without checking first. A trade signal can be a financial promotion, which has to be made or approved by an FCA-authorised firm. We do not run UK signal ads without that approval."
+      },
+      {
+        "q": "Does the FCA rule apply if I live outside the UK?",
+        "a": "It can. The rule also covers promotions from abroad that can have an effect in the UK."
+      },
+      {
+        "q": "Can Teles Ads approve my promotion?",
+        "a": "No. Only a suitable FCA-authorised firm can do that. We check the ad against Telegram's own rules."
+      }
+    ],
+    "related": [
+      {
+        "href": "/forex-ads/",
+        "kicker": "Forex",
+        "title": "Forex ads on Telegram",
+        "description": "How we advertise Forex channels, in any country."
+      },
+      {
+        "href": "/telegram-ads-agency-comparison/",
+        "kicker": "Agencies",
+        "title": "Agency comparison: the 5 checks",
+        "description": "How to compare offers before you pay."
+      },
+      {
+        "href": "/telegram-ads-usa/",
+        "kicker": "Market",
+        "title": "Telegram ads in the USA",
+        "description": "Prices and limits for the American market."
+      }
+    ]
+  },
+  {
+    "kind": "landing",
+    "metaLine": "Last updated: 31 Dec 2026 \u00b7 Teles Ads",
+    "relatedTitle": "Keep reading",
+    "pricing": false,
+    "cases": [],
+    "slug": "telegram-ads-forex-brokers-cyprus",
+    "kicker": "Cyprus \u00b7 Broker marketing",
+    "short": "Telegram ads for Forex brokers",
+    "title": "Telegram Ads for Forex Brokers in Cyprus: Supplier Guide",
+    "description": "For broker marketing teams in Limassol: how Telegram ads fit CySEC limits on CFD marketing, prices by target market and what to ask a media supplier.",
+    "h1": "Telegram ads for Forex brokers and their teams in Cyprus",
+    "intro": "You buy media for a broker in Cyprus. Your clients live in other countries, and compliance reads every line before it runs. This page gives you what you need for a supplier check: the limits from CySEC, prices by target market, two ad texts with a risk warning and what we can and cannot show you.",
+    "stats": [
+      {
+        "value": "160",
+        "label": "characters in a Telegram ad, risk warning included"
+      },
+      {
+        "value": "2",
+        "label": "advertisers measured in Cyprus itself"
+      },
+      {
+        "value": "$359",
+        "label": "3-day test, ad spend included"
+      }
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "id": "markets",
+        "n": 1,
+        "text": "Buy your target market, not Cyprus"
+      },
+      {
+        "type": "p",
+        "text": "Between 14 November and 12 December 2026 only 3,804 ad views were measured in Cyprus, from 2 advertisers. That is no basis for a price. What matters is where your clients are:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Readers in",
+          "Per 1,000 views",
+          "Per click",
+          "Biggest advertiser"
+        ],
+        "rows": [
+          [
+            "Germany",
+            "0.27 Gram",
+            "0.014 Gram",
+            "82%"
+          ],
+          [
+            "Italy",
+            "0.53 Gram",
+            "0.046 Gram",
+            "74%"
+          ],
+          [
+            "Spain",
+            "0.63 Gram",
+            "0.092 Gram",
+            "61%"
+          ],
+          [
+            "Singapore",
+            "0.32 Gram",
+            "0.005 Gram",
+            "74%"
+          ],
+          [
+            "UAE",
+            "3.17 Gram",
+            "0.179 Gram",
+            "27%"
+          ]
+        ],
+        "stack": true
+      },
+      {
+        "type": "p",
+        "text": "These are averages for all kinds of ads. Forex and trading campaigns over all countries paid 1.64 Gram per 1,000 views and 0.152 Gram per click. The numbers come from ADSLY, a company that sells Telegram ad accounts and publishes what its own customers paid, so it is not a neutral source. Gram is the coin Telegram bills in, called Toncoin until June 2026."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://adsly.pro/guides/telegram-ads-prices-december-2026/",
+            "text": "December prices at the source"
+          },
+          {
+            "href": "/telegram-ads-cpm/",
+            "text": "Prices in 66 countries"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "cysec",
+        "n": 2,
+        "text": "Which CySEC limits touch the ad?"
+      },
+      {
+        "type": "p",
+        "text": "CySEC's policy statement PS-04-2019 sets the limits for CFDs sold to retail clients. These parts reach your media plan:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Limit",
+          "What it means for a Telegram ad"
+        ],
+        "rows": [
+          [
+            "Leverage from 30:1 for major currency pairs down to 2:1 for crypto",
+            "No higher figure in the ad, the channel or the landing page"
+          ],
+          [
+            "No money or other benefits as an incentive to trade",
+            "No deposit bonus, no contest prize, no gift for signing up"
+          ],
+          [
+            "Risk warning with your own percentage of losing retail accounts",
+            "It has to be in the ad. A shorter version is allowed where characters are limited, if you link to the full warning. The percentage is updated every three months"
+          ],
+          [
+            "The rules apply directly and indirectly",
+            "Affiliates and channel owners who post for you are part of your marketing"
+          ]
+        ],
+        "stack": true
+      },
+      {
+        "type": "p",
+        "text": "In circular C574 of 19 May 2023, CySEC looked at how firms market through apps, social media and affiliates. The countries where you advertise can add their own rules. This is general information, and your compliance team decides."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://www.cysec.gov.cy/CMSPages/GetFile.aspx?guid=2489c262-ffc6-4f64-ab57-90667c953d45",
+            "text": "CySEC policy statement PS-04-2019 (pdf)"
+          },
+          {
+            "href": "https://www.cysec.gov.cy/CMSPages/GetFile.aspx?guid=40dc9aeb-52fb-41ab-82eb-f9ae94312e83",
+            "text": "CySEC circular C574 (pdf)"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "texts",
+        "n": 3,
+        "text": "Two ad texts with room for the warning"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "\"Compare spreads and fees before you open an account. 74% of retail CFD accounts lose money.\" (91 characters)",
+          "\"74% of retail CFD accounts lose money.\" takes 38 characters. That leaves 122 of the 160 for your own message."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The 74% is a placeholder. Use your firm's current figure. An ad from an account paid in Gram can open only a Telegram channel or bot, so the full warning has to be on that first screen. A euro account from a reseller can link to your website."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://ads.telegram.org/guidelines",
+            "text": "Telegram's ad rules"
+          },
+          {
+            "href": "/telegram-ads-review/",
+            "text": "Why Telegram declines ads"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "supplier",
+        "n": 4,
+        "text": "What to ask a Telegram media supplier"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Your question",
+          "Our answer"
+        ],
+        "rows": [
+          [
+            "What is in the price?",
+            "The packages below include the ad spend. For several markets you get a written quote"
+          ],
+          [
+            "Who approves the copy?",
+            "You do, in writing, before anything runs"
+          ],
+          [
+            "What can you report?",
+            "Views, clicks, joins or bot starts for each ad and country. Account openings and deposits come from your own system"
+          ],
+          [
+            "Do you have a broker case?",
+            "No published one. Our public cases are channels, not brokers"
+          ],
+          [
+            "Are you based in Cyprus?",
+            "No. We work remotely and answer in English"
+          ]
+        ],
+        "stack": true
+      },
+      {
+        "type": "h2",
+        "id": "work",
+        "n": 5,
+        "text": "A first round for one market"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          "You send the market, the approved claims and the current loss percentage.",
+          "We propose channels or topics and up to four ad texts.",
+          "Compliance approves or changes them.",
+          "The ads run for three days in one country.",
+          "You get the numbers for each ad and compare them with your own sign-up data."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The 3-day test costs $359. Longer packages cost $1,159 for two weeks, $1,399 for three weeks and $1,869 for a month, ad spend included. We promise no number of members."
+      },
+      {
+        "type": "p",
+        "text": "Forex Advance, a Forex channel on Telegram, went from 30.13K to 34.8K members in a 13-day campaign in September and October 2026, with Meta Ads and Telegram Ads together. The packages were worth $3,957. It shows how we run and report a campaign. It is not a result for a broker."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "/work-forex-advance/",
+            "text": "See the Forex Advance campaign"
+          },
+          {
+            "href": "/telegram-ads-cost/",
+            "text": "What each package holds"
+          },
+          {
+            "href": "https://t.me/TeIeAd",
+            "text": "Message the team"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can a CySEC-regulated broker advertise on Telegram?",
+        "a": "CySEC has limits on how CFDs are marketed, whatever the channel, and Telegram has its own review on top. The ad needs a risk warning, and bonuses or other incentives are not allowed for retail clients. Your compliance team has the last word."
+      },
+      {
+        "q": "Does a CFD risk warning fit in a Telegram ad?",
+        "a": "Yes. A short warning such as \"74% of retail CFD accounts lose money.\" takes 38 of the 160 characters. Use your own percentage and link to the full warning."
+      },
+      {
+        "q": "What does a Telegram ad cost for a broker?",
+        "a": "It depends on the target market. Forex and trading campaigns over all countries paid 1.64 Gram per 1,000 views on average between 14 November and 12 December 2026 (ADSLY, a seller of ad accounts)."
+      },
+      {
+        "q": "Do you work with affiliates and introducing brokers?",
+        "a": "Yes, if the broker allows the promotion and the ad follows the same rules. Under the CySEC measures, indirect marketing counts too."
+      }
+    ],
+    "related": [
+      {
+        "href": "/forex-ads/",
+        "kicker": "Forex",
+        "title": "Forex ads on Telegram",
+        "description": "How we advertise Forex channels, in any country."
+      },
+      {
+        "href": "/telegram-advertising-agency-uae/",
+        "kicker": "Market",
+        "title": "Telegram advertising in the UAE",
+        "description": "Prices and rules for the Emirates."
+      },
+      {
+        "href": "/telegram-ads-cpm/",
+        "kicker": "Benchmarks",
+        "title": "Telegram Ads CPM by country",
+        "description": "Measured prices per 1,000 views."
+      }
+    ]
+  },
+  {
+    "kind": "landing",
+    "metaLine": "Last updated: 31 Dec 2026 \u00b7 Teles Ads",
+    "relatedTitle": "Keep reading",
+    "pricing": false,
+    "cases": [],
+    "slug": "telegram-ads-singapore",
+    "kicker": "Singapore \u00b7 Telegram Ads",
+    "short": "Telegram ads in Singapore",
+    "title": "Telegram Ads in Singapore for Forex Education and Crypto",
+    "description": "Telegram ads in Singapore: half of internet users are on it, prices moved a lot in 2026, and MAS limits crypto and financial advice. What you can run.",
+    "h1": "Telegram ads in Singapore for Forex education and crypto",
+    "intro": "Half of Singapore's internet users are on Telegram, so your audience is easy to find. What you may say to them is the real question. A Forex course and a crypto community fall under different rules here, and one of them can hardly advertise to the public at all.",
+    "stats": [
+      {
+        "value": "50.2%",
+        "label": "of internet users used Telegram last month"
+      },
+      {
+        "value": "0.32",
+        "label": "Gram per 1,000 views"
+      },
+      {
+        "value": "74%",
+        "label": "of those views from one advertiser"
+      }
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "id": "offer",
+        "n": 1,
+        "text": "What can you advertise in Singapore?"
+      },
+      {
+        "type": "table",
+        "head": [
+          "You run",
+          "What to know"
+        ],
+        "rows": [
+          [
+            "A Forex course or lesson channel",
+            "General education is the safest offer. Advice on what to buy or sell can need a licence. The Monetary Authority of Singapore (MAS) says that people who keep giving financial advice without one will face enforcement action"
+          ],
+          [
+            "A signal group",
+            "Treat it as possible financial advice and ask a Singapore lawyer first. MAS said in September 2025 that it would send advisory letters to five content creators"
+          ],
+          [
+            "A crypto news or learning community",
+            "Keep it to news and learning, with no push to a trading service"
+          ],
+          [
+            "A crypto exchange or token service",
+            "MAS guidelines from 2022 say that providers should not promote their services to the general public, and that includes social media and influencers. Their own site, app and official accounts are the exception"
+          ]
+        ],
+        "stack": true
+      },
+      {
+        "type": "p",
+        "text": "Since 25 March 2026, MAS also has guidelines on digital advertising. They apply to financial institutions and to third parties they appoint, content creators included. So if a broker or bank pays you, expect it to check your posts. This is general information and not legal advice."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://www.mas.gov.sg/news/media-releases/2025/initiatives-to-promote-responsible-online-financial-content",
+            "text": "MAS on online financial content"
+          },
+          {
+            "href": "https://www.mas.gov.sg/news/media-releases/2022/mas-issues-guidelines-to-discourage-cryptocurrency-trading-by-general-public",
+            "text": "MAS on crypto promotion"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "cost",
+        "n": 2,
+        "text": "What do Telegram ads cost in Singapore?"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Window (2026)",
+          "Per 1,000 views",
+          "Click rate",
+          "Per click"
+        ],
+        "rows": [
+          [
+            "22 Aug to 16 Oct",
+            "1.32 Gram",
+            "2.16%",
+            "0.061 Gram"
+          ],
+          [
+            "14 Nov to 12 Dec",
+            "0.32 Gram",
+            "5.94%",
+            "0.005 Gram"
+          ]
+        ],
+        "stack": true
+      },
+      {
+        "type": "p",
+        "text": "Do not plan with the lower price alone. The newer window covers 920,943 views from 5 advertisers, and one of them made up 74%. A click rate of almost 6% is far above most countries, so it probably says more about that one campaign than about Singapore. The numbers come from ADSLY, a company that sells Telegram ad accounts and publishes what its own customers paid, so it is not a neutral source. Gram is the coin Telegram bills in, called Toncoin until June 2026."
+      },
+      {
+        "type": "p",
+        "text": "A careful plan uses both rows: 1,000 clicks cost 5 Gram at one price and 61 Gram at the other."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://adsly.pro/guides/telegram-ads-prices-december-2026/",
+            "text": "December prices at the source"
+          },
+          {
+            "href": "/telegram-ads-cpm/",
+            "text": "Prices in 66 countries"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "reach",
+        "n": 3,
+        "text": "Many users, small country"
+      },
+      {
+        "type": "p",
+        "text": "In a GWI survey from the second quarter of 2026, 50.2% of internet users aged 16 and over in Singapore said they had used Telegram in the past month. That is about the same share as in the UAE and three times the UK. But the country is small. With a narrow topic, the same people soon see your ad again, so change the ad text often and stop when the clicks fall."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://datareportal.com/reports/digital-2027-singapore",
+            "text": "DataReportal: digital use in Singapore"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "ads",
+        "n": 4,
+        "text": "Two ads for two communities"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Forex lessons: \"Weekly lesson on reading the economic calendar. Free in the channel. No signals and no broker links.\" (100 characters)",
+          "Crypto news: \"Crypto news for Singapore with the source under every post. No tips and no exchange links.\" (90 characters)"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Telegram allows 160 characters and checks each ad itself. Write only what your channel really does."
+      },
+      {
+        "type": "h2",
+        "id": "test",
+        "n": 5,
+        "text": "A first test in three steps"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          "Choose one audience. Forex learners and crypto readers need separate ads and separate channels.",
+          "Run two ad texts in English for three days with the same budget.",
+          "After a week, count who stayed and who asked about the course. Then decide if Singapore alone is big enough or if you add another country."
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "with-us",
+        "n": 6,
+        "text": "Working with Teles Ads"
+      },
+      {
+        "type": "p",
+        "text": "We work remotely and have no office in Singapore. We answer in English, and quotes are in US dollars. A managed 3-day test starts at $359. Longer packages cost $1,159 for two weeks, $1,399 for three weeks and $1,869 for a month, ad spend included. We promise no number of members."
+      },
+      {
+        "type": "p",
+        "text": "Forex Advance, a Forex channel on Telegram, went from 30.13K to 34.8K members in a 13-day campaign in September and October 2026, with Meta Ads and Telegram Ads together. The packages were worth $3,957. It was not recorded as a Singapore campaign."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "/work-forex-advance/",
+            "text": "See the Forex Advance campaign"
+          },
+          {
+            "href": "/crypto-ads/",
+            "text": "How we advertise crypto communities"
+          },
+          {
+            "href": "https://t.me/TeIeAd",
+            "text": "Message the team"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How much do Telegram ads cost in Singapore?",
+        "a": "Between 14 November and 12 December 2026, 1,000 views cost 0.32 Gram on average. From late August to mid October it was 1.32 Gram (ADSLY, a seller of ad accounts). One advertiser made up 74% of the newer views, so test before you plan."
+      },
+      {
+        "q": "Can I advertise a crypto exchange on Telegram in Singapore?",
+        "a": "Guidelines from MAS say that crypto service providers should not promote their services to the general public. We do not take on such a campaign without written legal advice from your side."
+      },
+      {
+        "q": "Can I advertise a Forex course in Singapore?",
+        "a": "A course that teaches how markets work is the easier case. Once you tell people what to buy or sell, you may be giving financial advice, and that can need a licence."
+      },
+      {
+        "q": "Which language should the ad use?",
+        "a": "The language of your channel. Telegram asks that the ad, the channel and the destination match."
+      }
+    ],
+    "related": [
+      {
+        "href": "/crypto-ads/",
+        "kicker": "Crypto",
+        "title": "Crypto ads on Telegram",
+        "description": "What Telegram allows for crypto projects."
+      },
+      {
+        "href": "/forex-ads/",
+        "kicker": "Forex",
+        "title": "Forex ads on Telegram",
+        "description": "How we advertise Forex channels, in any country."
+      },
+      {
+        "href": "/telegram-ads-cpm/",
+        "kicker": "Benchmarks",
+        "title": "Telegram Ads CPM by country",
+        "description": "Measured prices per 1,000 views."
+      }
+    ]
   },
   {
     "slug": "best-telegram-ads-agencies",

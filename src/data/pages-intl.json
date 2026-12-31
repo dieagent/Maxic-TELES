@@ -1062,22 +1062,573 @@
   "relatedTitle": "Lees verder",
   "related": [
    {
-    "href": "/telegram-ads-cpm/",
-    "kicker": "Prijzen · Engels",
-    "title": "Telegram Ads per land",
-    "description": "Gemeten prijzen per 1.000 weergaven in 66 landen."
+    "href": "/nl/telegram-kanaal-laten-groeien/",
+    "kicker": "Groei",
+    "title": "Je kanaal laten groeien",
+    "description": "Wat een nieuw lid kost en hoe je meet wie blijft."
    },
    {
-    "href": "/forex-ads/",
-    "kicker": "Forex · Engels",
-    "title": "Adverteren voor forexkanalen",
-    "description": "Hoe wij forexkanalen op Telegram laten groeien."
+    "href": "/nl/finfluencer-regels-tradingcommunity/",
+    "kicker": "Regels",
+    "title": "AFM-regels voor je community",
+    "description": "Wat je mag zeggen en hoe je betaald mag worden."
    },
    {
     "href": "/case-studies/",
     "kicker": "Resultaten · Engels",
     "title": "Klantcases",
     "description": "Ledenaantallen voor en na een campagne, met schermafbeeldingen."
+   }
+  ],
+  "date": null,
+  "cases": [],
+  "pricing": false
+ },
+ {
+  "lang": "nl",
+  "dir": "nl",
+  "slug": "telegram-kanaal-laten-groeien",
+  "kind": "landing",
+  "kicker": "Nederland · Meer leden",
+  "short": "Telegram-kanaal laten groeien",
+  "title": "Telegram-kanaal laten groeien: wat een nieuw lid kost",
+  "description": "Hoe je een Telegram-kanaal over trading laat groeien: de gemeten prijs per nieuw lid, vier manieren naast elkaar en waarom gekochte leden je niets opleveren.",
+  "metaLine": "Bijgewerkt op 31 december 2026 · Teles Ads",
+  "h1": "Je Telegram-kanaal laten groeien met echte leden",
+  "intro": "Je tradingkanaal loopt, maar er komen te weinig nieuwe leden bij. Je kunt ruilen met andere kanalen, Premium weggeven of adverteren. Hier zie je wat elke manier vraagt, wat een lid via advertenties gemiddeld kostte en hoe je controleert of die leden blijven.",
+  "stats": [
+   {
+    "value": "0,576",
+    "label": "Gram per nieuw kanaallid"
+   },
+   {
+    "value": "105.017",
+    "label": "leden in die meting"
+   },
+   {
+    "value": "13 dagen",
+    "label": "campagne van Forex Advance"
+   }
+  ],
+  "body": [
+   {
+    "type": "h2",
+    "id": "prijs",
+    "n": 1,
+    "text": "Wat kost een nieuw lid via Telegram Ads?"
+   },
+   {
+    "type": "table",
+    "head": [
+     "Advertenties, 14 nov t/m 12 dec 2026",
+     "Gemiddelde prijs",
+     "Aantal in de meting"
+    ],
+    "rows": [
+     [
+      "Naar een kanaal, alle onderwerpen",
+      "0,576 Gram per nieuw lid",
+      "105.017 leden"
+     ],
+     [
+      "Forex en trading, alle bestemmingen",
+      "0,559 Gram per resultaat",
+      "2.163 resultaten"
+     ]
+    ],
+    "stack": true
+   },
+   {
+    "type": "p",
+    "text": "Een resultaat is wat Telegram telt: een nieuw lid bij een kanaal of een start bij een bot. De cijfers gaan over campagnes in alle landen samen en komen van ADSLY, een bedrijf dat advertentieaccounts verkoopt. Een aparte prijs per nieuw lid voor Nederland hebben we niet gevonden. Gram is de munt waarin Telegram afrekent en heette tot juni 2026 Toncoin."
+   },
+   {
+    "type": "p",
+    "text": "Een rekenvoorbeeld: met 1.000 Gram kom je tegen dat gemiddelde op ongeveer 1.700 nieuwe leden. Dat is geen belofte. Jouw prijs hangt af van het land, de advertentie en wat mensen zien als ze je kanaal openen."
+   },
+   {
+    "type": "links",
+    "items": [
+     {
+      "href": "https://adsly.pro/guides/telegram-ads-prices-december-2026/",
+      "text": "De meting bij de bron (Engels)"
+     },
+     {
+      "href": "/nl/adverteren-op-telegram/",
+      "text": "Prijzen voor Nederland en de buurlanden"
+     }
+    ]
+   },
+   {
+    "type": "h2",
+    "id": "manieren",
+    "n": 2,
+    "text": "Vier manieren om leden te krijgen"
+   },
+   {
+    "type": "table",
+    "head": [
+     "Manier",
+     "Wat je ervoor doet",
+     "Waar je op let"
+    ],
+    "rows": [
+     [
+      "Ruilen met andere kanalen",
+      "Je noemt elkaar in een bericht",
+      "Vergelijk het aantal weergaven per bericht, niet het aantal leden"
+     ],
+     [
+      "Premium weggeven",
+      "Je betaalt vooraf voor Telegram Premium en Telegram trekt de winnaars. Je kunt alleen nieuwe leden of bepaalde landen laten meedoen",
+      "Mensen komen voor de prijs. Kijk na twee weken wie er nog is"
+     ],
+     [
+      "Telegram Ads",
+      "Je betaalt per 1.000 weergaven en kiest landen, onderwerpen of kanalen",
+      "Tel aanvragen per advertentie, niet alleen leden"
+     ],
+     [
+      "Leden kopen",
+      "Je betaalt voor een aantal",
+      "Een hoger getal zonder lezers. Wij doen dit niet"
+     ]
+    ],
+    "stack": true
+   },
+   {
+    "type": "links",
+    "items": [
+     {
+      "href": "https://telegram.org/blog/giveaways/nl?ln=a",
+      "text": "Telegram over weggeefacties"
+     }
+    ]
+   },
+   {
+    "type": "h2",
+    "id": "eerst",
+    "n": 3,
+    "text": "Eerst het kanaal, dan het budget"
+   },
+   {
+    "type": "p",
+    "text": "Een advertentie brengt iemand tot je kanaal. Daarna beslist die persoon binnen een paar seconden. Loop dit na voordat je betaalt:"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     "De omschrijving zegt voor wie het kanaal is en wat je er krijgt.",
+     "Er staat één bericht vast met uitleg, wie je bent en de volgende stap.",
+     "De laatste berichten zijn recent. Telegram wil bij een advertentie een foto, een omschrijving en een bericht van de afgelopen twee weken zien.",
+     "Nergens staat gegarandeerde winst. Dat mag niet van Telegram, en in Nederland kan het ook problemen geven met de AFM."
+    ]
+   },
+   {
+    "type": "h2",
+    "id": "blijven",
+    "n": 4,
+    "text": "Waarom een goedkoop lid duur kan zijn"
+   },
+   {
+    "type": "p",
+    "text": "Twee advertenties met hetzelfde budget. Dit is een verzonnen voorbeeld:"
+   },
+   {
+    "type": "table",
+    "head": [
+     "Advertentie",
+     "A",
+     "B"
+    ],
+    "rows": [
+     [
+      "Uitgegeven",
+      "300 Gram",
+      "300 Gram"
+     ],
+     [
+      "Nieuwe leden",
+      "600",
+      "400"
+     ],
+     [
+      "Nog lid na 14 dagen",
+      "240",
+      "320"
+     ],
+     [
+      "Prijs per nieuw lid",
+      "0,50 Gram",
+      "0,75 Gram"
+     ],
+     [
+      "Prijs per blijver",
+      "1,25 Gram",
+      "0,94 Gram"
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Advertentie A lijkt de winnaar tot je na twee weken opnieuw telt. Meet daarom op dag 1 en op dag 14, en gebruik per advertentie een eigen telling."
+   },
+   {
+    "type": "h2",
+    "id": "voorbeeld",
+    "n": 5,
+    "text": "Een echt voorbeeld: Forex Advance"
+   },
+   {
+    "type": "p",
+    "text": "Dit forexkanaal ging in september en oktober 2026 in 13 dagen van 30.130 naar 34.800 leden, met Meta Ads en Telegram Ads samen. De pakketten waren samen 3.957 dollar waard. Het was geen campagne die als Nederlands is vastgelegd, dus zie het als voorbeeld van ons werk en niet als prijs voor Nederland."
+   },
+   {
+    "type": "links",
+    "items": [
+     {
+      "href": "/work-forex-advance/",
+      "text": "De campagne met schermafbeeldingen (Engels)"
+     },
+     {
+      "href": "/case-studies/",
+      "text": "Alle klantcases (Engels)"
+     }
+    ]
+   },
+   {
+    "type": "h2",
+    "id": "samen",
+    "n": 6,
+    "text": "Laten doen of zelf doen?"
+   },
+   {
+    "type": "p",
+    "text": "Een ruil of weggeefactie kun je zelf regelen. Wil je in meer landen adverteren en per land zien wat het oplevert, dan kunnen wij dat overnemen. Een begeleide test van 3 dagen begint bij 359 dollar, een maand kost 1.869 dollar. Het advertentiebudget zit in de prijs. We antwoorden in het Engels, en een Nederlandse advertentie keur je zelf goed."
+   },
+   {
+    "type": "links",
+    "items": [
+     {
+      "href": "https://t.me/TeIeAd",
+      "text": "Stuur ons een bericht in het Engels"
+     },
+     {
+      "href": "/telegram-ads-cost/",
+      "text": "Alle pakketten (Engels)"
+     }
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Hoe krijg ik meer leden in mijn Telegram-kanaal?",
+    "a": "Zorg eerst voor een duidelijke omschrijving en een vastgezet bericht. Ruil daarna met kanalen van dezelfde grootte, houd een weggeefactie of adverteer. Vergelijk na twee weken hoeveel leden er per manier zijn gebleven."
+   },
+   {
+    "q": "Wat kost een nieuw lid via Telegram Ads?",
+    "a": "Gemiddeld 0,576 Gram, gemeten bij 105.017 nieuwe leden in alle landen samen van 14 november tot en met 12 december 2026 (ADSLY, een verkoper van advertentieaccounts). Een aparte prijs voor Nederland is er niet."
+   },
+   {
+    "q": "Is leden kopen een goed idee?",
+    "a": "Nee. Je ledenaantal stijgt, maar je weergaven en aanvragen niet. Een serieuze klant of adverteerder ziet dat meteen aan het aantal weergaven per bericht."
+   },
+   {
+    "q": "Garanderen jullie een aantal leden?",
+    "a": "Nee. We spreken vooraf af wat we tellen en laten per advertentie zien wat het heeft opgeleverd."
+   }
+  ],
+  "relatedTitle": "Lees verder",
+  "related": [
+   {
+    "href": "/nl/adverteren-op-telegram/",
+    "kicker": "Kosten",
+    "title": "Adverteren op Telegram",
+    "description": "Prijzen voor Nederland, Duitsland en het Verenigd Koninkrijk."
+   },
+   {
+    "href": "/nl/finfluencer-regels-tradingcommunity/",
+    "kicker": "Regels",
+    "title": "AFM-regels voor je community",
+    "description": "Wat je mag zeggen en hoe je betaald mag worden."
+   },
+   {
+    "href": "/forex-ads/",
+    "kicker": "Forex · Engels",
+    "title": "Adverteren voor forexkanalen",
+    "description": "Hoe wij forexkanalen op Telegram laten groeien."
+   }
+  ],
+  "date": null,
+  "cases": [],
+  "pricing": false
+ },
+ {
+  "lang": "nl",
+  "dir": "nl",
+  "slug": "finfluencer-regels-tradingcommunity",
+  "kind": "landing",
+  "kicker": "Nederland · AFM-regels",
+  "short": "Finfluencer regels",
+  "title": "Finfluencer regels van de AFM voor je tradingcommunity",
+  "description": "Mag je tradesignalen delen, geld krijgen van een broker of adverteren voor je tradingcommunity? De regels van de AFM per situatie, met een controlelijst.",
+  "metaLine": "Bijgewerkt op 31 december 2026 · Teles Ads",
+  "h1": "Finfluencer regels voor je tradingcommunity",
+  "intro": "Je hebt een tradingcommunity en wilt adverteren. Dan kijken nieuwe leden mee, en misschien ook de AFM. Dit is onze samenvatting van wat de toezichthouder zelf schrijft, gesorteerd op wat je in een kanaal echt doet. Wij zijn een advertentiebureau en geen juristen.",
+  "stats": [
+   {
+    "value": "0",
+    "label": "euro per klant mag een broker je betalen"
+   },
+   {
+    "value": "€ 300.000",
+    "label": "boete voor onduidelijke risico-informatie"
+   },
+   {
+    "value": "3",
+    "label": "soorten berichten met eigen regels"
+   }
+  ],
+  "body": [
+   {
+    "type": "h2",
+    "id": "berichten",
+    "n": 1,
+    "text": "Uitleg, aanbeveling of advies?"
+   },
+   {
+    "type": "p",
+    "text": "Wat je in je kanaal zet, bepaalt welke regels gelden. De naam die je er zelf aan geeft, telt niet."
+   },
+   {
+    "type": "table",
+    "head": [
+     "Je deelt",
+     "Zo ziet de AFM het",
+     "Wat je moet doen"
+    ],
+    "rows": [
+     [
+      "Uitleg over hoe een order of een grafiek werkt",
+      "Algemene informatie",
+      "Blijf bij uitleg. Volgens de Europese toezichthouder ESMA kan cursusmateriaal soms toch als advies tellen"
+     ],
+     [
+      "Je mening over de koers van een product, zoals een signaal voor iedereen",
+      "Dit kan een beleggingsaanbeveling zijn",
+      "Laat zien wie je bent, onderbouw je mening, scheid feiten van meningen en meld je eigen belang"
+     ],
+     [
+      "Een antwoord op maat voor één lid",
+      "Beleggingsadvies",
+      "Alleen met een vergunning. Dat geldt ook in vragenrondes en besloten cursussen"
+     ]
+    ],
+    "stack": true
+   },
+   {
+    "type": "p",
+    "text": "De zin \"dit is geen beleggingsadvies\" lost dat niet op. Een anoniem kanaal dat aanbevelingen doet, voldoet ook niet, want de identiteit van de afzender moet bekend zijn."
+   },
+   {
+    "type": "h2",
+    "id": "broker",
+    "n": 2,
+    "text": "Mag een broker je betalen?"
+   },
+   {
+    "type": "table",
+    "head": [
+     "Vergoeding",
+     "Mag dat in Nederland?"
+    ],
+    "rows": [
+     [
+      "Een bedrag per nieuwe klant",
+      "Nee. Beleggingsondernemingen mogen dat niet betalen vanwege het provisieverbod"
+     ],
+     [
+      "Een bedrag per persoon die aan de aanmelding begint",
+      "Nee. Ook dat is volgens de AFM al provisie"
+     ],
+     [
+      "Een vast bedrag voor reclame",
+      "Ja, als je de reclameregels volgt"
+     ],
+     [
+      "Verwijzen naar een partij zonder Nederlandse vergunning",
+      "De AFM zegt: niet doen. Controleer de naam eerst in het register van de AFM"
+     ]
+    ],
+    "stack": true
+   },
+   {
+    "type": "p",
+    "text": "Leeft je community nu van een vergoeding per aangemelde klant, regel dat dan voordat je in Nederland adverteert. Anders betaal je voor bereik dat je verdienmodel onder de aandacht brengt."
+   },
+   {
+    "type": "h2",
+    "id": "reclame",
+    "n": 3,
+    "text": "Betaalde berichten herkenbaar maken"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     "Zet bovenaan dat het om reclame gaat, bijvoorbeeld \"Advertentie\" of \"Betaald partnerschap\". Alleen een hashtag of kleine letters is niet genoeg.",
+     "Noem dat je ervoor betaald wordt.",
+     "Laat ook de risico's zien, niet alleen de mooie resultaten.",
+     "Zet mensen niet onder druk met de angst iets te missen."
+    ]
+   },
+   {
+    "type": "h2",
+    "id": "boete",
+    "n": 4,
+    "text": "Wat een boete van € 300.000 ons leert"
+   },
+   {
+    "type": "p",
+    "text": "Op 17 april 2025 legde de AFM de broker Lynx een boete van € 300.000 op. Het ging niet om finfluencers. In vijf reclame-uitingen en op de homepage was de risico-informatie door de lettergrootte en opmaak niet duidelijk genoeg. Dit is een regel voor beleggingsondernemingen, maar de les is breder: een waarschuwing die niemand ziet, helpt niet."
+   },
+   {
+    "type": "links",
+    "items": [
+     {
+      "href": "https://www.afm.nl/~/profmedia/files/maatregelen/boetes/2026/lynx-openbare-versie-boetebesluit.pdf",
+      "text": "Het besluit van de AFM (pdf)"
+     }
+    ]
+   },
+   {
+    "type": "h2",
+    "id": "tekst",
+    "n": 5,
+    "text": "Voorbeelden van advertentieteksten"
+   },
+   {
+    "type": "table",
+    "head": [
+     "Liever niet",
+     "Kan beter"
+    ],
+    "rows": [
+     [
+      "Verdien elke week 10% met onze signalen",
+      "Elke maandag uitleg over de economische agenda. Gratis, zonder signalen en zonder brokerlinks"
+     ],
+     [
+      "Laatste kans, morgen is de groep dicht",
+      "We laten zien hoe we een handelsdag voorbereiden, ook als het misgaat"
+     ],
+     [
+      "Meld je aan bij onze broker en krijg gratis toegang",
+      "Een open kanaal over risico en positiegrootte. Je hebt geen account nodig"
+     ]
+    ],
+    "stack": true
+   },
+   {
+    "type": "p",
+    "text": "De teksten rechts zijn voorbeelden. Ze kloppen alleen als je kanaal ook doet wat er staat. Telegram keurt elke advertentie zelf en weigert snel rijk worden, gegarandeerde winst en zogenaamde tips van binnenuit."
+   },
+   {
+    "type": "h2",
+    "id": "controle",
+    "n": 6,
+    "text": "Controleer dit voordat je adverteert"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Lees je laatste 20 berichten. Staat er advies op maat of een mening over een koers?",
+     "Schrijf op wie je betaalt en waarvoor.",
+     "Zoek elke broker die je noemt op in het register van de AFM.",
+     "Kijk of je naam en je belangen in het kanaal te vinden zijn.",
+     "Leg twijfelgevallen voor aan een jurist voordat je budget vrijmaakt."
+    ]
+   },
+   {
+    "type": "links",
+    "items": [
+     {
+      "href": "https://www.afm.nl/finfluencers",
+      "text": "De regels bij de AFM"
+     },
+     {
+      "href": "https://www.afm.nl/~/profmedia/files/publicaties/2025/facstheet-esma-afm--finfluencen--tips.pdf",
+      "text": "Tips van ESMA en de AFM (pdf)"
+     },
+     {
+      "href": "https://ads.telegram.org/guidelines",
+      "text": "Advertentieregels van Telegram (Engels)"
+     }
+    ]
+   },
+   {
+    "type": "h2",
+    "id": "teles-ads",
+    "n": 7,
+    "text": "Wat wij wel en niet doen"
+   },
+   {
+    "type": "p",
+    "text": "We lezen je aanbod langs de regels van Telegram en zeggen wat er in de advertentie anders moet. We geven geen juridisch advies en geen garantie dat de AFM het goed vindt. Een aanbod dat niet legaal te adverteren is, nemen we niet aan. We antwoorden in het Engels."
+   },
+   {
+    "type": "links",
+    "items": [
+     {
+      "href": "/nl/adverteren-op-telegram/",
+      "text": "Wat adverteren in Nederland kost"
+     },
+     {
+      "href": "https://t.me/TeIeAd",
+      "text": "Stuur ons een bericht in het Engels"
+     }
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Mag ik tradesignalen delen op Telegram in Nederland?",
+    "a": "Een signaal voor iedereen kan een beleggingsaanbeveling zijn. Dan moet duidelijk zijn wie je bent, waarop je mening rust en welk belang je hebt. Een signaal op maat voor één lid is advies, en daarvoor heb je een vergunning nodig."
+   },
+   {
+    "q": "Is \"geen financieel advies\" genoeg?",
+    "a": "Nee. De AFM en ESMA kijken naar wat je doet, niet naar de disclaimer."
+   },
+   {
+    "q": "Mag ik een affiliatelink van een broker delen?",
+    "a": "Een beleggingsonderneming mag je niet betalen per klant die je aanbrengt, ook niet vanaf het begin van de aanmelding. Een vast bedrag voor reclame mag wel, als je het duidelijk meldt."
+   },
+   {
+    "q": "Gelden deze regels ook als ik in het buitenland woon?",
+    "a": "Ga daar niet zomaar van uit dat ze niet gelden als je je op mensen in Nederland richt. Vraag dit aan een jurist die beide landen kent."
+   }
+  ],
+  "relatedTitle": "Lees verder",
+  "related": [
+   {
+    "href": "/nl/adverteren-op-telegram/",
+    "kicker": "Kosten",
+    "title": "Adverteren op Telegram",
+    "description": "Prijzen voor Nederland en de buurlanden."
+   },
+   {
+    "href": "/nl/telegram-kanaal-laten-groeien/",
+    "kicker": "Groei",
+    "title": "Je kanaal laten groeien",
+    "description": "Wat een nieuw lid kost en hoe je meet wie blijft."
+   },
+   {
+    "href": "/telegram-ads-review/",
+    "kicker": "Keuring · Engels",
+    "title": "Waarom Telegram advertenties weigert",
+    "description": "Hoe de controle werkt en wat je kunt aanpassen."
    }
   ],
   "date": null,

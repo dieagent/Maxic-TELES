@@ -48,7 +48,11 @@ export default function Footer() {
         <a className="f-link" href="/telegram-ads-cpm/">Telegram Ads CPM in 2026</a>
         <a className="f-link" href="/telegram-advertising-agency-india/">Telegram advertising in India</a>
         <a className="f-link" href="/telegram-advertising-agency-uae/">Telegram advertising in the UAE</a>
+        <a className="f-link" href="/telegram-ads-agency-netherlands/">Telegram ads agency for the Netherlands</a>
+        <a className="f-link" href="/telegram-advertising-uk/">Telegram advertising in the UK</a>
+        <a className="f-link" href="/telegram-ads-forex-brokers-cyprus/">Telegram ads for brokers in Cyprus</a>
         <a className="f-link" href="/telegram-ads-usa/">Telegram ads in the USA</a>
+        <a className="f-link" href="/telegram-ads-singapore/">Telegram ads in Singapore</a>
         <a className="f-link" href="/pt-br/anunciar-no-telegram/" hrefLang="pt-BR" lang="pt-BR">Anunciar no Telegram no Brasil</a>
         <a className="f-link" href="/nl/adverteren-op-telegram/" hrefLang="nl" lang="nl">Adverteren op Telegram in Nederland</a>
         <a className="f-link" href="/ar/telegram-advertising-agency-uae/" hrefLang="ar" lang="ar" dir="rtl">إعلانات تيليجرام في الإمارات</a>
