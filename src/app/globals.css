@@ -728,8 +728,8 @@ html:not(.js) .faq-a { height: auto; }
 .sp-meta { position: relative; z-index: 2; font-weight: 600; color: var(--orange); }
 .sp-title { position: relative; z-index: 2; max-width: 68rem; font-family: var(--f-display); font-weight: 800; font-stretch: 75%; text-transform: uppercase; color: var(--orange); font-size: 7.5rem; line-height: 0.84; letter-spacing: -0.015em; }
 .sp-title .ln { display: block; }
-/* Portuguese capitals carry accents: taller lines, so the line masks do not cut them */
-[lang="pt-BR"] .sp-title, [lang="pt-BR"] h2[data-split] { line-height: 1.1; }
+/* Portuguese and Dutch capitals carry accents: taller lines, so the line masks do not cut them */
+:is([lang="pt-BR"], [lang="nl"]) :is(.sp-title, h2[data-split]) { line-height: 1.1; }
 .sp-intro { position: relative; z-index: 2; max-width: 44rem; font-size: 1.375rem; line-height: 1.4; }
 .sp-intro .ln { display: block; }
 .sp-hero-act { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; max-width: 44rem; margin-top: 1.75rem; }
@@ -747,7 +747,7 @@ html:not(.js) .faq-a { height: auto; }
 .sp-toc a { display: flex; gap: 0.75rem; font-size: 1rem; font-weight: 500; line-height: 1.3; padding: 0.45rem 0.9rem; border-radius: 999px; transition: background 0.3s, color 0.3s; }
 .sp-toc a::before { content: counter(toc, decimal-leading-zero); color: var(--orange); font-weight: 700; }
 .sp-toc a:hover, .sp-toc a.is-active { background: var(--ink); color: #fff; }
-.sp-content { max-width: 50rem; }
+.sp-content { max-width: 50rem; min-width: 0; }
 .sp-h2 { display: flex; align-items: baseline; gap: 1rem; font-family: var(--f-display); font-weight: 700; font-stretch: 87.5%; font-size: 3rem; line-height: 1; letter-spacing: -0.035em; color: var(--orange); margin: 4rem 0 1.25rem; scroll-margin-top: 6rem; }
 .sp-h2:first-child { margin-top: 0; }
 .sp-n { flex: none; font-size: 1rem; font-family: var(--f-body); font-weight: 700; color: var(--ink); background: var(--card); border: 1.5px solid var(--ink); border-radius: 999px; padding: 0.3rem 0.7rem; transform: translateY(-0.5rem) rotate(-6deg); }
@@ -1037,3 +1037,43 @@ html:not(.tony-live) .hero-offer--tony { display: none; } /* until 1 Jan 2027, s
 .nav-right .nav-bot { display: inline-flex; white-space: nowrap; }
 @media (min-width: 768px) { .nav-right .nav-bot { background: #fff; color: var(--ink); } }
 @media (max-width: 767px) { .nav-right .nav-bot { gap: 0.4rem; padding-left: 0.8rem; font-size: 0.8125rem; } }
+
+/* =========================================================
+   Arabic pages: own font, right to left, no letter spacing
+   (letters join) and taller lines for dots above and below.
+   ========================================================= */
+@font-face { font-family: Cairo; font-weight: 400 500; font-display: swap; src: url(/fonts/cairo-arabic-400-normal.woff2) format("woff2"); unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF; }
+@font-face { font-family: Cairo; font-weight: 600; font-display: swap; src: url(/fonts/cairo-arabic-600-normal.woff2) format("woff2"); unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF; }
+@font-face { font-family: Cairo; font-weight: 700 800; font-display: swap; src: url(/fonts/cairo-arabic-800-normal.woff2) format("woff2"); unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF; }
+[lang="ar"] { --f-display: "Bricolage Grotesque", Cairo, sans-serif; --f-body: "Inter Tight", Cairo, system-ui, sans-serif; font-family: var(--f-body); }
+[lang="ar"] * { letter-spacing: 0 !important; }
+[lang="ar"] :is(.sp-title, h2[data-split], .sp-cta-title, .footer-title, .contact-title) { line-height: 1.65; } /* line masks must not cut the dots */
+[lang="ar"] .rel-title { line-height: 1.4; }
+[lang="ar"] .sp-title { font-size: 5rem; }
+[lang="ar"] .sp-cta-title { font-size: 4.25rem; }
+[lang="ar"] .sp-h2 { line-height: 1.35; font-size: 2.4rem; }
+[lang="ar"] :is(.sp-p, .sp-intro, .sp-list li, .rel-desc, .faq-a p) { line-height: 1.75; }
+[dir="rtl"] .sp-swirl { right: auto; left: -5rem; transform: scaleX(-1); }
+[dir="rtl"] .sp-list li { padding: 1rem 3.4rem 1rem 1.25rem; }
+[dir="rtl"] .sp-list li::before { left: auto; right: 1.2rem; }
+[dir="rtl"] ol.sp-list li::before { left: auto; right: 1rem; }
+[dir="rtl"] :is(.sp-table th, .faq-q-btn) { text-align: right; }
+[dir="rtl"] .faq-a { padding-right: 0; padding-left: 4.5rem; }
+[dir="rtl"] .faq-logo { right: auto; left: 0; }
+[dir="rtl"] .rel-card .project-arrow { right: auto; left: 1.25rem; }
+[dir="rtl"] :is(.talk-dot, .project-arrow) svg { transform: scaleX(-1); }
+[dir="rtl"] .footer-e { text-align: left; }
+[dir="rtl"] .nav-meta { margin-right: 0; margin-left: 3.5rem; }
+[dir="rtl"] .skip { left: auto; right: -999px; }
+[dir="rtl"] .skip:focus { right: 1rem; }
+[dir="rtl"] .talk { padding: 0.25rem 1.25rem 0.25rem 0.25rem; }
+[dir="rtl"] .talk-fill { right: auto; left: calc(0.25rem - 2px); }
+@media (max-width: 991px) { [lang="ar"] .sp-title { font-size: 4rem; } }
+@media (max-width: 767px) {
+  [lang="ar"] .sp-title { font-size: 2.2rem; }
+  [lang="ar"] .sp-cta-title { font-size: 2.2rem; }
+  [lang="ar"] .sp-h2 { font-size: 1.7rem; }
+  [dir="rtl"] .sp-swirl { left: -4rem; }
+  [dir="rtl"] .faq-a { padding-left: 3rem; }
+  [dir="rtl"] .nav-right .nav-bot { padding-left: 0.25rem; padding-right: 0.8rem; }
+}

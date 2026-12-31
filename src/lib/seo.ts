@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import site from "@/data/site.json";
 import dates from "@/data/dates.json";
+import { TWINS } from "@/lib/intl";
 
 export const DOMAIN = "https://telesads.com";
 export const ORG_ID = `${DOMAIN}/#organization`;
@@ -34,11 +35,13 @@ export function buildMetadata(opts: { path: string; title: string; description: 
     const slug = path.replace(/^\//, "").replace(/^blog\//, "");
     return `/assets/og/og-${slug}.jpg`;
   };
+  const twin = TWINS.find((t) => Object.values(t).includes(opts.path));
+  const languages = twin && { ...Object.fromEntries(Object.entries(twin).map(([l, p]) => [l, `${DOMAIN}${p}/`])), "x-default": `${DOMAIN}${twin.en}/` };
   const image = DOMAIN + (opts.image ?? ogFor(opts.path));
   return {
     title: { absolute: opts.title },
     description: opts.description,
-    alternates: { canonical: url },
+    alternates: { canonical: url, ...(languages && { languages }) },
     robots: opts.noindex ? { index: false, follow: true } : { index: true, follow: true, "max-image-preview": "large" },
     openGraph: { siteName: "TELES ADS", type: opts.type ?? "website", title: opts.title, description: opts.description, url, images: [{ url: image, width: 1200, height: 630 }] },
     twitter: { card: "summary_large_image", title: opts.title, description: opts.description, images: [image] },

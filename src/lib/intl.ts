@@ -1,6 +1,12 @@
-/* Words of the page frame for pages that are not in English.
-   A page in another language is written for its own country, so it has no hreflang twin.
-   Add hreflang only when the same page exists in two languages. */
+/* Words of the page template for pages that are not in English.
+   Most of them are written for one country, so they have no hreflang twin.
+   A page that exists in two languages goes into TWINS, and both versions get hreflang from there. */
+export const TWINS: Record<string, string>[] = [
+  { en: "/telegram-advertising-agency-uae", ar: "/ar/telegram-advertising-agency-uae" },
+];
+/** Share image of a page in a language folder. */
+export const intlImage = (dir: string, slug: string): string => `/assets/og/og-${slug}${dir === "pt-br" ? "" : `-${dir}`}.jpg`;
+
 export type Ui = {
   home: string; onThisPage: string; faqKicker: string; faqTitle: string; related: string; cta: string; ctaStart: string; ctaBrief: string; followA: string; followB: string;
 };
@@ -15,3 +21,13 @@ export const PT_BR: Ui = {
   followA: "Quer acompanhar nosso trabalho? Siga", followB: "no Telegram. Os posts são em inglês.",
 };
 
+export const NL: Ui = {
+  home: "Start", onThisPage: "Op deze pagina", faqKicker: "Veelgestelde vragen", faqTitle: "Goed om te weten", related: "Meer lezen",
+  cta: "Vertel ons welke community je wilt laten groeien, en in welk land.", ctaStart: "Start een campagne", ctaBrief: "Stuur een briefing (Engels)",
+  followA: "Ons werk volgen? Kijk op", followB: "op Telegram. De berichten zijn in het Engels.",
+};
+export const AR: Ui = {
+  home: "الرئيسية", onThisPage: "في هذه الصفحة", faqKicker: "أسئلة شائعة", faqTitle: "أسئلة يطرحها أصحاب القنوات", related: "اقرأ أيضًا",
+  cta: "أخبرنا بما تروّج له ومن يجب أن يراه.", ctaStart: "ابدأ حملتك", ctaBrief: "أرسل تفاصيل مشروعك (بالإنجليزية)",
+  followA: "تابع عملنا على", followB: "في تيليجرام. المنشورات بالإنجليزية.",
+};

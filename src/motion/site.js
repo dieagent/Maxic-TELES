@@ -677,6 +677,7 @@ export function initSite(page) {
   function initKineticLinks() {
     if (!canHover) return;
     $$(".f-link, .contact-link").forEach(function (link) {
+      if (link.closest("[lang=ar]")) return; /* Arabic letters join: they cannot be split */
       var s = SplitText.create(link, { type: "chars", charsClass: "ch" });
       link.addEventListener("mouseenter", function () {
         gsap.to(s.chars, {
