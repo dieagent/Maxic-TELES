@@ -242,13 +242,15 @@ export function initSite(page) {
       .add(idle, 1.6);
 
     function idle() {
-      gsap.to(".art-plane", { y: -14, rotation: 3, duration: 1.8, ease: "sine.inOut", yoyo: true, repeat: -1 });
-      gsap.to(".art-phone", { y: 8, duration: 2.2, ease: "sine.inOut", yoyo: true, repeat: -1 });
-      gsap.to(".art-mega", { rotation: -3, duration: 1.4, ease: "sine.inOut", yoyo: true, repeat: -1 });
-      gsap.to(".art-plus", { scale: 1.12, duration: 0.7, ease: "sine.inOut", yoyo: true, repeat: -1 });
-      gsap.to(".art-mega .sl", { opacity: 0.2, duration: 0.5, stagger: 0.15, yoyo: true, repeat: -1 });
-      gsap.to(trail, { strokeDashoffset: -44, duration: 1.2, ease: "none", repeat: -1 });
-      gsap.to(sparks, { scale: 0.6, rotation: 45, duration: 1.2, ease: "sine.inOut", yoyo: true, repeat: -1, stagger: 0.3 });
+      playInView(".hero-art", [
+        gsap.to(".art-plane", { y: -14, rotation: 3, duration: 1.8, ease: "sine.inOut", yoyo: true, repeat: -1 }),
+        gsap.to(".art-phone", { y: 8, duration: 2.2, ease: "sine.inOut", yoyo: true, repeat: -1 }),
+        gsap.to(".art-mega", { rotation: -3, duration: 1.4, ease: "sine.inOut", yoyo: true, repeat: -1 }),
+        gsap.to(".art-plus", { scale: 1.12, duration: 0.7, ease: "sine.inOut", yoyo: true, repeat: -1 }),
+        gsap.to(".art-mega .sl", { opacity: 0.2, duration: 0.5, stagger: 0.15, yoyo: true, repeat: -1 }),
+        gsap.to(trail, { strokeDashoffset: -44, duration: 1.2, ease: "none", repeat: -1 }),
+        gsap.to(sparks, { scale: 0.6, rotation: 45, duration: 1.2, ease: "sine.inOut", yoyo: true, repeat: -1, stagger: 0.3 })
+      ]);
     }
     onLoaderDone(function () { tl.play(); });
   }
@@ -262,7 +264,7 @@ export function initSite(page) {
     if (!bg || !tp) return;
     gsap.set([bg, mask], { drawSVG: "100% 100%" });
     var len = unit ? unit.getComputedTextLength() : 1600;
-    gsap.to(tp, { attr: { startOffset: -len }, duration: len / 75, ease: "none", repeat: -1 });
+    playInView(".ribbon", [gsap.to(tp, { attr: { startOffset: -len }, duration: len / 75, ease: "none", repeat: -1 })]);
     gsap.to([bg, mask], {
       drawSVG: "0% 100%", duration: 1.3, ease: "power2.out",
       scrollTrigger: { trigger: ".ribbon", start: "top 85%", once: true },
@@ -643,8 +645,10 @@ export function initSite(page) {
       ScrollTrigger.batch(".faq-item", { start: "top 92%", once: true, onEnter: function (els) { gsap.from(els, { y: 40, opacity: 0, duration: 0.8, ease: "power3.out", stagger: 0.06 }); } });
       gsap.from(".faq-art .faq-bot", { y: 80, opacity: 0, duration: 1, ease: "back.out(1.6)", scrollTrigger: { trigger: ".faq-art", start: "top 90%", once: true } });
       gsap.from(".faq-art .faq-q", { scale: 0, transformOrigin: "50% 50%", transformBox: "fill-box", duration: 0.7, ease: "back.out(3)", stagger: 0.15, delay: 0.4, scrollTrigger: { trigger: ".faq-art", start: "top 90%", once: true } });
-      gsap.to(".faq-art .faq-q", { y: -10, duration: 1.4, ease: "sine.inOut", yoyo: true, repeat: -1, stagger: 0.4 });
-      gsap.to(".faq-art .eye", { scaleY: 0.1, duration: 0.12, yoyo: true, repeat: -1, repeatDelay: 2.6 });
+      if ($(".faq-art")) playInView(".faq-art", [
+        gsap.to(".faq-art .faq-q", { y: -10, duration: 1.4, ease: "sine.inOut", yoyo: true, repeat: -1, stagger: 0.4 }),
+        gsap.to(".faq-art .eye", { scaleY: 0.1, duration: 0.12, yoyo: true, repeat: -1, repeatDelay: 2.6 })
+      ]);
     }
   }
 
@@ -857,7 +861,7 @@ export function initSite(page) {
       var base = 1.5 * (1 + 0.3 * (level - 1));
       var baseDir = parseFloat(slider.dataset.dir || "-1") < 0 ? -1 : 1;   // -1 moves left, +1 moves right
       var scaleNearCentre = !slider.classList.contains("mood-row");
-      var setW = 0, x = 0, scrollSign = 1, eff = baseDir, boost = 0, hover = 1, hoverTarget = 1, items = [];
+      var setW = 0, x = 0, scrollSign = 1, eff = baseDir, boost = 0, hover = 1, hoverTarget = 1, items = [], mids = [], left = 0;
 
       function build() {
         $$(".is-clone", track).forEach(function (c) { c.remove(); });
@@ -868,6 +872,10 @@ export function initSite(page) {
           var c = sl.cloneNode(true); c.classList.add("is-clone"); c.setAttribute("aria-hidden", "true"); track.appendChild(c);
         });
         items = Array.prototype.slice.call(track.children);
+        // Middles inside the track, measured once: the loop below then never asks the browser for layout.
+        var x0 = items.length ? items[0].offsetLeft : 0;
+        mids = items.map(function (sl) { return { mid: sl.offsetLeft - x0 + sl.offsetWidth / 2, half: sl.offsetWidth / 2 }; });
+        left = slider.getBoundingClientRect().left;
         if (baseDir > 0 && x === 0) x = -setW;
       }
       build();
@@ -897,10 +905,10 @@ export function initSite(page) {
         setX(x);
         if (!scaleNearCentre) return;
         var cx = window.innerWidth / 2;
-        items.forEach(function (sl) {
-          var r = sl.getBoundingClientRect();
-          if (r.right < -200 || r.left > window.innerWidth + 200) return;
-          var d = Math.min(1, Math.abs(r.left + r.width / 2 - cx) / cx);
+        items.forEach(function (sl, i) {
+          var mid = left + x + mids[i].mid;
+          if (mid + mids[i].half < -200 || mid - mids[i].half > window.innerWidth + 200) return;
+          var d = Math.min(1, Math.abs(mid - cx) / cx);
           sl.style.transform = "scale(" + (0.95 + 0.05 * d) + ")";
         });
       });
@@ -939,10 +947,12 @@ export function initSite(page) {
         .to($(".pill-mask > span", p), { yPercent: 0, duration: 0.6, ease: "power3.out" }, t + 0.18);
     });
     tl.add(function () {
-      gsap.to(".aa-plane", { y: -12, rotation: 3, duration: 1.8, ease: "sine.inOut", yoyo: true, repeat: -1 });
-      gsap.to(".aa-bubble", { y: 8, duration: 1.4, ease: "sine.inOut", yoyo: true, repeat: -1 });
-      gsap.to(".aa-burst", { scale: 1.08, duration: 0.6, ease: "sine.inOut", yoyo: true, repeat: -1 });
-      gsap.to(".aa-blob", { rotation: 20, duration: 3, ease: "sine.inOut", yoyo: true, repeat: -1 });
+      if ($(".ab-art")) playInView(".ab-art", [
+        gsap.to(".aa-plane", { y: -12, rotation: 3, duration: 1.8, ease: "sine.inOut", yoyo: true, repeat: -1 }),
+        gsap.to(".aa-bubble", { y: 8, duration: 1.4, ease: "sine.inOut", yoyo: true, repeat: -1 }),
+        gsap.to(".aa-burst", { scale: 1.08, duration: 0.6, ease: "sine.inOut", yoyo: true, repeat: -1 }),
+        gsap.to(".aa-blob", { rotation: 20, duration: 3, ease: "sine.inOut", yoyo: true, repeat: -1 })
+      ]);
     }, 1.8);
     onLoaderDone(function () { tl.play(); });
   }
@@ -1323,6 +1333,18 @@ export function initSite(page) {
     var m = document.createElement("span"); m.className = "pill-mask";
     var s = document.createElement("span"); s.textContent = p.textContent;
     p.textContent = ""; m.appendChild(s); p.appendChild(m);
+  }
+  /* Endless loops (floating art, running text) only run while their section is
+     on screen; off screen they would redraw every frame for nobody. */
+  function playInView(sel, tweens) {
+    var el = $(sel);
+    if (!el || !("IntersectionObserver" in window)) return;
+    var io = new IntersectionObserver(function (en) {
+      var on = en[en.length - 1].isIntersecting;
+      tweens.forEach(function (t) { t.paused(!on); });
+    }, { rootMargin: "100px 0px" });
+    io.observe(el);
+    SIG.signal.addEventListener("abort", function () { io.disconnect(); });
   }
   /* Phones fire "resize" each time the address bar slides in or out. Only the
      height changes then, and nothing here depends on it. */
