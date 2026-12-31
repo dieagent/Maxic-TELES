@@ -79,15 +79,19 @@ export default function CaseStudiesClient() {
       g.from(".tcs-swirl path", { strokeDasharray: 2400, strokeDashoffset: 2400, duration: 1.6, ease: "power2.inOut" });
 
       const fmt = (n: number) => Math.round(n).toLocaleString("en-US");
-      const countUp = (el: HTMLElement) => {
+      // The number keeps the room its final value needs, so nothing around it moves while it counts.
+      const countUp = (el: HTMLElement, width: number) => {
+        el.style.width = width + "px"; el.style.whiteSpace = "nowrap";
+        if (getComputedStyle(el).display === "inline") el.style.display = "inline-block";
         const to = +el.dataset.count!; const o = { v: Math.round(to * 0.6) };
-        g.to(o, { v: to, duration: 1.4, ease: "power2.out", onUpdate: () => { el.textContent = fmt(o.v); }, onComplete: () => { el.textContent = fmt(to); } });
+        g.to(o, { v: to, duration: 1.4, ease: "power2.out", onUpdate: () => { el.textContent = fmt(o.v); }, onComplete: () => { el.textContent = fmt(to); el.style.width = el.style.whiteSpace = el.style.display = ""; } });
       };
       const method = page.querySelector(".tcs-method");
       const cta = page.querySelector(".tcs-cta");
       // Each element plays once, when it comes into view; cards that arrive together are staggered.
       const seen = new IntersectionObserver((entries) => {
         const cards: Element[] = [];
+        const numbers: [HTMLElement, number][] = [];
         entries.forEach((e) => {
           if (!e.isIntersecting) return;
           const el = e.target as HTMLElement;
@@ -96,8 +100,9 @@ export default function CaseStudiesClient() {
           else if (el.classList.contains("tcs-bar")) g.fromTo(el.querySelectorAll("s"), { scaleX: 0 }, { scaleX: 1, duration: 1.2, ease: "power3.out" });
           else if (el === method) g.from(el.querySelectorAll("li"), { x: -40, opacity: 0, duration: 0.7, stagger: 0.08 });
           else if (el === cta) g.from(el.querySelectorAll("h2, .tcs-btn"), { y: 60, opacity: 0, duration: 0.9, ease: "back.out(1.6)", stagger: 0.1 });
-          else countUp(el);
+          else numbers.push([el, parseFloat(getComputedStyle(el).width) || el.offsetWidth]);
         });
+        numbers.forEach(([el, width]) => countUp(el, width));
         if (cards.length) g.from(cards, { y: 90, rotation: (i: number) => (i % 2 ? 2 : -2), opacity: 0, duration: 0.9, ease: "back.out(1.5)", stagger: 0.08 });
       }, { rootMargin: "0px 0px -8% 0px" });
       io = seen;
