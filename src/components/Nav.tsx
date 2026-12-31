@@ -28,7 +28,7 @@ export default function Nav({ current, path = "/" }: { current?: string; path?: 
       </button>
     </div>
   </header>
-    <div className="menu" id="menu" hidden>
+    <div className="menu" id="menu" data-lenis-prevent hidden>
     <nav className="menu-links" aria-label="Mobile">
       <a href="/services/">Services</a>
       <a href="/work/">Work</a>

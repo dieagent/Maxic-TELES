@@ -48,6 +48,7 @@ export function initSite(page) {
   var animated = hasGSAP && !reduce;
   var lenis = null;
   var loaderDone = false;
+  var holds = {};
   page = page || "home";
 
   function $(s, c) { return (c || document).querySelector(s); }
@@ -77,6 +78,9 @@ export function initSite(page) {
   $$(".services-path path").forEach(function (p) { p.setAttribute("d", SERVICE_PATH); });
   placeServices();
   onWidthChange(function () { placeServices(); if (hasGSAP) ScrollTrigger.refresh(); }, 200);
+
+  // the screenshot viewer on the case-studies page asks for the same lock
+  window.addEventListener("teles:hold", function (e) { hold("viewer", !!e.detail); }, SIG);
 
   if (!animated) {
     finishLoading();
@@ -113,7 +117,7 @@ export function initSite(page) {
     // jump asked for by a page script (case-studies filters)
     window.addEventListener("teles:scroll-to", function (e) { e.preventDefault(); lenis.scrollTo(e.detail, { immediate: true, force: true }); }, SIG);
   }
-  if (lenis) lenis.stop(); // released when this page's loader exits
+  if (lenis) hold("intro", true); // released when this page's loader exits
 
   var fontsReady = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
   Promise.race([fontsReady, new Promise(function (r) { setTimeout(r, 2500); })]).then(function () {
@@ -169,7 +173,7 @@ export function initSite(page) {
     function exit() {
       if (exited) return; exited = true;
       finishLoading();
-      if (lenis) lenis.start();
+      hold("intro", false);
       ScrollTrigger.refresh();
     }
     setTimeout(exit, 6000);   // hard safety: never lock the visitor out
@@ -632,6 +636,9 @@ export function initSite(page) {
     items.forEach(function (item, i) {
       var q = $(".faq-q-btn", item);
       q.setAttribute("aria-expanded", "false");
+      var a = $(".faq-a", item);
+      if (!a.id) a.id = "faq-a-" + (i + 1);
+      q.setAttribute("aria-controls", a.id);
       q.addEventListener("click", function () {
         if (active === item) return;           // one always stays open
         if (active) close(active);
@@ -642,10 +649,11 @@ export function initSite(page) {
     onWidthChange(function () { if (active && anim) gsap.set($(".faq-q-btn", active), { width: openW() }); }, 150);
 
     if (anim) {
+      var art = $(".faq-art"); // only the home page has the drawing
       ScrollTrigger.batch(".faq-item", { start: "top 92%", once: true, onEnter: function (els) { gsap.from(els, { y: 40, opacity: 0, duration: 0.8, ease: "power3.out", stagger: 0.06 }); } });
-      gsap.from(".faq-art .faq-bot", { y: 80, opacity: 0, duration: 1, ease: "back.out(1.6)", scrollTrigger: { trigger: ".faq-art", start: "top 90%", once: true } });
-      gsap.from(".faq-art .faq-q", { scale: 0, transformOrigin: "50% 50%", transformBox: "fill-box", duration: 0.7, ease: "back.out(3)", stagger: 0.15, delay: 0.4, scrollTrigger: { trigger: ".faq-art", start: "top 90%", once: true } });
-      if ($(".faq-art")) playInView(".faq-art", [
+      if (art) gsap.from(".faq-art .faq-bot", { y: 80, opacity: 0, duration: 1, ease: "back.out(1.6)", scrollTrigger: { trigger: ".faq-art", start: "top 90%", once: true } });
+      if (art) gsap.from(".faq-art .faq-q", { scale: 0, transformOrigin: "50% 50%", transformBox: "fill-box", duration: 0.7, ease: "back.out(3)", stagger: 0.15, delay: 0.4, scrollTrigger: { trigger: ".faq-art", start: "top 90%", once: true } });
+      if (art) playInView(".faq-art", [
         gsap.to(".faq-art .faq-q", { y: -10, duration: 1.4, ease: "sine.inOut", yoyo: true, repeat: -1, stagger: 0.4 }),
         gsap.to(".faq-art .eye", { scaleY: 0.1, duration: 0.12, yoyo: true, repeat: -1, repeatDelay: 2.6 })
       ]);
@@ -769,14 +777,15 @@ export function initSite(page) {
       toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
       if (open) {
         menu.hidden = false;
-        if (lenis) lenis.stop();
+        hold("menu", true);
+        gsap.killTweensOf(menu); // a close still running would hide the menu again
         if (anim) {
           gsap.fromTo(menu, { clipPath: "circle(0% at 95% 3%)" }, { clipPath: "circle(150% at 95% 3%)", duration: 0.8, ease: "power3.inOut" });
           gsap.fromTo($$(".menu-links a, .menu .talk", menu), { yPercent: 100, opacity: 0 }, { yPercent: 0, opacity: 1, duration: 0.7, ease: "power4.out", stagger: 0.06, delay: 0.25 });
         }
       } else {
-        var hide = function () { menu.hidden = true; if (lenis) lenis.start(); };
-        if (anim) gsap.to(menu, { clipPath: "circle(0% at 95% 3%)", duration: 0.6, ease: "power3.inOut", onComplete: hide });
+        var hide = function () { menu.hidden = true; hold("menu", false); };
+        if (anim) gsap.to(menu, { overwrite: true, clipPath: "circle(0% at 95% 3%)", duration: 0.6, ease: "power3.inOut", onComplete: hide });
         else hide();
       }
     }
@@ -801,20 +810,20 @@ export function initSite(page) {
     function openIt() {
       if (isOpen) return; isOpen = true;
       document.dispatchEvent(new Event("contact:open"));
-      lastFocus = document.activeElement;
+      if (!modal.contains(document.activeElement)) lastFocus = document.activeElement;
       modal.hidden = false;
-      if (lenis) lenis.stop(); else document.body.style.overflow = "hidden";
+      hold("contact", true);
       if (anim) {
         if (tl) tl.kill();
         tl = gsap.timeline()
           .fromTo(wipe, { drawSVG: "0%", strokeWidth: 0 }, { drawSVG: "100%", strokeWidth: 1700, duration: 1, ease: "power3.inOut" })
           .fromTo(items, { y: 60, opacity: 0, rotation: function () { return gsap.utils.random(-5, 5); } }, { y: 0, opacity: 1, rotation: 0, duration: 0.7, ease: "back.out(1.6)", stagger: 0.045 }, "-=0.4");
       }
-      setTimeout(function () { closeBtn.focus(); }, anim ? 600 : 0);
+      setTimeout(function () { if (isOpen) closeBtn.focus(); }, anim ? 600 : 0);
     }
     function closeIt() {
       if (!isOpen) return; isOpen = false;
-      var done = function () { modal.hidden = true; if (lenis) lenis.start(); else document.body.style.overflow = ""; if (lastFocus) lastFocus.focus(); };
+      var done = function () { modal.hidden = true; hold("contact", false); if (lastFocus && !modal.contains(lastFocus)) lastFocus.focus({ preventScroll: true }); };
       if (!anim) return done();
       if (tl) tl.kill();
       tl = gsap.timeline({ onComplete: done })
@@ -1016,7 +1025,7 @@ export function initSite(page) {
     overlay.className = "team-pop";
     overlay.hidden = true;
     overlay.innerHTML =
-      '<div class="team-pop-card" role="dialog" aria-modal="true" aria-labelledby="team-pop-name">' +
+      '<div class="team-pop-card" data-lenis-prevent role="dialog" aria-modal="true" aria-labelledby="team-pop-name">' +
         '<button class="team-pop-close" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></button>' +
         '<div class="team-pop-img"><img alt="" /></div>' +
         '<div class="team-pop-body"><h3 id="team-pop-name"></h3><p class="team-pop-role"></p><div class="team-pop-text"></div><div class="team-pop-links"></div></div>' +
@@ -1036,7 +1045,7 @@ export function initSite(page) {
       var tg = "https://t.me/" + handle.replace(/^@/, "");
       linksEl.innerHTML = '<a class="pill pill--orange" href="' + tg + '" target="_blank" rel="noopener">Telegram ' + handle + ' ↗</a>';
       overlay.hidden = false;
-      if (lenis) lenis.stop();
+      hold("team", true);
       var a = member.getBoundingClientRect(), b = card.getBoundingClientRect();
       var parts = [nameEl, roleEl].concat(Array.prototype.slice.call(textEl.children), Array.prototype.slice.call(linksEl.children));
       if (tl) tl.kill();
@@ -1054,7 +1063,7 @@ export function initSite(page) {
       if (!open) return; open = false;
       var a = src.getBoundingClientRect(), b = card.getBoundingClientRect();
       if (tl) tl.kill();
-      tl = gsap.timeline({ onComplete: function () { overlay.hidden = true; gsap.set(card, { clearProps: "all" }); if (lenis) lenis.start(); if (last) last.focus(); } })
+      tl = gsap.timeline({ onComplete: function () { overlay.hidden = true; gsap.set(card, { clearProps: "all" }); hold("team", false); if (last) last.focus({ preventScroll: true }); } })
         .to(closeBtn, { scale: 0, duration: 0.2 }, 0)
         .to(card, {
           x: a.left + a.width / 2 - (b.left + b.width / 2), y: a.top + a.height / 2 - (b.top + b.height / 2),
@@ -1199,7 +1208,7 @@ export function initSite(page) {
     if (!links.length) return;
     var lb = document.createElement("div");
     lb.className = "lb"; lb.hidden = true;
-    lb.innerHTML = '<div class="lb-card" role="dialog" aria-modal="true" aria-labelledby="lb-title">' +
+    lb.innerHTML = '<div class="lb-card" data-lenis-prevent role="dialog" aria-modal="true" aria-labelledby="lb-title">' +
       '<button class="lb-close" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></button>' +
       '<h3 class="lb-title" id="lb-title"></h3><div class="lb-grid">' +
       '<figure><span class="cs-shot-tag">Before</span><img alt="" /></figure>' +
@@ -1215,8 +1224,9 @@ export function initSite(page) {
       imgs[0].src = "/assets/clients/" + slug + "-before.jpg"; imgs[0].alt = name + " channel before the campaign";
       imgs[1].src = "/assets/clients/" + slug + "-after.jpg"; imgs[1].alt = name + " channel after the campaign";
       lb.hidden = false;
-      if (lenis) lenis.stop();
+      hold("lightbox", true);
       if (anim) {
+        gsap.killTweensOf([lb, card]); // a close still running would hide it again
         gsap.fromTo(lb, { backgroundColor: "rgba(12,12,13,0)" }, { backgroundColor: "rgba(12,12,13,0.7)", duration: 0.3 });
         gsap.fromTo(card, { y: 120, scale: 0.85, rotation: -4, opacity: 0 }, { y: 0, scale: 1, rotation: 0, opacity: 1, duration: 0.7, ease: "back.out(1.5)" });
         gsap.fromTo($$(".lb-grid figure", lb), { y: 60, opacity: 0, rotation: function (i) { return i ? 6 : -6; } }, { y: 0, opacity: 1, rotation: 0, duration: 0.7, ease: "back.out(1.6)", stagger: 0.1, delay: 0.15 });
@@ -1225,7 +1235,7 @@ export function initSite(page) {
     }
     function hide() {
       if (!open) return; open = false;
-      var done = function () { lb.hidden = true; if (lenis) lenis.start(); if (last) last.focus(); };
+      var done = function () { lb.hidden = true; hold("lightbox", false); if (last) last.focus({ preventScroll: true }); };
       if (!anim) return done();
       gsap.to(card, { y: 80, scale: 0.9, opacity: 0, duration: 0.35, ease: "power3.in", onComplete: done });
       gsap.to(lb, { backgroundColor: "rgba(12,12,13,0)", duration: 0.35 });
@@ -1333,6 +1343,15 @@ export function initSite(page) {
     var m = document.createElement("span"); m.className = "pill-mask";
     var s = document.createElement("span"); s.textContent = p.textContent;
     p.textContent = ""; m.appendChild(s); p.appendChild(m);
+  }
+  /* One lock for everything that covers the page (intro, menu, contact, pop-ups).
+     The page scrolls again only when the last one is gone: closing the menu no
+     longer frees the page behind a contact panel that is still open. */
+  function hold(who, on) {
+    holds[who] = on;
+    var any = Object.keys(holds).some(function (k) { return holds[k]; });
+    if (lenis) any ? lenis.stop() : lenis.start();
+    else html.style.overflow = any ? "hidden" : "";
   }
   /* Endless loops (floating art, running text) only run while their section is
      on screen; off screen they would redraw every frame for nobody. */

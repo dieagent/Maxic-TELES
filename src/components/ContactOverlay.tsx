@@ -6,7 +6,7 @@ export default function ContactOverlay() {
     <svg className="contact-wipe" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <path d="M-300 450 C 200 0, 600 900, 900 400 S 1500 0, 1900 500" />
     </svg>
-    <div className="contact-inner">
+    <div className="contact-inner" data-lenis-prevent>
       <div className="contact-top"><span className="contact-logo" role="img" aria-label="TELES ADS"><svg className="logo-svg"><use href="#logo" /></svg></span><button className="contact-close" type="button"><span>Close</span> ✕</button></div>
       <div className="contact-left">
         <h2 id="contact-title" className="contact-title">Let’s grow <br />something</h2>

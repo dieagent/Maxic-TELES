@@ -49,14 +49,16 @@ export default function CaseStudiesClient() {
       const lbImg = lb.querySelector("img") as HTMLImageElement;
       const lbClose = lb.querySelector("button") as HTMLButtonElement;
       let last: HTMLElement | null = null;
-      const open = (btn: HTMLElement) => { last = btn; lbImg.src = btn.dataset.full || ""; lbImg.alt = btn.querySelector("img")?.alt || ""; lb.hidden = false; lbClose.focus(); };
-      const close = () => { lb.hidden = true; lbImg.src = ""; if (last) last.focus(); };
+      // the page behind the viewer stays put (site.js holds and releases it)
+      const hold = (on: boolean) => window.dispatchEvent(new CustomEvent("teles:hold", { detail: on }));
+      const open = (btn: HTMLElement) => { last = btn; lbImg.src = btn.dataset.full || ""; lbImg.alt = btn.querySelector("img")?.alt || ""; lb.hidden = false; hold(true); lbClose.focus({ preventScroll: true }); };
+      const close = () => { lb.hidden = true; lbImg.removeAttribute("src"); hold(false); if (last) last.focus({ preventScroll: true }); };
       const opens = $$(".tcs-shot") as HTMLElement[];
       opens.forEach((b) => b.addEventListener("click", () => open(b)));
       lbClose.addEventListener("click", close);
       const lbClick = (e: Event) => { if (e.target === lb) close(); };
       lb.addEventListener("click", lbClick);
-      const key = (e: KeyboardEvent) => { if (e.key === "Escape" && !lb.hidden) close(); };
+      const key = (e: KeyboardEvent) => { if (lb.hidden) return; if (e.key === "Escape") close(); if (e.key === "Tab") { e.preventDefault(); lbClose.focus(); } };
       document.addEventListener("keydown", key);
       cleanupLb = () => {
         opens.forEach((b) => b.replaceWith(b.cloneNode(true)));
