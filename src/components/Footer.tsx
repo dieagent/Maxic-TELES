@@ -48,6 +48,7 @@ export default function Footer() {
         <a className="f-link" href="/telegram-ads-cpm/">Telegram Ads CPM in 2026</a>
         <a className="f-link" href="/telegram-advertising-agency-india/">Telegram advertising in India</a>
         <a className="f-link" href="/telegram-advertising-agency-uae/">Telegram advertising in the UAE</a>
+        <a className="f-link" href="/telegram-ads-usa/">Telegram ads in the USA</a>
         <a className="f-link" href="/telegram-ads-cost/">What Telegram advertising costs</a>
         <a className="f-link" href="/best-telegram-ads-agencies/">Telegram ads agencies compared</a>
         <a className="f-link" href="/telegram-ads-agency-comparison/">Agency comparison: the 5 checks</a>

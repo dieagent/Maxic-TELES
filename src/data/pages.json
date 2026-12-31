@@ -3523,6 +3523,12 @@
     ],
     "related": [
       {
+        "href": "/telegram-ads-usa/",
+        "kicker": "Country guide",
+        "title": "Telegram Ads in the USA",
+        "description": "US prices in three windows of 2026, who you reach there, and which offers are off limits."
+      },
+      {
         "href": "/telegram-advertising-agency-india/",
         "kicker": "Market",
         "title": "Telegram Advertising Agency in India",
@@ -3821,6 +3827,332 @@
         "kicker": "Pricing",
         "title": "What Telegram Advertising Costs",
         "description": "What Telegram advertising actually costs in 2026 \u2014 CPM on Telegram Ads, channel placement pricing and the factors that move cost per subscriber."
+      }
+    ],
+    "relatedTitle": "Keep reading",
+    "pricing": false,
+    "cases": []
+  },
+  {
+    "slug": "telegram-ads-usa",
+    "kind": "landing",
+    "kicker": "USA · Telegram Ads",
+    "short": "Telegram Ads in the USA",
+    "title": "Telegram Ads in the USA: Cost, Rules and Setup (2026)",
+    "description": "What Telegram ads cost in the USA in December 2026, who you can reach, which offers are off limits, and how to run a first test. Dated prices.",
+    "metaLine": "Last updated: 31 Dec 2026 · Teles Ads",
+    "h1": "How Telegram advertising works in the USA",
+    "intro": "You set the country to United States, bid per 1,000 views, and your ad shows to people there. Between 14 November and 12 December 2026, 1,000 US views cost 0.68 Gram on average. The views are still affordable. The clicks got three times dearer since early autumn.",
+    "stats": [
+      {
+        "value": "0.68",
+        "label": "Gram per 1,000 US views"
+      },
+      {
+        "value": "1.08%",
+        "label": "of views were clicked"
+      },
+      {
+        "value": "0.063",
+        "label": "Gram per click"
+      }
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "All prices on this page come from ADSLY, a company that sells Telegram ad accounts and publishes what its own customers paid. It is not a neutral source, and it covers only campaigns aimed at the USA alone. Telegram itself publishes no averages. Gram is the coin Telegram's own ad platform bills in. It was called Toncoin until June 2026."
+      },
+      {
+        "type": "h2",
+        "id": "cost",
+        "n": 1,
+        "text": "What do Telegram ads cost in the USA?"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Window (2026)",
+          "Per 1,000 views",
+          "Click rate",
+          "Per click"
+        ],
+        "rows": [
+          [
+            "22 Aug to 3 Oct",
+            "0.39 Gram",
+            "1.97%",
+            "0.020 Gram"
+          ],
+          [
+            "14 Oct to 13 Nov",
+            "0.58 Gram",
+            "1.29%",
+            "0.045 Gram"
+          ],
+          [
+            "14 Nov to 12 Dec",
+            "0.68 Gram",
+            "1.08%",
+            "0.063 Gram"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Two things happened at once. Views went up by about 74%, and people clicked about half as often. Together that made a click three times as expensive. The last window covers 5.8 million views from 8 advertisers, and the biggest of them made up 42%, so one large campaign can move these numbers."
+      },
+      {
+        "type": "p",
+        "text": "In practice, 100 Gram at the December price buys about 147,000 US views and close to 1,600 clicks. A click is not a member yet. Your channel page still has to convince the person."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://adsly.pro/guides/telegram-ads-prices-december-2026/",
+            "text": "December prices at the source"
+          },
+          {
+            "href": "/telegram-ads-cpm/",
+            "text": "Prices in other countries"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "reach",
+        "n": 2,
+        "text": "Who do you reach on Telegram in the USA?"
+      },
+      {
+        "type": "p",
+        "text": "Nobody outside Telegram knows how many Americans use it. Telegram publishes no number for the USA. The last solid survey we found is old: in May 2022, Pew Research Center asked 10,188 US adults, and 27% had heard of Telegram while 2% regularly got news there. So plan for a focused audience and not for mass reach."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://www.pewresearch.org/short-reads/2022/12/16/key-facts-about-telegram/",
+            "text": "Pew Research Center: key facts about Telegram"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "targeting",
+        "n": 3,
+        "text": "An English channel is not an American audience"
+      },
+      {
+        "type": "p",
+        "text": "This is the mistake that costs the most here. English-language channels are read all over the world. If you pick channels by name, you pay for their readers wherever they live. If you need Americans, choose the country."
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Country: aim at users in the United States. Accounts paid in Gram have had country targeting since 22 August 2026 (ADSLY).",
+          "Channels: use this when the topic matters more than the place, for example a global crypto news channel.",
+          "Language: Telegram's rules ask that the ad, the channel it shows in and the page it leads to share one language (guideline 4.7).",
+          "Spanish: a US campaign can also run in Spanish. In ADSLY's data to 13 October 2026, Spanish-language trading communities were the dearest US group at 1.26 Gram per 1,000 views."
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "accounts",
+        "n": 4,
+        "text": "Which account do you need?"
+      },
+      {
+        "type": "table",
+        "head": [
+          "",
+          "Gram account",
+          "Euro account"
+        ],
+        "rows": [
+          [
+            "Where the ad can lead",
+            "Telegram channels and bots",
+            "Channels, bots and websites"
+          ],
+          [
+            "Lowest US bid per 1,000 views",
+            "0.10 Gram",
+            "€0.30"
+          ],
+          [
+            "Smallest top-up",
+            "20 Gram",
+            "€500"
+          ],
+          [
+            "Fee on top",
+            "None from Telegram",
+            "15 to 20% for the seller"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The link rule for Gram accounts is Telegram's own (ads.telegram.org, checked 31 December 2026). The other rows come from RA Agency's comparison, prices checked by them on 2 November 2026. They are for the euro account type now opened for the USA. Growing a channel? The Gram account is enough. Sending people to a website? You need the euro account."
+      },
+      {
+        "type": "h2",
+        "id": "rules",
+        "n": 5,
+        "text": "What can't you advertise to Americans?"
+      },
+      {
+        "type": "p",
+        "text": "There are two sets of rules: Telegram's and US law. Passing Telegram's review does not make an offer legal in the USA."
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Telegram refuses ads for gambling with real money, get-rich-quick offers, guaranteed returns and sports betting tips (ads.telegram.org/guidelines, sections 5.6 and 5.7).",
+          "Forex: whoever solicits retail forex orders must register with the CFTC, the US regulator.",
+          "Binary options: the CFTC and the SEC warn that these are legal for ordinary US customers only on a few registered US exchanges.",
+          "Crypto: the rules depend on the product and also on the state. Have a US lawyer look before you spend."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "So a channel that earns by sending members to an unregistered broker or a binary options site should not be aimed at the USA. Choose another market, or leave that offer out. This is general information and not legal advice."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/fraudadv_binaryoptions.html",
+            "text": "CFTC and SEC on binary options"
+          },
+          {
+            "href": "https://ads.telegram.org/guidelines",
+            "text": "Telegram's ad rules"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "neighbours",
+        "n": 6,
+        "text": "Is the USA the right first market?"
+      },
+      {
+        "type": "p",
+        "text": "If your channel is in English but not about America, compare the other English-speaking markets first. Same source, same window, 14 November to 12 December 2026:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Country",
+          "Per 1,000 views",
+          "Click rate",
+          "Per click (our math)"
+        ],
+        "rows": [
+          [
+            "USA",
+            "0.68 Gram",
+            "1.08%",
+            "0.063 Gram"
+          ],
+          [
+            "Australia",
+            "0.31 Gram",
+            "0.59%",
+            "0.053 Gram"
+          ],
+          [
+            "United Kingdom",
+            "0.32 Gram",
+            "1.07%",
+            "0.030 Gram"
+          ],
+          [
+            "Canada",
+            "0.27 Gram",
+            "3.48%",
+            "0.008 Gram"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A British click cost about half of an American one. Canada looks cheapest, but its click rate tripled within a month, so test it before you count on it. In all three countries one advertiser made up more than half of the views."
+      },
+      {
+        "type": "h2",
+        "id": "first-test",
+        "n": 7,
+        "text": "A first test for the US market"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          "Prepare the channel. Telegram wants a photo, a description and at least one post from the last two weeks. A new visitor wants a clear pinned post in English.",
+          "Write two ads of up to 160 characters. Change one idea between them, not five.",
+          "Set the country to United States and give both ads the same budget.",
+          "Wait for about 1,000 clicks in total. At the December price that is around 63 Gram and 93,000 views.",
+          "Compare the cost per new member, not the cost per view. Then stop the weaker ad."
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "with-us",
+        "n": 8,
+        "text": "Running a US campaign with Teles Ads"
+      },
+      {
+        "type": "p",
+        "text": "We work remotely with clients worldwide and have no office in the USA. Quotes are in US dollars. A managed 3-day test starts at $359, ad spend included. We check the offer against Telegram's rules first and promise no member numbers. The free ad plan button at the top opens our Telegram bot, in English."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How much do Telegram ads cost in the USA?",
+        "a": "In campaigns aimed only at the USA, 1,000 views cost 0.68 Gram on average between 14 November and 12 December 2026, and a click 0.063 Gram (ADSLY, a seller of ad accounts). In late summer the same click cost 0.020 Gram."
+      },
+      {
+        "q": "Can I target one US state or city?",
+        "a": "Plan at country level. The sources we checked describe targeting by country, language, topic and channel. We found no option for a single state or city."
+      },
+      {
+        "q": "Can I advertise forex or binary options to US users?",
+        "a": "Only if the company behind the offer has the US registration it needs. Offers from unregistered brokers and binary options sites should not be aimed at the USA, even when Telegram approves the ad."
+      },
+      {
+        "q": "Can a US campaign send people to my website?",
+        "a": "Yes, with a euro account from a reseller. An account paid in Gram can only link to Telegram channels and bots."
+      }
+    ],
+    "related": [
+      {
+        "href": "/telegram-ads-cpm/",
+        "kicker": "Benchmarks",
+        "title": "Telegram Ads CPM by country",
+        "description": "Measured prices per 1,000 views, from Peru to Bahrain, and what 100 Gram buys."
+      },
+      {
+        "href": "/how-to-advertise-on-telegram/",
+        "kicker": "How-to",
+        "title": "How to advertise on Telegram",
+        "description": "The steps from account to first campaign, for any country."
+      },
+      {
+        "href": "/telegram-ads-review/",
+        "kicker": "Rules",
+        "title": "Telegram Ads review",
+        "description": "How long the check takes and why ads are declined."
+      },
+      {
+        "href": "/case-studies/",
+        "kicker": "Proof",
+        "title": "Case studies",
+        "description": "Before and after numbers from the channels' own screenshots."
       }
     ],
     "relatedTitle": "Keep reading",
