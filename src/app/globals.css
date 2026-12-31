@@ -732,6 +732,9 @@ html:not(.js) .faq-a { height: auto; }
 [lang="pt-BR"] .sp-title, [lang="pt-BR"] h2[data-split] { line-height: 1.1; }
 .sp-intro { position: relative; z-index: 2; max-width: 44rem; font-size: 1.375rem; line-height: 1.4; }
 .sp-intro .ln { display: block; }
+.sp-hero-act { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; max-width: 44rem; margin-top: 1.75rem; }
+.sp-hero-act p { margin: 0; font-weight: 600; line-height: 1.4; }
+.sp-hero-act p a { text-decoration: underline; text-underline-offset: 0.2em; }
 .sp-stats { position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1rem; }
 .sp-stat { background: var(--card); border: 2px solid var(--ink); border-radius: 1.25rem; padding: 1rem 1.4rem; box-shadow: 0.35rem 0.35rem 0 var(--ink); transform: rotate(var(--r, 0deg)); display: flex; flex-direction: column; min-width: 11rem; }
 .sp-stat b { font-family: var(--f-display); font-weight: 800; font-stretch: 75%; text-transform: uppercase; font-size: 2.6rem; line-height: 0.9; color: var(--orange); }
@@ -874,7 +877,8 @@ ol.sp-list li::before { content: counter(li); width: 1.6rem; height: 1.6rem; lef
 
 /* Prompt 2 QW5: one real number per case study */
 .cs-headline { display: inline-block; margin: 0.8rem 0 0; padding: 0.35rem 1rem; border: 2px solid var(--ink); border-radius: 999px; background: var(--orange); color: var(--ink); font-weight: 800; font-size: 0.95rem; }
-.project-headline { display: block; margin-top: 0.35rem; font-size: 0.85rem; font-weight: 700; color: var(--orange); }
+.project-meta .project-arrow { grid-column: 3; grid-row: 1; }
+.project-headline { grid-column: 2; grid-row: 2; display: block; margin-top: -0.6rem; font-size: 0.85rem; font-weight: 700; color: var(--orange); }
 
 /* Prompt 2 QW4: live-bots showcase */
 .bots-grid { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.25rem; }

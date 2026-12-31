@@ -612,17 +612,24 @@
     "slug": "forex-ads",
     "kind": "landing",
     "kicker": "Forex Ads",
-    "h1": "Forex advertising, built for real traders",
-    "intro": "We run forex advertising campaigns for signal providers, educators, analysts and broker affiliates \u2014 primarily on Telegram, where most active forex communities already live.",
+    "h1": "Telegram advertising for Forex channel owners",
+    "intro": "Do you run a Forex signals, education or gold analysis channel on Telegram? We plan and run the ads that bring it new members: official Telegram Ads, paid posts in other channels, and Meta or Google where their rules allow it. Packages start at $359 for 3 days, ad spend included.",
+    "hero": {
+      "button": {
+        "label": "Request my channel audit",
+        "href": "/contact/"
+      },
+      "proof": "Forex Advance went from about 30,130 to 34,800 members in 13 days. [See what we did and what it cost](/work-forex-advance/)"
+    },
     "metaLine": "",
     "stats": [
       {
-        "value": "4",
-        "label": "Targeting axes"
+        "value": "$359",
+        "label": "3 days, ad spend included"
       },
       {
-        "value": "Yes",
-        "label": "Session-aware"
+        "value": "Free",
+        "label": "Channel audit first"
       },
       {
         "value": "Never",
@@ -634,15 +641,16 @@
         "type": "h2",
         "id": "who-this-is-for",
         "n": 1,
-        "text": "Who this is for \u2014 and who it isn't"
+        "text": "Who this is for, and who it isn't"
       },
       {
         "type": "list",
         "ordered": false,
         "items": [
-          "Licensed or compliant trading educators, signal channels and communities building an audience.",
-          "Forex, crypto and Web3 projects that can pass platform policy screening.",
-          "Affiliates and community owners promoting education \u2014 not investment advice."
+          "Forex signal channels that describe their service and promise no profit.",
+          "Educators and academies that use a channel to bring in students.",
+          "Channels that post gold (XAU/USD), index or currency analysis.",
+          "Broker affiliates, where the offer is lawful and the affiliate link is disclosed."
         ]
       },
       {
@@ -653,100 +661,213 @@
         "type": "list",
         "ordered": false,
         "items": [
-          "Anyone expecting guaranteed profits, returns or member counts \u2014 we do not offer those to anyone.",
-          "Offers that break Telegram's rules or ad-platform policies.",
-          "Unlicensed investment advice, or services targeting restricted jurisdictions."
+          "Anyone expecting guaranteed profits, returns or member counts. We do not offer those to anyone.",
+          "Offers that break Telegram's rules or an ad platform's policies.",
+          "Unlicensed investment advice, or services aimed at countries where they are not allowed."
         ]
       },
       {
         "type": "p",
-        "text": "We work in regulated niches only where lawful and compliant with platform rules and local advertising policy \u2014 the limits below apply to every forex engagement."
-      },
-      {
-        "type": "p",
-        "text": "Forex has the most crowded audience in trading and the most sophisticated one. The same person is subscribed to nine other channels, has seen every variation of the hype creative, and filters it instantly. Standing out means saying something concrete."
+        "text": "We work in regulated niches only where lawful. The rules of your readers' country apply as well as the platform's. We check the offer against each target country before any ad runs."
       },
       {
         "type": "h2",
-        "id": "where-forex-audiences-actually-are",
+        "id": "telegram-ads-or-paid-posts",
         "n": 2,
-        "text": "Where forex audiences actually are"
+        "text": "Telegram Ads or paid posts in other channels?"
       },
       {
         "type": "p",
-        "text": "Forex communities cluster tightly by language and session. Targeting is less about broad country selection and more about matching the trading session, the language and the instrument focus of the channel you are promoting."
+        "text": "There are two ways to reach Forex readers on Telegram, and they are bought differently. You can test both and compare the cost per new member."
+      },
+      {
+        "type": "table",
+        "stack": true,
+        "head": [
+          "",
+          "Telegram Ads",
+          "Paid post in another channel"
+        ],
+        "rows": [
+          [
+            "What you buy",
+            "Views, in an auction",
+            "One post, agreed with the channel owner"
+          ],
+          [
+            "What readers see",
+            "A sponsored message of up to 160 characters in public channels with 1,000 or more subscribers",
+            "A normal post, in the form the owner accepts"
+          ],
+          [
+            "Price",
+            "Per 1,000 views, and it changes by country. [See measured prices](/telegram-ads-cpm/)",
+            "Set by each owner"
+          ],
+          [
+            "What to check first",
+            "Whether your channel and offer can pass [Telegram's review](/telegram-ads-review/)",
+            "Recent views, the readers' language, and how long the post stays up"
+          ],
+          [
+            "How to count new members",
+            "The ad's own statistics show who joined after seeing it",
+            "A separate invite link for each channel"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The longer comparison is in [Telegram Ads vs channel placements](/blog/telegram-ads-vs-channel-placements/)."
+      },
+      {
+        "type": "h2",
+        "id": "what-telegram-checks",
+        "n": 3,
+        "text": "What Telegram checks before a Forex ad runs"
+      },
+      {
+        "type": "p",
+        "text": "From [Telegram's ad guidelines](https://ads.telegram.org/guidelines), read on 31 December 2026:"
       },
       {
         "type": "list",
         "ordered": false,
         "items": [
-          "Session alignment \u2014 London, New York and Asian session communities behave differently.",
-          "Language segmentation, which often matters more than country.",
-          "Instrument focus \u2014 majors, exotics, indices and gold attract different subscribers.",
-          "Experience level \u2014 beginner education and advanced analysis need separate creative."
+          "Your channel has a profile picture and a complete description.",
+          "Your channel has at least one post from the two weeks before the review.",
+          "The ad, your channel and the channels it targets use the same language.",
+          "If you sell a course or a paid group, the price and terms are clear.",
+          "Nothing offers an investment with a guaranteed return or claims insider tips."
         ]
       },
       {
-        "type": "h2",
-        "id": "creative-that-survives-a-sceptical-audience",
-        "n": 3,
-        "text": "Creative that survives a sceptical audience"
-      },
-      {
         "type": "p",
-        "text": "Experienced forex audiences discount any claim they cannot verify. Creative that describes the analysis method, the posting rhythm and the market focus consistently outperforms creative built on outcome claims."
+        "text": "Passing this list does not guarantee approval. Telegram decides on every ad."
       },
       {
         "type": "h2",
-        "id": "broker-and-affiliate-campaigns",
+        "id": "matching-ads-to-your-channel",
         "n": 4,
-        "text": "Broker and affiliate campaigns"
+        "text": "How we match the ads to your channel"
       },
       {
         "type": "p",
-        "text": "Broker promotion carries additional regulatory weight depending on jurisdiction. We check the target geography against the offer before committing spend, and we disclose affiliate relationships in the creative where required."
+        "text": "We start with language, trading session, instrument and experience level, because a reader who follows gold in the London session may not want a beginner course in another language. Two examples of how that changes the work:"
+      },
+      {
+        "type": "h3",
+        "text": "Example: a gold analysis channel"
+      },
+      {
+        "type": "p",
+        "text": "You post XAU/USD analysis before London opens. The ad says exactly that: the instrument, the session and how often you post. We look for channels whose readers follow gold in your language. Your pinned post shows a new member a recent analysis, not a profit screenshot."
+      },
+      {
+        "type": "h3",
+        "text": "Example: a Forex education community"
+      },
+      {
+        "type": "p",
+        "text": "You teach beginners and sell a course. The ad says what a beginner learns first and makes no claim about earnings. We keep it apart from ads for experienced traders, because the two need different words. Your pinned post leads to the first lesson."
+      },
+      {
+        "type": "h2",
+        "id": "members-but-no-enquiries",
+        "n": 5,
+        "text": "New members, but nobody writes to you?"
+      },
+      {
+        "type": "p",
+        "text": "Check these four things before you pay for another campaign:"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          "Pinned post: does it say what you post, how often and what to do next?",
+          "Language: is the channel in the same language as the ad?",
+          "Way to contact you: send yourself a test enquiry from another account and follow every step.",
+          "Reply time: is someone there to answer on the days the ads run?"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "More on this in [why channels lose members after a campaign](/blog/why-your-telegram-channel-loses-members-after-a-campaign/)."
+      },
+      {
+        "type": "h2",
+        "id": "what-it-costs",
+        "n": 6,
+        "text": "What it costs"
+      },
+      {
+        "type": "p",
+        "text": "Packages run from $359 for 3 days to $1,869 for a month, and each price includes the ad spend. Your countries, language and creative needs can change the final quote. [See all four packages](/telegram-ads-cost/)."
+      },
+      {
+        "type": "p",
+        "text": "One real example: Forex Advance used one Growth and two Pro packages, $3,957 in package value, and the channel grew by about 4,670 members in 13 days. That is about $0.85 for each added member. It is one campaign and not a forecast. The count also includes people who joined or left without seeing an ad, and it does not show how many became customers."
+      },
+      {
+        "type": "h2",
+        "id": "what-to-send",
+        "n": 7,
+        "text": "What to send for your channel audit"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Your channel link, and what you sell after someone joins.",
+          "Where your business is based.",
+          "Which countries and languages your new members should come from.",
+          "Your budget and when you want to start.",
+          "What your last campaign brought, if you ran one."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The audit is free. You get a written quote before anything is committed."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "href": "/contact/",
+            "text": "Request my channel audit"
+          }
+        ]
       }
     ],
     "faqs": [
       {
-        "q": "How do I advertise a forex channel?",
-        "a": "Targeted Telegram Ads plus direct placements in forex channels whose audience matches your session, language and instrument focus. The channel itself needs a clear pinned post explaining what subscribers receive and how often."
+        "q": "Can you promote my Forex signals channel?",
+        "a": "Often, yes. We first check your service, where the ad leads and which countries you want to reach. Telegram's ad rules ban offers of investment with guaranteed returns, so the ad says what you post and never what a member will earn. A risk warning alone does not make an offer allowed. If a route is closed for your channel, we tell you before we quote."
       },
       {
-        "q": "Can forex be advertised on Meta or Google?",
-        "a": "Both restrict financial services heavily and typically require verification or licensing evidence depending on jurisdiction. It is possible for some offers and impossible for others \u2014 we assess it per brief rather than assuming."
+        "q": "How do I advertise a Forex channel?",
+        "a": "Use Telegram Ads, paid posts in channels whose readers match your session, language and instruments, or both. Before the first ad runs, your channel needs a clear pinned post that says what members get and how often."
       },
       {
-        "q": "What does forex advertising cost?",
-        "a": "Forex is among the more competitive audiences, so cost per join usually sits above general-interest niches. The actual figure depends on target countries, language and channel quality. We estimate a range from the brief."
+        "q": "What does it cost to advertise a Forex channel?",
+        "a": "Our packages start at $359 for 3 days, and each price includes the ad spend. The cost per new member depends on your countries, language, offer and channel. We estimate a range from your brief and do not promise a number."
       },
       {
-        "q": "Do you advertise forex signals?",
-        "a": "Yes, provided the creative makes no profit or win-rate guarantees. We describe what the service delivers rather than what the subscriber will earn."
+        "q": "Can you help if my company and my readers are in different countries?",
+        "a": "Yes, after a check. Tell us where your business is based and which countries and languages your readers should come from. We check the offer for each country. Telegram Ads can be aimed at countries. A paid post reaches whoever reads that channel, so its location is only approximate."
       },
       {
-        "q": "Can you target specific countries?",
-        "a": "Yes. Both Telegram Ads and direct placements allow geographic focus, though placement targeting is approximate and depends on the host channel's actual audience rather than its stated one."
+        "q": "Can Forex be advertised on Meta or Google?",
+        "a": "Both restrict financial services heavily and typically require verification or licensing evidence depending on jurisdiction. It is possible for some offers and impossible for others, so we check each brief instead of assuming."
       }
     ],
     "related": [
       {
-        "href": "/trading-ads/",
-        "kicker": "Trading Ads",
-        "title": "Trading Ads Agency | Trading Advertising",
-        "description": "Trading advertising agency for signal channels, educators and trading communities. Compliant creative, targeted Telegram campaigns and honest reporting."
-      },
-      {
-        "href": "/binary-trading-ads/",
-        "kicker": "Binary Trading",
-        "title": "Binary Trading Ads & Advertising Agency",
-        "description": "Binary trading advertising for signal channels and educators, where lawful. Compliant creative, targeted Telegram placement and transparent reporting."
-      },
-      {
-        "href": "/crypto-ads/",
-        "kicker": "Crypto & Web3",
-        "title": "Crypto Advertising Agency | Web3 Ads",
-        "description": "Crypto and Web3 advertising agency. Telegram campaigns, community growth and creative for tokens, exchanges, DeFi products and NFT projects."
+        "href": "/telegram-ads-cost/",
+        "kicker": "Pricing Guide",
+        "title": "Telegram Advertising Cost & Pricing Explained | TELES ADS",
+        "description": "What Telegram advertising actually costs in 2026 \u2014 CPM on Telegram Ads, channel placement pricing, and the factors that move cost per subscriber."
       },
       {
         "href": "/telegram-advertising/",
@@ -755,14 +876,32 @@
         "description": "TELES ADS is a Telegram advertising agency running paid Telegram Ads, channel placements and campaign management for trading, crypto and online businesses."
       },
       {
+        "href": "/telegram-advertising-agency-uae/",
+        "kicker": "Market",
+        "title": "Telegram Advertising Agency in UAE & Dubai",
+        "description": "Telegram-first advertising for the UAE and Gulf: expat trading communities, Arabic and South Asian-language channels, compliant creative."
+      },
+      {
+        "href": "/trading-ads/",
+        "kicker": "Trading Ads",
+        "title": "Trading Ads Agency | Trading Advertising",
+        "description": "Trading advertising agency for signal channels, educators and trading communities. Compliant creative, targeted Telegram campaigns and honest reporting."
+      },
+      {
+        "href": "/blog/advertising-trading-channels-without-breaking-compliance/",
+        "kicker": "Insights",
+        "title": "Advertising trading channels without breaking compliance",
+        "description": "How to promote trading offers without policy rejections or fake promises."
+      },
+      {
         "href": "/blog/telegram-vs-facebook-ads-for-trading/",
         "kicker": "Comparison",
         "title": "Telegram vs Facebook ads for trading",
         "description": "Where trading ads actually work: intent, policy reality and how to split budget."
       }
     ],
-    "title": "Forex Ads Agency | Forex Advertising | TELES ADS",
-    "description": "Forex advertising agency for signal channels, educators and brokers. Targeted Telegram campaigns, compliant creative and transparent cost-per-join reporting.",
+    "title": "Telegram Ads Agency for Forex Channels | TELES ADS",
+    "description": "Own a Forex channel on Telegram? Compare Telegram Ads and paid posts, see a real campaign with its cost, and send us your channel for a free audit.",
     "date": null,
     "short": "Forex Ads",
     "cases": [
@@ -770,6 +909,9 @@
       "fxtradingvision",
       "forex-gold-analysis"
     ],
+    "records": {
+      "forex-gold-analysis": "/case-studies/#forex-gold-analysis"
+    },
     "pricing": false
   },
   {

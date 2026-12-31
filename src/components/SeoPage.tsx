@@ -1,5 +1,5 @@
 import React from "react";
-import { Swirl, Faq, Related, Cta, Cases, PlansInner, type RelatedLink } from "./ui";
+import { Talk, Swirl, Faq, Related, Cta, Cases, PlansInner, type RelatedLink } from "./ui";
 import { lastChanged, formatDate } from "@/lib/seo";
 import { EN, type Ui } from "@/lib/intl";
 
@@ -20,6 +20,10 @@ export type ContentPage = {
   stats: { value: string; label: string }[]; body: Block[]; faqs: { q: string; a: string }[]; related: RelatedLink[];
   title: string; description: string; date?: string | null; short?: string; cases?: string[]; pricing?: boolean; relatedTitle?: string;
   category?: string; readMeta?: string;
+  /** Optional button and proof line under the intro. */
+  hero?: { button: { label: string; href: string }; proof: string };
+  /** Written record to open for a client card that has no case-study page. */
+  records?: Record<string, string>;
 };
 
 const STICKER_R = [-5, 4, -3, 6];
@@ -125,6 +129,12 @@ export default function SeoPage({ page, stage, ui = EN }: { page: ContentPage; s
         {post && <p className="sp-meta">Updated {formatDate(lastChanged(`/blog/${page.slug}/`))}</p>}
         <h1 className="sp-title">{page.h1}</h1>
         <p className="sp-intro">{page.intro}</p>
+        {page.hero && (
+          <div className="sp-hero-act">
+            <Talk label={page.hero.button.label} href={page.hero.button.href} />
+            <p><Linked text={page.hero.proof} /></p>
+          </div>
+        )}
         {page.stats.length > 0 && (
           <div className="sp-stats">
             {page.stats.map((s, i) => (
@@ -150,7 +160,7 @@ export default function SeoPage({ page, stage, ui = EN }: { page: ContentPage; s
           <p className="plans-note">Reach figures are campaign targets, not guarantees. Prices are starting points and include the ad spend; a written quote confirms scope.</p>
         </section>
       )}
-      <Cases slugs={page.cases ?? []} />
+      <Cases slugs={page.cases ?? []} records={page.records} />
       <Faq faqs={page.faqs} heading={ui.faqTitle} kicker={ui.faqKicker} />
       <Related links={page.related} title={page.relatedTitle ?? "Keep reading"} kicker={ui.related} />
       <Cta text={post ? "Want this run for you instead of by you?" : undefined} ui={ui} />

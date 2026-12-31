@@ -30,10 +30,10 @@ export const clientBySlug = (slug: string): Client => {
 };
 
 /** Work card: clip-reveal on scroll, brush + second image on hover. Non-case clients open a before/after lightbox. */
-export function ProjectCardInner({ slug }: { slug: string }) {
+export function ProjectCardInner({ slug, record }: { slug: string; record?: string }) {
   const c = clientBySlug(slug);
-  const href = c.caseStudy ? `/work-${c.slug}/` : `/assets/clients/${c.slug}-after.jpg`;
-  const lightbox = c.caseStudy ? {} : { "data-lightbox": c.slug, "data-name": c.name };
+  const href = record ?? (c.caseStudy ? `/work-${c.slug}/` : `/assets/clients/${c.slug}-after.jpg`);
+  const lightbox = record || c.caseStudy ? {} : { "data-lightbox": c.slug, "data-name": c.name };
   return (
     <a className="project" href={href} style={{ ["--c" as string]: c.color }} {...lightbox}>
       <div className="project-media" data-hover={`/assets/cases/hover-${c.slug}.jpg`}>
@@ -114,12 +114,12 @@ export function Cta({ ui = EN, text = ui.cta }: { text?: string; ui?: Ui }) {
   );
 }
 
-export function Cases({ slugs }: { slugs: string[] }) {
+export function Cases({ slugs, records = {} }: { slugs: string[]; records?: Record<string, string> }) {
   if (!slugs.length) return null;
   return (
     <section className="work sp-cases">
       <div className="sec-head"><p className="kicker">Proof</p><h2 className="sec-title dual" data-split="">Channels <br />we grew</h2></div>
-      <div className="projects">{slugs.map((s) => <ProjectCardInner key={s} slug={s} />)}</div>
+      <div className="projects">{slugs.map((s) => <ProjectCardInner key={s} slug={s} record={records[s]} />)}</div>
     </section>
   );
 }

@@ -332,34 +332,77 @@ A: Yes — copy, banners, video concepts and landing pages. Creative is usually 
 Source: https://telesads.com/forex-ads
 
 Forex Ads
-# Forex advertising, built for real traders
-We run forex advertising campaigns for signal providers, educators, analysts and broker affiliates — primarily on Telegram, where most active forex communities already live.
-Forex has the most crowded audience in trading and the most sophisticated one. The same person is subscribed to nine other channels, has seen every variation of the hype creative, and filters it instantly. Standing out means saying something concrete.
+# Telegram advertising for Forex channel owners
+Do you run a Forex signals, education or gold analysis channel on Telegram? We plan and run the ads that bring it new members: official Telegram Ads, paid posts in other channels, and Meta or Google where their rules allow it. Packages start at $359 for 3 days, ad spend included.
+Forex Advance went from about 30,130 to 34,800 members in 13 days. See what we did and what it cost: https://telesads.com/work-forex-advance/
 
-## Where forex audiences actually are
-Forex communities cluster tightly by language and session. Targeting is less about broad country selection and more about matching the trading session, the language and the instrument focus of the channel you are promoting.
-- Session alignment — London, New York and Asian session communities behave differently.
-- Language segmentation, which often matters more than country.
-- Instrument focus — majors, exotics, indices and gold attract different subscribers.
-- Experience level — beginner education and advanced analysis need separate creative.
+## Who this is for, and who it isn't
+- Forex signal channels that describe their service and promise no profit.
+- Educators and academies that use a channel to bring in students.
+- Channels that post gold (XAU/USD), index or currency analysis.
+- Broker affiliates, where the offer is lawful and the affiliate link is disclosed.
+And who it isn't for
+- Anyone expecting guaranteed profits, returns or member counts. We do not offer those to anyone.
+- Offers that break Telegram's rules or an ad platform's policies.
+- Unlicensed investment advice, or services aimed at countries where they are not allowed.
+We work in regulated niches only where lawful. The rules of your readers' country apply as well as the platform's. We check the offer against each target country before any ad runs.
 
-## Creative that survives a sceptical audience
-Experienced forex audiences discount any claim they cannot verify. Creative that describes the analysis method, the posting rhythm and the market focus consistently outperforms creative built on outcome claims.
+## Telegram Ads or paid posts in other channels?
+There are two ways to reach Forex readers on Telegram, and they are bought differently. You can test both and compare the cost per new member.
+- What you buy: Telegram Ads: Views, in an auction. Paid post: One post, agreed with the channel owner.
+- What readers see: Telegram Ads: A sponsored message of up to 160 characters in public channels with 1,000 or more subscribers. Paid post: A normal post, in the form the owner accepts.
+- Price: Telegram Ads: Per 1,000 views, and it changes by country. See measured prices (https://telesads.com/telegram-ads-cpm/). Paid post: Set by each owner.
+- What to check first: Telegram Ads: Whether your channel and offer can pass Telegram's review (https://telesads.com/telegram-ads-review/). Paid post: Recent views, the readers' language, and how long the post stays up.
+- How to count new members: Telegram Ads: The ad's own statistics show who joined after seeing it. Paid post: A separate invite link for each channel.
+The longer comparison is in Telegram Ads vs channel placements (https://telesads.com/blog/telegram-ads-vs-channel-placements/).
 
-## Broker and affiliate campaigns
-Broker promotion carries additional regulatory weight depending on jurisdiction. We check the target geography against the offer before committing spend, and we disclose affiliate relationships in the creative where required.
+## What Telegram checks before a Forex ad runs
+From [Telegram's ad guidelines](https://ads.telegram.org/guidelines), read on 31 December 2026:
+- Your channel has a profile picture and a complete description.
+- Your channel has at least one post from the two weeks before the review.
+- The ad, your channel and the channels it targets use the same language.
+- If you sell a course or a paid group, the price and terms are clear.
+- Nothing offers an investment with a guaranteed return or claims insider tips.
+Passing this list does not guarantee approval. Telegram decides on every ad.
+
+## How we match the ads to your channel
+We start with language, trading session, instrument and experience level, because a reader who follows gold in the London session may not want a beginner course in another language. Two examples of how that changes the work:
+### Example: a gold analysis channel
+You post XAU/USD analysis before London opens. The ad says exactly that: the instrument, the session and how often you post. We look for channels whose readers follow gold in your language. Your pinned post shows a new member a recent analysis, not a profit screenshot.
+### Example: a Forex education community
+You teach beginners and sell a course. The ad says what a beginner learns first and makes no claim about earnings. We keep it apart from ads for experienced traders, because the two need different words. Your pinned post leads to the first lesson.
+
+## New members, but nobody writes to you?
+Check these four things before you pay for another campaign:
+1. Pinned post: does it say what you post, how often and what to do next?
+2. Language: is the channel in the same language as the ad?
+3. Way to contact you: send yourself a test enquiry from another account and follow every step.
+4. Reply time: is someone there to answer on the days the ads run?
+More on this in why channels lose members after a campaign (https://telesads.com/blog/why-your-telegram-channel-loses-members-after-a-campaign/).
+
+## What it costs
+Packages run from $359 for 3 days to $1,869 for a month, and each price includes the ad spend. Your countries, language and creative needs can change the final quote. See all four packages (https://telesads.com/telegram-ads-cost/).
+One real example: Forex Advance used one Growth and two Pro packages, $3,957 in package value, and the channel grew by about 4,670 members in 13 days. That is about $0.85 for each added member. It is one campaign and not a forecast. The count also includes people who joined or left without seeing an ad, and it does not show how many became customers.
+
+## What to send for your channel audit
+- Your channel link, and what you sell after someone joins.
+- Where your business is based.
+- Which countries and languages your new members should come from.
+- Your budget and when you want to start.
+- What your last campaign brought, if you ran one.
+The audit is free. You get a written quote before anything is committed.
 
 ## Common questions
-Q: How do I advertise a forex channel?
-A: Targeted Telegram Ads plus direct placements in forex channels whose audience matches your session, language and instrument focus. The channel itself needs a clear pinned post explaining what subscribers receive and how often.
-Q: Can forex be advertised on Meta or Google?
-A: Both restrict financial services heavily and typically require verification or licensing evidence depending on jurisdiction. It is possible for some offers and impossible for others — we assess it per brief rather than assuming.
-Q: What does forex advertising cost?
-A: Forex is among the more competitive audiences, so cost per join usually sits above general-interest niches. The actual figure depends on target countries, language and channel quality. We estimate a range from the brief.
-Q: Do you advertise forex signals?
-A: Yes, provided the creative makes no profit or win-rate guarantees. We describe what the service delivers rather than what the subscriber will earn.
-Q: Can you target specific countries?
-A: Yes. Both Telegram Ads and direct placements allow geographic focus, though placement targeting is approximate and depends on the host channel's actual audience rather than its stated one.
+Q: Can you promote my Forex signals channel?
+A: Often, yes. We first check your service, where the ad leads and which countries you want to reach. Telegram's ad rules ban offers of investment with guaranteed returns, so the ad says what you post and never what a member will earn. A risk warning alone does not make an offer allowed. If a route is closed for your channel, we tell you before we quote.
+Q: How do I advertise a Forex channel?
+A: Use Telegram Ads, paid posts in channels whose readers match your session, language and instruments, or both. Before the first ad runs, your channel needs a clear pinned post that says what members get and how often.
+Q: What does it cost to advertise a Forex channel?
+A: Our packages start at $359 for 3 days, and each price includes the ad spend. The cost per new member depends on your countries, language, offer and channel. We estimate a range from your brief and do not promise a number.
+Q: Can you help if my company and my readers are in different countries?
+A: Yes, after a check. Tell us where your business is based and which countries and languages your readers should come from. We check the offer for each country. Telegram Ads can be aimed at countries. A paid post reaches whoever reads that channel, so its location is only approximate.
+Q: Can Forex be advertised on Meta or Google?
+A: Both restrict financial services heavily and typically require verification or licensing evidence depending on jurisdiction. It is possible for some offers and impossible for others, so we check each brief instead of assuming.
 
 ---
 Source: https://telesads.com/crypto-ads
