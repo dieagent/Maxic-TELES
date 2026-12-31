@@ -84,7 +84,7 @@
       },
       {
         "q": "How much does Telegram advertising cost?",
-        "a": "Cost depends on niche, target countries, objective, competition for the same audience and whether you need creative produced. Official Telegram Ads are priced on CPM; direct channel placements are priced per post and vary widely by channel quality. Starting prices are published on our cost guide \u2014 Starter $359 for 3 days up to Elite $1,869 a month \u2014 and the final quote follows a short discovery."
+        "a": "Cost depends on niche, target countries, objective, competition for the same audience and whether you need creative produced. Official Telegram Ads are priced on CPM; direct channel placements are priced per post and vary widely by channel quality. Starting prices are published on our cost guide \u2014 Premium $359 for 3 days up to Luxury $1,869 a month \u2014 and the final quote follows a short discovery."
       },
       {
         "q": "Can you advertise a trading or crypto channel on Telegram?",
@@ -613,13 +613,13 @@
     "kind": "landing",
     "kicker": "Forex Ads",
     "h1": "Telegram advertising for Forex channel owners",
-    "intro": "Do you run a Forex signals, education or gold analysis channel on Telegram? We plan and run the ads that bring it new members: official Telegram Ads, paid posts in other channels, and Meta or Google where their rules allow it. Packages start at $359 for 3 days, ad spend included.",
+    "intro": "Do you run a Forex education, signals or gold analysis channel on Telegram? We compare official Telegram Ads with paid posts in channels whose readers match yours, check your offer, language, target countries and channel, and then recommend where to advertise. Tell us whether you want course enquiries, webinar sign-ups or readers who stay, so we can agree how the result is counted. Packages start at $359 for 3 days, ad spend included.",
     "hero": {
       "button": {
         "label": "Request my channel audit",
         "href": "/contact/"
       },
-      "proof": "Forex Advance went from about 30,130 to 34,800 members in 13 days. [See what we did and what it cost](/work-forex-advance/)"
+      "proof": "Forex Advance went from about 30,130 to 34,800 members in 13 days. [See the 13-day Forex Advance campaign](/work-forex-advance/) \u00b7 [Check what each package covers](/telegram-ads-cost/#what-we-charge)"
     },
     "metaLine": "",
     "stats": [
@@ -807,7 +807,7 @@
       },
       {
         "type": "p",
-        "text": "One real example: Forex Advance used one Growth and two Pro packages, $3,957 in package value, and the channel grew by about 4,670 members in 13 days. That is about $0.85 for each added member. It is one campaign and not a forecast. The count also includes people who joined or left without seeing an ad, and it does not show how many became customers."
+        "text": "One real example: Forex Advance used one Affordable and two Expensive packages, $3,957 in package value, and the displayed member count rose by about 4,670 in 13 days. That is about $0.85 per net member increase ($3,957 \u00f7 4,670). It is package value divided by net growth, not the ad cost of each paid join. It is one campaign and not a forecast. The count also includes people who joined or left without seeing an ad, and it does not show how many became customers."
       },
       {
         "type": "h2",
@@ -831,6 +831,10 @@
         "text": "The audit is free. You get a written quote before anything is committed."
       },
       {
+        "type": "p",
+        "text": "Is your business in Dubai, or are your readers in the UAE? Our [UAE page](/telegram-advertising-agency-uae/) covers the languages and rules there. You can also send the brief through our [contact page](/contact/) instead of the bot."
+      },
+      {
         "type": "links",
         "items": [
           {
@@ -843,11 +847,15 @@
     "faqs": [
       {
         "q": "Can you promote my Forex signals channel?",
-        "a": "Often, yes. We first check your service, where the ad leads and which countries you want to reach. Telegram's ad rules ban offers of investment with guaranteed returns, so the ad says what you post and never what a member will earn. A risk warning alone does not make an offer allowed. If a route is closed for your channel, we tell you before we quote."
+        "a": "Often, yes. We first check your service, where the ad leads, which countries you want to reach and what those countries and the ad platform allow. Telegram's ad rules ban offers of investment with guaranteed returns, so the ad says what you post and never what a member will earn. Calling it education, or adding a risk warning, does not make an offer allowed. Crypto, broker affiliate and binary options offers get their own checks. If a route is closed for your channel, we tell you before we quote."
       },
       {
         "q": "How do I advertise a Forex channel?",
         "a": "Use Telegram Ads, paid posts in channels whose readers match your session, language and instruments, or both. Before the first ad runs, your channel needs a clear pinned post that says what members get and how often."
+      },
+      {
+        "q": "Should I buy Telegram Ads or a paid post in another channel?",
+        "a": "For a paid post, compare the channel's recent post views at the same age, how long the post stays up, and who reads it. For Telegram Ads, check which targeting your account has, whether your channel can be the destination, and what the ad statistics will show. Then judge both by the same result you agreed on, such as enquiries, not by views."
       },
       {
         "q": "What does it cost to advertise a Forex channel?",
@@ -900,7 +908,7 @@
         "description": "Where trading ads actually work: intent, policy reality and how to split budget."
       }
     ],
-    "title": "Telegram Ads Agency for Forex Channels | TELES ADS",
+    "title": "Telegram Ads Agency for Forex Channel Owners | TELES ADS",
     "description": "Own a Forex channel on Telegram? Compare Telegram Ads and paid posts, see a real campaign with its cost, and send us your channel for a free audit.",
     "date": null,
     "short": "Forex Ads",
@@ -1578,11 +1586,11 @@
     "body": [
       {
         "type": "p",
-        "text": "The direct answer: TELES ADS packages start at $359 for a 3-day Starter sprint, with Growth at $1,159 for two weeks, Pro at $1,399 and Elite at $1,869 monthly. Official Telegram Ads bill on a CPM auction while direct placements are negotiated flat fees. Our package prices include the ad spend. The final number still depends on niche, countries and objective. That is why every engagement starts with the free channel audit, not a guess."
+        "text": "The direct answer: TELES ADS packages start at $359 for a 3-day Premium sprint, with Affordable at $1,159 for two weeks, Expensive at $1,399 and Luxury at $1,869 monthly. Official Telegram Ads bill on a CPM auction while direct placements are negotiated flat fees. Our package prices include the ad spend. The final number still depends on niche, countries and objective. That is why every engagement starts with the free channel audit, not a guess."
       },
       {
         "type": "p",
-        "text": "Two mechanisms price differently. The official Telegram Ads platform sells impressions on a CPM basis with a minimum commitment. Direct channel placements sell a post at a negotiated flat fee. Your effective cost per subscriber comes from combining both with your creative's conversion rate."
+        "text": "Two mechanisms price differently. The official Telegram Ads platform sells impressions on a CPM basis. Telegram's lowest bid is 0.1 Gram per 1,000 views, and the resellers that open ad accounts set their own minimum deposit, for example \u20ac500 at Adsly (read on its site in December 2026). Direct channel placements sell a post at a negotiated flat fee. Your effective cost per subscriber comes from combining both with your creative's conversion rate."
       },
       {
         "type": "h2",
@@ -1613,7 +1621,7 @@
       },
       {
         "type": "p",
-        "text": "Official Ads give you cleaner targeting, transparent delivery and platform-level reporting, with a minimum spend that puts it out of reach for very small budgets. Direct placements have a lower entry cost and can deliver excellent results from a well-matched channel, but quality varies enormously and vetting is essential."
+        "text": "Official Ads give you cleaner targeting, transparent delivery and platform-level reporting, although a reseller's minimum deposit can put it out of reach for very small budgets. Direct placements have a lower entry cost and can deliver excellent results from a well-matched channel, but quality varies enormously and vetting is essential."
       },
       {
         "type": "h2",
@@ -1633,7 +1641,7 @@
       },
       {
         "type": "p",
-        "text": "Our current owner-provided package starting prices (USD) are Starter $359 / 3 days, Growth $1,159 / 2 weeks, Pro $1,399 / 3 weeks, and Elite $1,869 / month. These are not guaranteed totals or reach promises. Each price includes the ad spend. For exact scope and a custom quote, share your niche, destination, countries, objective, budget, creative needs, duration and compliance details."
+        "text": "Package terms as of 31 December 2026, in USD: Premium $359 / 3 days, Affordable $1,159 / 2 weeks, Expensive $1,399 / 3 weeks, and Luxury $1,869 / month. Each price includes the ad spend. We don't guarantee member counts, enquiries or profits. These are the same four packages we post on our Telegram channel. For exact scope and a custom quote, share your niche, destination, countries, objective, budget, creative needs, duration and compliance details."
       },
       {
         "type": "table",
@@ -1644,22 +1652,22 @@
         ],
         "rows": [
           [
-            "Starter",
+            "Premium",
             "$359",
             "3 days"
           ],
           [
-            "Growth",
+            "Affordable",
             "$1,159",
             "2 weeks"
           ],
           [
-            "Pro",
+            "Expensive",
             "$1,399",
             "3 weeks"
           ],
           [
-            "Elite",
+            "Luxury",
             "$1,869",
             "Monthly"
           ]
@@ -1696,11 +1704,11 @@
       },
       {
         "q": "Is there a minimum budget for Telegram Ads?",
-        "a": "The official platform sets a minimum commitment that can change. Our lowest listed package starts at $359 / 3 days, and that price includes the ad spend. Smaller budgets may be better suited to direct channel placements; we confirm fit in a custom quote."
+        "a": "Telegram publishes no minimum budget; its lowest bid is 0.1 Gram per 1,000 views. Resellers that open ad accounts set their own minimum deposit. Our lowest listed package starts at $359 / 3 days, and that price includes the ad spend. Smaller budgets may be better suited to direct channel placements; we confirm fit in a custom quote."
       },
       {
         "q": "Are the listed package prices final quotes?",
-        "a": "No. Starter starts at $359 / 3 days, Growth at $1,159 / 2 weeks, Pro at $1,399 / 3 weeks and Elite at $1,869 / month. Each price includes the ad spend. Exact scope and total cost need a written quote; results are not guaranteed."
+        "a": "No. Premium starts at $359 / 3 days, Affordable at $1,159 / 2 weeks, Expensive at $1,399 / 3 weeks and Luxury at $1,869 / month. Each price includes the ad spend. Exact scope and total cost need a written quote; results are not guaranteed."
       },
       {
         "q": "What does creative production add?",
@@ -1824,7 +1832,7 @@
       },
       {
         "value": "$359",
-        "label": "3-day managed Starter"
+        "label": "3-day managed Premium"
       }
     ],
     "body": [
@@ -1908,7 +1916,7 @@
         "items": [
           "Measured India CPM: \u20ac0.25 \u2248 \u20b927 per 1,000 impressions at the data window's conversion rate \u2014 indicative only; your bank's rate on the day governs.",
           "Typical self-serve reseller entry: \u20ac500 minimum ad budget \u2248 \u20b953,060, plus a commission on every top-up \u2014 commonly 30% in forex and trading niches (Adsly India guide, Oct 2026).",
-          "TELES ADS packages are quoted in USD \u2014 Starter $359 / 3 days, Growth $1,159 / 2 weeks, Pro $1,399 / 3 weeks, Elite $1,869 / month \u2014 and the written quote confirms the INR equivalent before anything starts."
+          "TELES ADS packages are quoted in USD \u2014 Premium $359 / 3 days, Affordable $1,159 / 2 weeks, Expensive $1,399 / 3 weeks, Luxury $1,869 / month \u2014 and the written quote confirms the INR equivalent before anything starts."
         ]
       },
       {
@@ -1994,7 +2002,7 @@
       },
       {
         "type": "p",
-        "text": "Planning a first India test? New clients message @TeIeAd \u2014 the 24-hour channel audit is free, and Starter starts any day. To set it up yourself, read [how to advertise on Telegram](/how-to-advertise-on-telegram/)."
+        "text": "Planning a first India test? New clients message @TeIeAd \u2014 the 24-hour channel audit is free, and Premium starts any day. To set it up yourself, read [how to advertise on Telegram](/how-to-advertise-on-telegram/)."
       }
     ],
     "faqs": [
@@ -2004,7 +2012,7 @@
       },
       {
         "q": "What is the minimum budget for Telegram Ads in India?",
-        "a": "Telegram publishes no minimum for the official platform (floor CPM 0.1 Gram), but self-serve resellers work from a \u20ac500 ad budget \u2014 about \u20b953,060 at the October 2026 rate \u2014 plus a commission on top-ups. Our managed Starter starts at $359 with the ad spend included."
+        "a": "Telegram publishes no minimum for the official platform (floor CPM 0.1 Gram), but self-serve resellers work from a \u20ac500 ad budget \u2014 about \u20b953,060 at the October 2026 rate \u2014 plus a commission on top-ups. Our managed Premium starts at $359 with the ad spend included."
       },
       {
         "q": "Are India CPMs low?",
@@ -2184,7 +2192,7 @@
       },
       {
         "type": "p",
-        "text": "Run Telegram as the conversion engine for community growth \u2014 it is where the join happens \u2014 and Meta as cheap discovery that warms the same audience if budget allows. A same-budget A/B across the two, measured on cost per joined member, settles it for your exact niche in about two weeks. That test is built into our Starter sprint ($359 / 3 days) and Growth plan ($1,159 / 2 weeks). The setup is explained in [how to advertise on Telegram](/how-to-advertise-on-telegram/)."
+        "text": "Run Telegram as the conversion engine for community growth \u2014 it is where the join happens \u2014 and Meta as cheap discovery that warms the same audience if budget allows. A same-budget A/B across the two, measured on cost per joined member, settles it for your exact niche in about two weeks. That test is built into our Premium sprint ($359 / 3 days) and Affordable plan ($1,159 / 2 weeks). The setup is explained in [how to advertise on Telegram](/how-to-advertise-on-telegram/)."
       },
       {
         "type": "h2",
@@ -2850,7 +2858,7 @@
       },
       {
         "q": "How are engagements structured?",
-        "a": "Managed packages from $359 for a 3-day campaign up to monthly retainers, including the ad spend, creative, targeting, placement management and reporting. Reach figures are targets, not guarantees."
+        "a": "Managed packages from $359 for a 3-day campaign up to monthly retainers, including the ad spend, creative, targeting, placement management and reporting. Member counts and profits are not guaranteed."
       }
     ],
     "related": [
@@ -3778,7 +3786,7 @@
       },
       {
         "type": "p",
-        "text": "Packages start at $359 for a 3-day managed test (Premium), with two-week, three-week and monthly engagements at $1,159, $1,399 and $1,869. Reach figures are targets, not guarantees. How far a test budget goes depends on the account type: euro and Gram prices for India differ a lot. Every engagement includes the ad spend, creative, targeting, placement management and reporting; you approve the channel lists before launch. Packages are quoted in USD; the INR equivalent depends on your bank's rate on the day, and the written quote confirms the exact amount before anything starts. You can also compare [the prices other Telegram ads agencies publish](/best-telegram-ads-agencies/)."
+        "text": "Packages start at $359 for a 3-day managed test (Premium), with two-week, three-week and monthly engagements at $1,159, $1,399 and $1,869. Member counts and profits are not guaranteed. How far a test budget goes depends on the account type: euro and Gram prices for India differ a lot. Every engagement includes the ad spend, creative, targeting, placement management and reporting; you approve the channel lists before launch. Packages are quoted in USD; the INR equivalent depends on your bank's rate on the day, and the written quote confirms the exact amount before anything starts. You can also compare [the prices other Telegram ads agencies publish](/best-telegram-ads-agencies/)."
       },
       {
         "type": "h2",
@@ -3794,7 +3802,7 @@
     "faqs": [
       {
         "q": "How much does Telegram advertising cost in India?",
-        "a": "On euro accounts India measured \u20ac0.25 per 1,000 views on 3 October 2026, second lowest of 15 countries. On Telegram's own platform it measured 0.74 Gram in December 2026, well above the 0.1 Gram minimum (both ADSLY). Managed engagements at TELES ADS start at $359 for a 3-day campaign, with monthly retainers from $1,869. Reach figures are targets, not guarantees."
+        "a": "On euro accounts India measured \u20ac0.25 per 1,000 views on 3 October 2026, second lowest of 15 countries. On Telegram's own platform it measured 0.74 Gram in December 2026, well above the 0.1 Gram minimum (both ADSLY). Managed engagements at TELES ADS start at $359 for a 3-day campaign, with monthly retainers from $1,869. Member counts and profits are not guaranteed."
       },
       {
         "q": "Can you promote a forex or crypto signal channel in India?",
@@ -7613,7 +7621,7 @@
         "href": "/telegram-ads-cost/",
         "kicker": "Pricing",
         "title": "What Telegram Advertising Costs",
-        "description": "Published packages from $359 for a 3-day campaign up to $1,869/month. Reach figures are targets, not guarantees."
+        "description": "Published packages from $359 for a 3-day campaign up to $1,869/month. Member counts and profits are not guaranteed."
       },
       {
         "href": "/telegram-ads-cpm/",
@@ -7667,7 +7675,7 @@
       },
       {
         "value": "$359",
-        "label": "3-day managed Starter"
+        "label": "3-day managed Premium"
       }
     ],
     "body": [
@@ -7739,7 +7747,7 @@
       },
       {
         "q": "What is the best Telegram ads agency in 2026?",
-        "a": "There is no verified #1 \u2014 anyone claiming \"best\" without published evidence is selling you a ranking, not a service. The better question: which agency can show you prices, dated results and compliance in writing? TELES ADS can: $359 Starter, +7,800 members in 12 days ($5,607), and a written policy check on every creative. Buyer's guide: telesads.com/best-telegram-ads-agencies/"
+        "a": "There is no verified #1 \u2014 anyone claiming \"best\" without published evidence is selling you a ranking, not a service. The better question: which agency can show you prices, dated results and compliance in writing? TELES ADS can: $359 Premium, +7,800 members in 12 days ($5,607), and a written policy check on every creative. Buyer's guide: telesads.com/best-telegram-ads-agencies/"
       },
       {
         "q": "Which agency runs Telegram ads for forex or crypto channels?",
@@ -7767,7 +7775,7 @@
       },
       {
         "q": "How much do Telegram ads cost?",
-        "a": "Three layers: official Telegram Ads sell impressions on a CPM auction (floor 0.1 Gram per 1,000 views, no published minimum budget); direct channel placements are negotiated per post; managed agency packages are quoted separately. Measured India CPM on euro accounts was \u20ac0.25 (3 October 2026) \u2014 roughly \u20b927. Managed tests with TELES ADS start at $359 for 3 days. Full breakdown: telesads.com/telegram-ads-cost/"
+        "a": "Three layers: official Telegram Ads sell impressions on a CPM auction (floor 0.1 Gram per 1,000 views, no published minimum budget); direct channel placements are negotiated per post; managed agency packages have listed starting prices, and at TELES ADS each price includes the ad spend. Measured India CPM on euro accounts was \u20ac0.25 (3 October 2026) \u2014 roughly \u20b927. Managed tests with TELES ADS start at $359 for 3 days. Full breakdown: telesads.com/telegram-ads-cost/"
       },
       {
         "q": "What is the Telegram ads CPM in 2026?",
@@ -7775,11 +7783,11 @@
       },
       {
         "q": "What is the minimum budget for Telegram Ads?",
-        "a": "Telegram publishes no minimum \u2014 the platform floor is 0.1 Gram CPM and budgets can start small. In practice, self-serve resellers work from a \u20ac500 ad budget (about \u20b953,060) plus commission. Managed with us: Starter at $359 for 3 days, ad spend included. Platform rules: an ad's budget can be raised but not lowered. To spend less, stop and delete the ad, and what is left goes back to your overall ad budget (ads.telegram.org, checked 30 December 2026)."
+        "a": "Telegram publishes no minimum \u2014 the platform floor is 0.1 Gram CPM and budgets can start small. In practice, self-serve resellers work from a \u20ac500 ad budget (about \u20b953,060) plus commission. Managed with us: Premium at $359 for 3 days, ad spend included. Platform rules: an ad's budget can be raised but not lowered. To spend less, stop and delete the ad, and what is left goes back to your overall ad budget (ads.telegram.org, checked 30 December 2026)."
       },
       {
         "q": "How much does it cost to advertise a Telegram channel per month?",
-        "a": "Two levers decide it: your geo and your niche. Low CPMs (India \u20ac0.25 on euro accounts, October 2026) make small budgets measurable in volume geos; contested finance niches cost multiples. As anchors: managed retainers commonly run $500\u20131,869 per month \u2014 TELES ADS Growth is $1,159 for two weeks and Elite is $1,869 per month, both with the ad spend included."
+        "a": "Two levers decide it: your geo and your niche. Low CPMs (India \u20ac0.25 on euro accounts, October 2026) make small budgets measurable in volume geos; contested finance niches cost multiples. As anchors: managed retainers commonly run $500\u20131,869 per month \u2014 TELES ADS Affordable is $1,159 for two weeks and Luxury is $1,869 per month, both with the ad spend included."
       },
       {
         "q": "What is the Telegram ads price in India specifically?",
@@ -7791,7 +7799,7 @@
       },
       {
         "q": "What does a Telegram ads agency charge?",
-        "a": "TELES ADS: Starter $359 / 3 days, Growth $1,159 / 2 weeks, Pro $1,399 / 3 weeks, Elite $1,869 / month \u2014 starting prices, published on this site, ad spend included. Reach figures are targets, not guarantees. Compare with any agency's published numbers: telesads.com/telegram-ads-cost/"
+        "a": "TELES ADS: Premium $359 / 3 days, Affordable $1,159 / 2 weeks, Expensive $1,399 / 3 weeks, Luxury $1,869 / month \u2014 starting prices, published on this site, ad spend included. Member counts and profits are not guaranteed. Compare with any agency's published numbers: telesads.com/telegram-ads-cost/"
       },
       {
         "q": "How do I run ads on Telegram?",
@@ -7811,7 +7819,7 @@
       },
       {
         "q": "How do I know my Telegram ad is working?",
-        "a": "Measure cost per join, never CPM alone. Use tracked links, record joins against each placement, and give the test enough budget to clear noise \u2014 budgets too small produce nothing measurable. Starter ($359, 3 days) is built to answer exactly this question with a real test."
+        "a": "Measure cost per join, never CPM alone. Use tracked links, record joins against each placement, and give the test enough budget to clear noise \u2014 budgets too small produce nothing measurable. Premium ($359, 3 days) is built to answer exactly this question with a real test."
       },
       {
         "q": "Are forex or crypto ads allowed on Telegram?",
@@ -7847,7 +7855,7 @@
       },
       {
         "q": "Who is Shah Tosif?",
-        "a": "Founder and owner of TELES ADS (August 2024). The agency's packages, compliance policy and published case numbers run under his name \u2014 @irugy on Telegram. What he does not claim: reviews, rankings or guarantees. \"Reach figures are targets, not guarantees\" is the house rule."
+        "a": "Founder and owner of TELES ADS (August 2024). The agency's packages, compliance policy and published case numbers run under his name \u2014 @irugy on Telegram. What he does not claim: reviews, rankings or guarantees. The house rule: no guaranteed member counts, enquiries or profits."
       },
       {
         "q": "Does TELES ADS guarantee results?",
@@ -8085,7 +8093,7 @@
       },
       {
         "value": "From $359",
-        "label": "Starting price (Starter, 3 days)"
+        "label": "Starting price (Premium, 3 days)"
       }
     ],
     "body": [
@@ -8124,7 +8132,7 @@
       },
       {
         "type": "p",
-        "text": "Campaign setup, management and ad spend from $359 (3-day Starter sprint). The Growth package ($1,159, 2 weeks) is the most-picked scope for Meta + Telegram together; Pro ($1,399) and Elite ($1,869) cover multi-geography and creative-heavy programs. Exact quote after the free audit \u2014 existing prices, no surprises."
+        "text": "Campaign setup, management and ad spend from $359 (3-day Premium sprint). The Affordable package ($1,159, 2 weeks) is the most-picked scope for Meta + Telegram together; Expensive ($1,399) and Luxury ($1,869) cover multi-geography and creative-heavy programs. Exact quote after the free audit \u2014 existing prices, no surprises."
       },
       {
         "type": "h2",
@@ -8229,7 +8237,7 @@
       },
       {
         "value": "From $359",
-        "label": "Starting price (Starter, 3 days)"
+        "label": "Starting price (Premium, 3 days)"
       }
     ],
     "body": [
@@ -8308,7 +8316,7 @@
       },
       {
         "type": "p",
-        "text": "Bot and automation builds run from $359 (Starter scope, 3 days). Larger agent builds are scoped into Growth ($1,159), Pro ($1,399) or Elite ($1,869). Final quote after the audit."
+        "text": "Bot and automation builds run from $359 (Premium scope, 3 days). Larger agent builds are scoped into Affordable ($1,159), Expensive ($1,399) or Luxury ($1,869). Final quote after the audit."
       },
       {
         "type": "h2",
@@ -8395,7 +8403,7 @@
       },
       {
         "value": "From $359",
-        "label": "Starting price (Starter, 3 days)"
+        "label": "Starting price (Premium, 3 days)"
       }
     ],
     "body": [
@@ -8433,7 +8441,7 @@
       },
       {
         "type": "p",
-        "text": "Creative sprints start at $359 (3-day Starter scope: a tested set, not a single file). Bundled into Growth ($1,159) or Pro ($1,399) when combined with ads. Per-asset quotes after the free audit."
+        "text": "Creative sprints start at $359 (3-day Premium scope: a tested set, not a single file). Bundled into Affordable ($1,159) or Expensive ($1,399) when combined with ads. Per-asset quotes after the free audit."
       },
       {
         "type": "h2",
@@ -8520,7 +8528,7 @@
       },
       {
         "value": "From $359",
-        "label": "Starting price (Starter, 3 days)"
+        "label": "Starting price (Premium, 3 days)"
       }
     ],
     "body": [
@@ -8573,7 +8581,7 @@
       },
       {
         "type": "p",
-        "text": "Placement packages start at $359 (Starter scope), ad spend included. Multi-channel runs are scoped into Growth ($1,159), Pro ($1,399) or Elite ($1,869) depending on reach and geography."
+        "text": "Placement packages start at $359 (Premium scope), ad spend included. Multi-channel runs are scoped into Affordable ($1,159), Expensive ($1,399) or Luxury ($1,869) depending on reach and geography."
       },
       {
         "type": "h2",
@@ -8646,7 +8654,7 @@
       },
       {
         "value": "From $359",
-        "label": "Starter / 3 days"
+        "label": "Premium / 3 days"
       },
       {
         "value": "4 cases",
@@ -8656,7 +8664,7 @@
     "body": [
       {
         "type": "p",
-        "text": "The direct answer: judge a Telegram ads agency on five things you can verify without booking a call \u2014 published prices, dated case evidence, a written compliance position, a free first step, and who controls the reporting data. We publish all five on telesads.com: packages from $359 (Starter / 3 days) to $1,869 (Elite / month), four case studies with dated screenshots taken from the client channels' own statistics, written compliance limits for regulated niches, a free 24-hour channel audit, and reporting you receive in full every week or two weeks depending on the package. For a list of companies to check, see [12 Telegram ads agencies compared](/best-telegram-ads-agencies/)."
+        "text": "The direct answer: judge a Telegram ads agency on five things you can verify without booking a call \u2014 published prices, dated case evidence, a written compliance position, a free first step, and who controls the reporting data. We publish all five on telesads.com: packages from $359 (Premium / 3 days) to $1,869 (Luxury / month), four case studies with dated screenshots taken from the client channels' own statistics, written compliance limits for regulated niches, a free 24-hour channel audit, and reporting you receive in full every week or two weeks depending on the package. For a list of companies to check, see [12 Telegram ads agencies compared](/best-telegram-ads-agencies/)."
       },
       {
         "type": "h2",
@@ -8675,7 +8683,7 @@
           [
             "Published prices",
             "Without prices you cannot comparison-shop \u2014 a \"book a call\" wall hides the number until you're in the funnel",
-            "All four packages: Starter $359 / 3 days, Growth $1,159 / 2 weeks, Pro $1,399 / 3 weeks, Elite $1,869 / month \u2014 see the pricing guide"
+            "All four packages: Premium $359 / 3 days, Affordable $1,159 / 2 weeks, Expensive $1,399 / 3 weeks, Luxury $1,869 / month \u2014 see the pricing guide"
           ],
           [
             "Dated case evidence",
@@ -8710,7 +8718,7 @@
         "ordered": true,
         "items": [
           "\"What exactly is included in the fee, and is ad spend separate?\" \u2014 get it in writing before paying. Our package prices include the ad spend, and the written quote confirms scope.",
-          "\"Show me a dated case with screenshots.\" \u2014 reach figures without dates are targets, not evidence. Ours: 30,130 \u2192 34,800 members in 13 days (about $0.85 per member) on Forex Advance; 132,700 \u2192 140,500 in 12 days on Trading Signals.",
+          "\"Show me a dated case with screenshots.\" \u2014 numbers without dates are not evidence. Ours: 30,130 \u2192 34,800 members in 13 days (about $0.85 per member) on Forex Advance; 132,700 \u2192 140,500 in 12 days on Trading Signals.",
           "\"What is your compliance position for my niche?\" \u2014 if they cannot state limits in writing, walk away. Ours: regulated categories run only where lawful and compliant with platform rules and local advertising policy.",
           "\"What can I verify before paying anything?\" \u2014 ours: every page on this site, the free audit, and a public feedback channel (@Teles_Feedback).",
           "\"Who sees the campaign data?\" \u2014 you should. Ours: you get the full numbers after every run; your channel's own stats stay the source of truth."
@@ -8726,7 +8734,7 @@
         "type": "list",
         "ordered": false,
         "items": [
-          "Guaranteed member counts or returns \u2014 reach figures are targets, not guarantees; anyone promising either is misrepresenting how paid growth works.",
+          "Guaranteed member counts or returns \u2014 nobody controls who joins or what a trade earns, so anyone promising either is misrepresenting how paid growth works.",
           "No prices anywhere on the site.",
           "Results described only in conversation, never in dated screenshots.",
           "A name that looks like another agency's \u2014 check the domain letter by letter. TELES ADS is telesads.com; we are not affiliated with any similarly named agency."
@@ -8750,7 +8758,7 @@
       },
       {
         "type": "p",
-        "text": "Placement and campaign packages start at $359 (Starter scope, 3 days), ad spend included. Multi-channel runs scope into Growth ($1,159), Pro ($1,399) or Elite ($1,869). Exact quote after the free audit \u2014 existing prices, no surprises."
+        "text": "Placement and campaign packages start at $359 (Premium scope, 3 days), ad spend included. Multi-channel runs scope into Affordable ($1,159), Expensive ($1,399) or Luxury ($1,869). Exact quote after the free audit \u2014 existing prices, no surprises."
       }
     ],
     "faqs": [
@@ -8760,7 +8768,7 @@
       },
       {
         "q": "Why doesn't TELES ADS guarantee member counts?",
-        "a": "Because reach figures are targets, not guarantees \u2014 anyone promising exact member counts or returns is misrepresenting how paid growth works. We publish what actually happened, with dates and screenshots."
+        "a": "Because nobody controls who joins a channel or what a member earns, so anyone promising exact member counts or returns is misrepresenting how paid growth works. We publish what actually happened, with dates and screenshots."
       },
       {
         "q": "Do you run forex, crypto or binary campaigns?",

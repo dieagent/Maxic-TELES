@@ -85,7 +85,7 @@ export const offers: Json = {
     name: `${p.name} package`,
     price: String(p.price),
     priceCurrency: "USD",
-    description: `${p.summary} Duration: ${p.per === "month" ? "1 month" : p.per}. Ad spend included. Reach figures are targets, not guarantees.`,
+    description: `${p.summary} Duration: ${p.per === "month" ? "1 month" : p.per}. Ad spend included.`,
     url: `${DOMAIN}/telegram-ads-cost/`,
   })),
 };

@@ -101,6 +101,7 @@ export default function AboutBody() {
           <h2 className="sec-title dual" data-split>The facts, <br />in one place</h2>
         </div>
         <p className="story-text" style={{ maxWidth: "70ch" }}>{site.aboutBlock}</p>
+        <p className="story-text" id="two-websites" style={{ maxWidth: "70ch", marginTop: "1.2rem" }}>TELES ADS publishes two websites. telesads.com is the agency: services, packages, quotes and case records. <a href="https://telesads.org/">telesads.org</a> (Teles Ads Research) is our research site: Telegram ad prices, platform rules, examples and a budget calculator. Both are ours, so neither is independent coverage of the other.</p>
       </section>
 
       <section className="team" id="team">

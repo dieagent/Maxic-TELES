@@ -13,7 +13,7 @@ export default function Footer() {
       <div className="footer-a">
         <h2 className="footer-title" data-split>That’s the <br />whole pitch</h2>
         <button className="talk talk--sm magnetic cta-btn" type="button"><span className="talk-fill"></span><span className="talk-text">Let’s Talk</span><span className="talk-dot"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7" /></svg></span></button>
-        <p className="f-dim">Free 24-hour channel audit · Starter starts any day</p>
+        <p className="f-dim">Free 24-hour channel audit · Premium starts any day</p>
         <p className="f-dim">Email us</p>
         <a className="f-link" href="mailto:work@telesads.com">work@telesads.com</a>
       </div>

@@ -2,7 +2,7 @@
   "name": "TELES ADS",
   "url": "https://telesads.com",
   "description": "TELES ADS is a Telegram-first advertising and digital growth agency, founded in August 2024, with representation in India and the UAE and clients worldwide. It runs Telegram Ads and channel promotion, Meta, Instagram and Google campaigns, ad creative and landing pages, Telegram bots and automation, mainly for forex, binary-options, crypto, signal, creator, SaaS and online-business communities.",
-  "packages_usd": {"Starter": 359, "Growth": 1159, "Pro": 1399, "Elite": 1869},
+  "packages_usd": {"Premium": 359, "Affordable": 1159, "Expensive": 1399, "Luxury": 1869},
   "packages_include_ad_spend": true,
   "contact": {"telegram": "https://t.me/TeIeAd", "email": "work@telesads.com", "channel": "https://t.me/TelesAds"},
   "founded": "2024-08",
