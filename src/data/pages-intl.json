@@ -1,0 +1,329 @@
+[
+ {
+  "lang": "pt-BR",
+  "dir": "pt-br",
+  "slug": "anunciar-no-telegram",
+  "kind": "landing",
+  "kicker": "Brasil · Telegram Ads",
+  "short": "Anunciar no Telegram no Brasil",
+  "title": "Anunciar no Telegram no Brasil: preço e regras (2026)",
+  "description": "Quanto custa anunciar no Telegram para o público brasileiro, como pagar, o que é proibido e como fazer o primeiro teste. Preços medidos, com data e fonte.",
+  "metaLine": "Atualizado em 31 de dezembro de 2026 · Teles Ads",
+  "h1": "Como anunciar no Telegram para o público brasileiro",
+  "intro": "Dá para começar com pouco: o lance mínimo é de 0,1 Gram por mil visualizações. Na prática, a média fica bem acima disso. Entre 14 de novembro e 12 de dezembro de 2026, quem anunciou só para o Brasil pagou em média 1,91 Gram por mil, o triplo de setembro.",
+  "stats": [
+   {
+    "value": "1,91",
+    "label": "Gram por mil visualizações"
+   },
+   {
+    "value": "1,89%",
+    "label": "das visualizações viraram clique"
+   },
+   {
+    "value": "57%",
+    "label": "dos celulares têm Telegram (2025)"
+   }
+  ],
+  "body": [
+   {
+    "type": "p",
+    "text": "Os preços desta página são da ADSLY, empresa que vende contas de anúncio e publica o que os próprios clientes pagaram. Não é uma fonte neutra, mas é a medição mais recente que encontramos para o Brasil. Gram é a moeda da plataforma oficial, que até junho de 2026 se chamava Toncoin."
+   },
+   {
+    "type": "h2",
+    "id": "quanto-custa",
+    "n": 1,
+    "text": "Quanto custa anunciar no Telegram no Brasil?"
+   },
+   {
+    "type": "table",
+    "head": [
+     "Período (2026)",
+     "CPM",
+     "Taxa de cliques",
+     "Custo por clique"
+    ],
+    "rows": [
+     [
+      "22/08 a 03/10",
+      "0,61 Gram",
+      "3,65%",
+      "0,017 Gram"
+     ],
+     [
+      "14/10 a 13/11",
+      "1,56 Gram",
+      "2,30%",
+      "0,068 Gram"
+     ],
+     [
+      "14/11 a 12/12",
+      "1,91 Gram",
+      "1,89%",
+      "0,101 Gram"
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "O preço subiu e o pessoal passou a clicar menos. Resultado: o clique de dezembro custou quase seis vezes o de setembro. Por isso, desconfie de qualquer guia que mostre um CPM sem dizer de quando ele é."
+   },
+   {
+    "type": "p",
+    "text": "Com 100 Gram, nos preços de dezembro, você compra cerca de 52 mil visualizações e perto de mil cliques. O Brasil foi também o país com mais anunciantes na medição, 12 no total, e o maior deles ficou com só 22% das visualizações. Ou seja, o número não depende de uma única campanha grande."
+   },
+   {
+    "type": "links",
+    "items": [
+     {
+      "href": "https://adsly.pro/guides/telegram-ads-prices-december-2026/",
+      "text": "Ver a medição de dezembro (em inglês)"
+     }
+    ]
+   },
+   {
+    "type": "h2",
+    "id": "quem-usa",
+    "n": 2,
+    "text": "Quem você alcança por aqui"
+   },
+   {
+    "type": "p",
+    "text": "O Telegram estava em 57% dos celulares brasileiros em janeiro de 2025, segundo a pesquisa Panorama Mobile Time/Opinion Box, com 2.099 entrevistados. Um ano antes eram 63%. O uso diário ou quase diário também caiu, de 50% para 38% de quem tem o app."
+   },
+   {
+    "type": "p",
+    "text": "O dado que interessa para anúncio é outro: 56% de quem usa o Telegram todo mês participa de canais. O anúncio pode aparecer justamente ali, em canais públicos com pelo menos mil inscritos. Não achamos uma edição mais nova com esses números."
+   },
+   {
+    "type": "links",
+    "items": [
+     {
+      "href": "https://www.mobiletime.com.br/noticias/27/02/2025/telegram/",
+      "text": "Mobile Time: Telegram no Brasil em 2025"
+     }
+    ]
+   },
+   {
+    "type": "h2",
+    "id": "contas",
+    "n": 3,
+    "text": "Conta em Gram ou conta em euro?"
+   },
+   {
+    "type": "table",
+    "head": [
+     "",
+     "Conta em Gram",
+     "Conta em euro"
+    ],
+    "rows": [
+     [
+      "Para onde o anúncio leva",
+      "Canal ou bot do Telegram",
+      "Canal, bot ou site"
+     ],
+     [
+      "Quem abre",
+      "Você mesmo",
+      "Um revendedor"
+     ],
+     [
+      "Recarga mínima",
+      "20 Gram",
+      "€ 500"
+     ],
+     [
+      "Taxa do revendedor",
+      "Não tem",
+      "15% a 20% sobre a recarga"
+     ],
+     [
+      "Preço medido no Brasil",
+      "1,91 Gram por mil (dezembro)",
+      "€ 2,22 por mil (até 3 de outubro)"
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Quer inscritos para um canal? A conta em Gram resolve. Vende por página própria, checkout ou WhatsApp? Aí o anúncio precisa abrir um site, e só a conta em euro faz isso. Não compare os dois preços como se fossem a mesma moeda: são leilões separados. As condições das contas vêm da RA Agency (novembro de 2026), e o preço em euro, da ADSLY."
+   },
+   {
+    "type": "h2",
+    "id": "pagamento",
+    "n": 4,
+    "text": "Como pagar a partir do Brasil"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     "A plataforma oficial cobra em Gram, não em real. O orçamento de um anúncio pode subir depois, mas não baixar. Para gastar menos, você apaga o anúncio e o saldo volta para a sua conta de anúncios.",
+     "Se o revendedor cobrar no cartão internacional, some 3,5% de IOF (Decreto 12.499/2025) e o câmbio do seu banco.",
+     "Os pacotes da Teles Ads são em dólar: a partir de US$ 359 por um teste de 3 dias com gestão. A verba de mídia já está incluída nesse preço."
+    ]
+   },
+   {
+    "type": "h2",
+    "id": "regras",
+    "n": 5,
+    "text": "O que você não pode anunciar"
+   },
+   {
+    "type": "p",
+    "text": "São duas barreiras: as regras do Telegram e a lei brasileira. Passar na revisão do Telegram não deixa a oferta legal no Brasil."
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     "Bets e cassino: o Telegram proíbe anúncio de jogo com dinheiro real, e isso vale para apostas esportivas, palpites e odds (regra 5.6).",
+     "Forex e CFD: a CVM informa que não há corretora autorizada para esse mercado no Brasil e que a oferta ao público daqui é irregular. Canal que vive de indicar corretora estrangeira não deve anunciar para o Brasil.",
+     "Opções binárias: em 2025 a CVM mandou duas plataformas sem autorização pararem de oferecer o serviço no Brasil. A multa é de R$ 1.000 por dia e vale também para quem participar da oferta irregular.",
+     "Cripto: desde fevereiro de 2026, as empresas do setor precisam de autorização do Banco Central. Quem já atuava tinha até 30 de outubro para pedir. Confira a situação da corretora antes de divulgar.",
+     "Renda extra e curso: prometer ganho garantido ou dinheiro fácil derruba o anúncio (regra 5.7). Diga o que a pessoa aprende, não quanto vai ganhar."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Isto é informação geral e não substitui um advogado."
+   },
+   {
+    "type": "links",
+    "items": [
+     {
+      "href": "http://www.gov.br/investidor/pt-br/educacional/publicacoes-educacionais/alertas/alerta_cvm_forex_2024.pdf/@@display-file/file",
+      "text": "Alerta da CVM sobre forex (PDF)"
+     },
+     { "text": "CVM: ordem contra plataforma sem autorização (2025)", "href": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2025/cvm-alerta-para-atuacao-irregular-de-maxbit-llc" },
+     {
+      "href": "https://ads.telegram.org/guidelines",
+      "text": "Regras do Telegram (em inglês)"
+     }
+    ]
+   },
+   {
+    "type": "h2",
+    "id": "exemplos",
+    "n": 6,
+    "text": "Três textos que cabem em 160 caracteres"
+   },
+   {
+    "type": "p",
+    "text": "Escrevemos estes exemplos para esta página. Nenhum deles foi ao ar."
+   },
+   {
+    "type": "table",
+    "head": [
+     "Canal",
+     "Texto do anúncio",
+     "Tamanho"
+    ],
+    "rows": [
+     [
+      "Achadinhos e ofertas",
+      "Ofertas de eletrônicos conferidas todo dia, com histórico de preço. Entre no canal e veja as de hoje antes de comprar.",
+      "118 caracteres"
+     ],
+     [
+      "Infoproduto",
+      "Excel para o trabalho em aulas de 10 minutos. A primeira está aberta no canal, sem cadastro.",
+      "92 caracteres"
+     ],
+     [
+      "Notícias de cripto",
+      "Notícias de cripto em português, com a fonte em cada post. Sem sinais e sem promessa de lucro.",
+      "94 caracteres"
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "O que eles têm em comum: dizem o que a pessoa encontra no canal, evitam letra maiúscula e exclamação e não usam \"o melhor\" nem \"garantido\". Escreva em português do Brasil. O Telegram pede que o anúncio, o canal onde ele aparece e o destino estejam na mesma língua."
+   },
+   {
+    "type": "h2",
+    "id": "primeiro-teste",
+    "n": 7,
+    "text": "Primeiro teste, passo a passo"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Arrume a casa: foto, descrição, mensagem fixada e pelo menos um post nas últimas duas semanas. O Telegram recusa canal vazio.",
+     "Escreva dois anúncios com ideias diferentes e o mesmo orçamento.",
+     "Escolha o Brasil como país, ou uma lista de canais brasileiros do seu nicho. Não misture os dois no mesmo teste.",
+     "Espere uns 500 cliques por anúncio. Pelo preço de dezembro, são cerca de 50 Gram em cada um.",
+     "Conte quantas pessoas entraram e continuam no canal depois de uma semana. Fique com o anúncio que trouxe o inscrito mais barato."
+    ]
+   },
+   {
+    "type": "h2",
+    "id": "teles-ads",
+    "n": 8,
+    "text": "Como é trabalhar com a Teles Ads"
+   },
+   {
+    "type": "p",
+    "text": "Somos uma agência focada em Telegram, com representação na Índia e nos Emirados e clientes em vários países. Não temos escritório no Brasil, e nosso atendimento é em inglês. O bot que abre no botão do topo também responde em inglês. Antes de aceitar uma campanha, conferimos a oferta com as regras do Telegram. Não prometemos número de inscritos."
+   },
+   {
+    "type": "links",
+    "items": [
+     {
+      "href": "/case-studies/",
+      "text": "Ver resultados de clientes (em inglês)"
+     },
+     {
+      "href": "https://t.me/TeIeAd",
+      "text": "Falar com a equipe em inglês"
+     }
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Qual é o valor mínimo para anunciar no Telegram?",
+    "a": "O lance mínimo é de 0,1 Gram por mil visualizações, e a menor recarga da conta em Gram é de 20 Gram. Na conta em euro, a recarga mínima fica em € 500, mais a taxa do revendedor."
+   },
+   {
+    "q": "Posso mandar o anúncio para o meu site ou WhatsApp?",
+    "a": "Para um site, sim, mas só com a conta em euro. A conta em Gram leva apenas para canais e bots do Telegram. Para o WhatsApp, o caminho seria uma página sua com o link."
+   },
+   {
+    "q": "Dá para anunciar bet no Telegram?",
+    "a": "As regras do Telegram proíbem anúncio de jogo e aposta com dinheiro real. Ter licença no Brasil não muda essa regra."
+   },
+   {
+    "q": "Vocês atendem em português?",
+    "a": "Ainda não. A equipe e o bot atendem em inglês, e os orçamentos são em dólar."
+   }
+  ],
+  "related": [
+   {
+    "href": "/telegram-ads-cpm/",
+    "kicker": "Preços · em inglês",
+    "title": "CPM do Telegram Ads por país",
+    "description": "Preços medidos em 66 países e o que 100 Gram compram."
+   },
+   {
+    "href": "/case-studies/",
+    "kicker": "Resultados · em inglês",
+    "title": "Estudos de caso",
+    "description": "Antes e depois de canais que anunciaram com a gente."
+   },
+   {
+    "href": "/telegram-ads-usa/",
+    "kicker": "Estados Unidos · em inglês",
+    "title": "Telegram Ads nos EUA",
+    "description": "Preço, público e regras para anunciar para americanos."
+   }
+  ],
+  "relatedTitle": "Continue lendo",
+  "pricing": false,
+  "cases": []
+ }
+]

@@ -728,6 +728,8 @@ html:not(.js) .faq-a { height: auto; }
 .sp-meta { position: relative; z-index: 2; font-weight: 600; color: var(--orange); }
 .sp-title { position: relative; z-index: 2; max-width: 68rem; font-family: var(--f-display); font-weight: 800; font-stretch: 75%; text-transform: uppercase; color: var(--orange); font-size: 7.5rem; line-height: 0.84; letter-spacing: -0.015em; }
 .sp-title .ln { display: block; }
+/* Portuguese capitals carry accents: taller lines, so the line masks do not cut them */
+[lang="pt-BR"] .sp-title, [lang="pt-BR"] h2[data-split] { line-height: 1.1; }
 .sp-intro { position: relative; z-index: 2; max-width: 44rem; font-size: 1.375rem; line-height: 1.4; }
 .sp-intro .ln { display: block; }
 .sp-stats { position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1rem; }

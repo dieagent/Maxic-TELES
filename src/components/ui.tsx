@@ -1,5 +1,6 @@
 import React from "react";
 import site from "@/data/site.json";
+import { EN, type Ui } from "@/lib/intl";
 
 /** Structured data for search engines and AI assistants. */
 export function JsonLd({ data }: { data: object }) {
@@ -66,12 +67,12 @@ export function PlansInner({ variant = "features" }: { variant?: "features" | "s
 }
 
 /** Chat-bubble FAQ (one item always open). */
-export function Faq({ faqs, heading = "Common questions" }: { faqs: { q: string; a: string }[]; heading?: string }) {
+export function Faq({ faqs, heading = EN.faqTitle, kicker = EN.faqKicker }: { faqs: { q: string; a: string }[]; heading?: string; kicker?: string }) {
   if (!faqs.length) return null;
   return (
     <section className="faq" id="faq">
       <div className="faq-left">
-        <p className="kicker">Frequently asked questions</p>
+        <p className="kicker">{kicker}</p>
         <h2 className="sec-title dual" data-split="">{heading}</h2>
       </div>
       <div className="faq-list">
@@ -87,11 +88,11 @@ export function Faq({ faqs, heading = "Common questions" }: { faqs: { q: string;
 }
 
 export type RelatedLink = { href: string; kicker: string; title: string; description: string };
-export function Related({ links, title = "Keep reading" }: { links: RelatedLink[]; title?: string }) {
+export function Related({ links, title = "Keep reading", kicker = EN.related }: { links: RelatedLink[]; title?: string; kicker?: string }) {
   if (!links.length) return null;
   return (
     <section className="related">
-      <div className="sec-head"><p className="kicker">Related</p><h2 className="sec-title dual" data-split="">{title}</h2></div>
+      <div className="sec-head"><p className="kicker">{kicker}</p><h2 className="sec-title dual" data-split="">{title}</h2></div>
       <div className="rel-grid">
         {links.map((l) => (
           <a className="rel-card" href={l.href} key={l.href}>
@@ -103,12 +104,12 @@ export function Related({ links, title = "Keep reading" }: { links: RelatedLink[
   );
 }
 
-export function Cta({ text = "Tell us what you are promoting and where it needs to reach." }: { text?: string }) {
+export function Cta({ ui = EN, text = ui.cta }: { text?: string; ui?: Ui }) {
   return (
     <section className="sp-cta">
       <h2 className="sp-cta-title" data-split="">{text}</h2>
-      <div className="sp-cta-btns"><Talk label="Start a campaign" /><Talk label="Send a brief" href="/contact/" light /></div>
-      <p className="sp-cta-follow">Building a channel long-term? Follow <a href="https://t.me/TelesAds" target="_blank" rel="noopener">@TelesAds ↗</a> for case-study breakdowns and honest notes — no hype, no fake-member talk.</p>
+      <div className="sp-cta-btns"><Talk label={ui.ctaStart} /><Talk label={ui.ctaBrief} href="/contact/" light /></div>
+      <p className="sp-cta-follow">{ui.followA} <a href="https://t.me/TelesAds" target="_blank" rel="noopener">@TelesAds ↗</a> {ui.followB}</p>
     </section>
   );
 }

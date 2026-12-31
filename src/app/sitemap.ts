@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import pages from "@/data/pages.json";
+import intl from "@/data/pages-intl.json";
 import posts from "@/data/posts.json";
 import site from "@/data/site.json";
 import dates from "@/data/dates.json";
@@ -14,7 +15,7 @@ const FALLBACK = process.env.SITEMAP_FALLBACK_DATE ?? "2026-12-20";
 const lastmod = (path: string): string => (dates as Record<string, string>)[path] ?? FALLBACK;
 
 /* The share image of a page, the same file its og:image points to. */
-const ogName = (path: string): string => path === "/" ? "home" : path.replace(/^\/|\/$/g, "").replace(/^blog\//, "").replace(/^work-/, "cs-");
+const ogName = (path: string): string => path === "/" ? "home" : path.replace(/^\/|\/$/g, "").replace(/^(blog|pt-br)\//, "").replace(/^work-/, "cs-");
 
 const entry = (path: string, priority: number, freq: "weekly" | "monthly"): Entry => ({
   url: `https://telesads.com${path}`,
@@ -44,5 +45,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const caseUrls: Entry[] = (site.cases as { slug: string }[]).map((c) =>
     entry(`/work-${c.slug}/`, 0.7, "monthly"),
   );
-  return [...fixed, ...pageUrls, ...postUrls, ...caseUrls];
+  const intlUrls: Entry[] = (intl as { dir: string; slug: string }[]).map((p) =>
+    entry(`/${p.dir}/${p.slug}/`, 0.8, "monthly"),
+  );
+  return [...fixed, ...pageUrls, ...intlUrls, ...postUrls, ...caseUrls];
 }

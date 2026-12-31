@@ -1,6 +1,7 @@
 import React from "react";
 import { Swirl, Faq, Related, Cta, Cases, PlansInner, type RelatedLink } from "./ui";
 import { lastChanged, formatDate } from "@/lib/seo";
+import { EN, type Ui } from "@/lib/intl";
 
 export type Block =
   | { type: "h2"; id: string; n: number; text: string }
@@ -107,7 +108,7 @@ function BodyBlock({ b }: { b: Block }) {
 }
 
 /** Template for landing pages, services, sectors and blog posts. */
-export default function SeoPage({ page, stage }: { page: ContentPage; stage?: React.ReactNode }) {
+export default function SeoPage({ page, stage, ui = EN }: { page: ContentPage; stage?: React.ReactNode; ui?: Ui }) {
   const post = page.kind === "post";
   const toc = page.body.filter((b): b is Extract<Block, { type: "h2" }> => b.type === "h2");
   return (
@@ -115,7 +116,7 @@ export default function SeoPage({ page, stage }: { page: ContentPage; stage?: Re
       <section className={`sp-hero${post ? " sp-hero--post" : ""}`} id="top">
         <Swirl />
         <nav className="sp-crumbs" aria-label="Breadcrumb">
-          <a href="/">Home</a><span>/</span>
+          <a href="/">{ui.home}</a><span>/</span>
           {post && (<><a href="/blog/">Insights</a><span>/</span></>)}
           <span aria-current="page">{page.kicker || page.h1}</span>
         </nav>
@@ -137,7 +138,7 @@ export default function SeoPage({ page, stage }: { page: ContentPage; stage?: Re
 
       <section className="sp-body">
         <aside className="sp-toc">
-          {toc.length > 1 && (<><p className="kicker">On this page</p><ol>{toc.map((t) => <li key={t.id}><a href={`#${t.id}`}>{t.text}</a></li>)}</ol></>)}
+          {toc.length > 1 && (<><p className="kicker">{ui.onThisPage}</p><ol>{toc.map((t) => <li key={t.id}><a href={`#${t.id}`}>{t.text}</a></li>)}</ol></>)}
         </aside>
         <div className="sp-content">{page.body.map((b, i) => <BodyBlock key={i} b={b} />)}</div>
       </section>
@@ -150,9 +151,9 @@ export default function SeoPage({ page, stage }: { page: ContentPage; stage?: Re
         </section>
       )}
       <Cases slugs={page.cases ?? []} />
-      <Faq faqs={page.faqs} />
-      <Related links={page.related} title={page.relatedTitle ?? "Keep reading"} />
-      <Cta text={post ? "Want this run for you instead of by you?" : undefined} />
+      <Faq faqs={page.faqs} heading={ui.faqTitle} kicker={ui.faqKicker} />
+      <Related links={page.related} title={page.relatedTitle ?? "Keep reading"} kicker={ui.related} />
+      <Cta text={post ? "Want this run for you instead of by you?" : undefined} ui={ui} />
     </main>
   );
 }

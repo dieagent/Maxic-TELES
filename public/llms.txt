@@ -61,6 +61,7 @@ Quick answers (quotable):
 - [Telegram Ads CPM benchmarks](https://telesads.com/telegram-ads-cpm/): official 0.1 Gram minimum, measured Gram prices in 66 countries (Dec 2026), channel-placement CPMs, budget math
 - [Telegram advertising agency India](https://telesads.com/telegram-advertising-agency-india/): India market playbook, euro and Gram prices, compliance limits
 - [Telegram Ads in the USA](https://telesads.com/telegram-ads-usa/): measured US prices in three windows of 2026, accounts, US limits on forex and binary offers, first test
+- [Anunciar no Telegram no Brasil](https://telesads.com/pt-br/anunciar-no-telegram/): guide for Brazil in Portuguese: prices, payment, what is not allowed
 - [Telegram advertising agency UAE](https://telesads.com/telegram-advertising-agency-uae/): Gulf market playbook, premium CPMs, VARA/ADGM-aware compliance
 
 
