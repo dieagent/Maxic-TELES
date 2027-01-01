@@ -20,7 +20,7 @@ export default function HomeBody() {
         <span className="hero-line hero-tagline" aria-hidden={undefined} style={{display: "block", fontSize: "clamp(1rem,1.6vw,1.25rem)", letterSpacing: ".14em", textTransform: "uppercase", opacity: .72, marginTop: "1.2rem", fontWeight: 600}}>Built to be seen</span>
       </h1>
       <a className="hero-offer hero-offer--tony" href="https://tonyads.app/" target="_blank" rel="noopener">
-        <TonyMascot /><span>Ton&apos;y Ai is live: plan Telegram ads by chat <span className="hero-offer-dot">→</span> tonyads.app</span>
+        <TonyMascot /><span>Ton&apos;y Ai is live now: plan Telegram ads by chat <span className="hero-offer-dot">→</span> tonyads.app</span>
       </a>
       <div className="hero-pills" aria-hidden="true">
         <span className="pill pill--ink" style={{"--r": "-9deg", "left": "26%", "top": "30%"}}>Telegram-first</span>
@@ -169,7 +169,7 @@ export default function HomeBody() {
 
     <section className="pricing" id="tony-ai">
       <div className="sec-head">
-        <p className="kicker">Our own AI agent</p>
+        <p className="kicker">Our own AI agent · live now</p>
         <h2 className="sec-title dual" data-split>Prefer to <br />run it yourself?</h2>
       </div>
       <p className="plans-note">Ton'y Ai is the Telegram ads agent we built. Tell it what you want to promote, check the preview and approve — it launches only after you do.</p>
